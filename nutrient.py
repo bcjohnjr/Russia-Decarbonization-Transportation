@@ -20,6 +20,9 @@ def ledger(a,x,R,scenario):
    for i,element in enumerate('NPK'):
     removed=m*a[row.type+'_npk_t_per_t'][i]; streams={s:removed*v[i] for s,v in fractions(a,route,row.type).items()}
     records.append(dict(scenario=scenario,pool=row.pool,route=route,element=element,removed_Mt=removed,**streams,unrecovered_Mt=removed-sum(streams.values())))
+    if row.pool=='new hemp' and a.get('hemp_active_v17'):
+     seed_removed=m*a['hemp_active_v17']['seed_per_stalk']*a['hemp_active_v17']['seed_npk_t_t'][i]
+     records.append(dict(scenario=scenario,pool='hemp food seed',route='food coproduct',element=element,removed_Mt=seed_removed,unrecovered_Mt=seed_removed))
    removed=m*a[row.type+'_stable_C_t_t'];streams={s:m*v for s,v in stable_streams(a,route,row.type).items()}
    records.append(dict(scenario=scenario,pool=row.pool,route=route,element='stable_C',removed_Mt=removed,**streams,unrecovered_Mt=removed-sum(streams.values())))
  cols=['scenario','pool','route','element','removed_Mt','aqueous_digestate','hydrochar','upgraded_biochar','ft_ash','unrecovered_Mt'];detail=pd.DataFrame(records).reindex(columns=cols).fillna(0)

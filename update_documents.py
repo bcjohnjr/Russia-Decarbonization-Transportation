@@ -12,7 +12,7 @@ def build(src,dst):
  if src.name=='manuscript.md':
   from docx.oxml.ns import qn
   ln=OxmlElement('w:lnNumType');ln.set(qn('w:countBy'),'1');ln.set(qn('w:restart'),'continuous');sec._sectPr.append(ln)
- normal=d.styles['Normal'];normal.font.name='Times New Roman';normal.font.size=Pt(12);normal.paragraph_format.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY;normal.paragraph_format.space_after=Pt(6);normal.paragraph_format.line_spacing=2.0 if src.name=='manuscript.md' else 1.5
+ normal=d.styles['Normal'];normal.font.name='Times New Roman';normal.font.size=Pt(12);normal.paragraph_format.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY;normal.paragraph_format.space_after=Pt(6);normal.paragraph_format.line_spacing=1.0
  for name in ['Title','Heading 1','Heading 2']:
   st=d.styles[name];st.font.name='Times New Roman';st.font.color.rgb=RGBColor(0,0,0);st.font.bold=True;st.font.size=Pt(16 if name=='Title' else 12);st.paragraph_format.keep_with_next=True
  d.styles['Title'].paragraph_format.alignment=WD_ALIGN_PARAGRAPH.CENTER
@@ -23,7 +23,7 @@ def build(src,dst):
    t=d.add_table(rows=len(rows),cols=len(rows[0]));t.style='Table Grid';t.rows[0]._tr.get_or_add_trPr().append(OxmlElement('w:tblHeader'))
    for i,r in enumerate(rows):
     for j,v in enumerate(r):
-     cell=t.cell(i,j);cell.text='';run=cell.paragraphs[0].add_run(v);run.font.size=Pt(10);run.bold=(i==0);cell.paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.LEFT;cell.paragraphs[0].paragraph_format.line_spacing=1.15;cell.paragraphs[0].paragraph_format.space_after=Pt(3)
+     cell=t.cell(i,j);cell.text='';run=cell.paragraphs[0].add_run(v);run.font.size=Pt(10);run.bold=(i==0);cell.paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.LEFT;cell.paragraphs[0].paragraph_format.line_spacing=1.0;cell.paragraphs[0].paragraph_format.space_after=Pt(3)
   table.clear()
  for line in src.read_text(encoding='utf-8').splitlines():
   line=line.strip()
@@ -40,14 +40,17 @@ def build(src,dst):
    p=d.add_paragraph(line.replace('**',''))
    if refs:
     p.alignment=WD_ALIGN_PARAGRAPH.LEFT;p.paragraph_format.space_after=Pt(3);p.paragraph_format.line_spacing=1.0
-   if line.startswith(('¹ Independent','² Technical','³ University','*Correspondence:','Research Article')):p.alignment=WD_ALIGN_PARAGRAPH.CENTER;p.paragraph_format.line_spacing=1.2
+   if line.startswith(('¹ Independent','² Technical','³ University','*Correspondence:','Research Article')):p.alignment=WD_ALIGN_PARAGRAPH.CENTER;p.paragraph_format.line_spacing=1.0
    # Avoid splitting reference numbers across pages if short.
    if len(line)<120:p.paragraph_format.keep_together=True
  if table:flush()
  from PIL import Image
- figures=sorted(ROOT.glob('Fig[1-4]_*.png')) if src.name=='manuscript.md' else sorted(ROOT.glob('FigS*_*.png'),key=lambda f:int(f.stem.split('_')[0][4:]))
+ pattern='Fig[1-4]_*' if src.name=='manuscript.md' else 'FigS*_*'
+ candidates={f.stem:f for f in ROOT.glob(pattern+'.tiff')}
+ candidates.update({f.stem:f for f in ROOT.glob(pattern+'.png')})
+ figures=sorted(candidates.values(),key=lambda f:int(f.stem.split('_')[0][3:].lstrip('S')))
  for fig in figures:
-  d.add_page_break();num=fig.stem.split('_')[0].replace('Fig','Fig. ');p=d.add_paragraph(num+' | '+fig.stem.split('_',1)[1].replace('_',' '),'Heading 2');p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+  num=fig.stem.split('_')[0].replace('Fig','Fig. ');p=d.add_paragraph(num+' | '+fig.stem.split('_',1)[1].replace('_',' '),'Heading 2');p.alignment=WD_ALIGN_PARAGRAPH.CENTER;p.paragraph_format.page_break_before=True
   from io import BytesIO
   with Image.open(fig) as im:
    w,h=im.size; width=min(6.20,7.35*w/h); im.thumbnail((int(width*240),int(7.35*240))); buf=BytesIO(); im.convert('RGB').save(buf,format='PNG'); buf.seek(0)
@@ -63,4 +66,4 @@ def build(src,dst):
  footer=sec.footer.paragraphs[0];footer.alignment=WD_ALIGN_PARAGRAPH.CENTER;footer.add_run('Russia transportation decarbonization').font.size=Pt(9)
  d.save(dst)
 if __name__=='__main__':
- build(ROOT/'manuscript.md',ROOT/'Manuscript_Russia_V16.docx');build(ROOT/'supplementary_methods.md',ROOT/'Supplementary_Methods_Russia_V16.docx')
+ build(ROOT/'manuscript.md',ROOT/'Manuscript_Russia_V17.docx');build(ROOT/'supplementary_methods.md',ROOT/'Supplementary_Methods_Russia_V17.docx')

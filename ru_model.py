@@ -78,7 +78,7 @@ def resources(a):
   v,y,f=fao('crops_livestock',item,'Production','t',2024); rows.append(dict(pool=item,type='crop',observed=v,observed_unit='t harvested crop',year=y,flag=f,cap_Mt=v/1e6*ratio*dm*rem*add,cost_USD_t=a['crop_delivered_USD_t']))
  v,y,f=fao('forestry','Wood chips, particles and residues','Production','m3',2024); rows.append(dict(pool='mill residues',type='wood',observed=v,observed_unit='m3',year=y,flag=f,cap_Mt=v/1e6*a['wood_density_dry_t_m3']*a['wood_additional_fraction'],cost_USD_t=a['forest_mill_USD_t']))
  v,y,f=fao('forestry','Industrial roundwood','Production','m3',2024); rows.append(dict(pool='logging residues',type='wood',observed=v,observed_unit='m3',year=y,flag=f,cap_Mt=v/1e6*a['wood_density_dry_t_m3']*a['logging_residue_to_industrial_roundwood']*a['logging_ecological_fraction']*a['logging_additional_fraction'],cost_USD_t=a['forest_logging_USD_t']))
- for name,typ,cap,cost in [('wildfire treatment biomass','wood',a['thinning_treated_Mha_y']*a['thinning_recovered_dry_t_ha'],a['thinning_cost_USD_t']),('extra timber','wood',a['forest_extra_harvest_Mt_dry'],120),('energy plantations','wood',a['forest_plantation_Mt_dry'],100),('offshore seaweed','seaweed',a['seaweed_farm_ha']*a['seaweed_yield_dry_t_ha']/1e6,a['seaweed_delivered_USD_t']),('new hemp','crop',a['hemp_new_ha']*a['hemp_stalk_dry_t_ha']/1e6,100)]: rows.append(dict(pool=name,type=typ,observed=np.nan,observed_unit='scenario only',year=np.nan,flag='scenario',cap_Mt=cap,cost_USD_t=cost))
+ for name,typ,cap,cost in [('wildfire treatment biomass','wood',a['thinning_treated_Mha_y']*a['thinning_recovered_dry_t_ha'],a['thinning_cost_USD_t']),('extra timber','wood',a['forest_extra_harvest_Mt_dry'],120),('energy plantations','wood',a['forest_plantation_Mt_dry'],100),('offshore seaweed','seaweed',a['seaweed_farm_ha']*a['seaweed_yield_dry_t_ha']/1e6,a['seaweed_delivered_USD_t']),('new hemp','crop',a['hemp_new_ha']*a['hemp_stalk_dry_t_ha']/1e6,a.get('hemp_delivered_USD_t',100))]: rows.append(dict(pool=name,type=typ,observed=np.nan,observed_unit='scenario only',year=np.nan,flag='scenario',cap_Mt=cap,cost_USD_t=cost))
  return pd.DataFrame(rows)
 
 class LP:
@@ -105,10 +105,16 @@ def solve(a,name='central',include_avbunk=False):
    if row.type=='wood' and route=='htl': continue
    harvester_cost=(a['grid_harvester_capex_USD']*(crf(r,a['grid_harvester_life_y'])+a['grid_harvester_om_fraction'])/a['grid_harvester_dry_t_unit_year']) if row.type=='seaweed' and not a.get('grid_harvester_cost_in_delivered_feedstock',False) else 0
    k=P.var(f'{route}:{row.pool}',(row.cost_USD_t+a[route+'_nonenergy_USD_t']+harvester_cost)/1000); pool.append(k); bio_names.append((k,row.type,row.pool)); E[k]=-a[route+'_electric_TWh_Mt']-(a['grid_harvester_electric_MWh_t'] if row.type=='seaweed' else 0); H[k]=-a[route+'_H2_Mt_Mt']; V[k]=-a[route+'_steam_TWh_Mt']; D[k]=-a.get(route+'_drying_TWh_Mt',0); J[k]=a[route+'_liquid_TWh_Mt']*a[route+'_jet_fraction']; L[k]=a[route+'_liquid_TWh_Mt']*(1-a[route+'_jet_fraction']);
+   if row.pool=='new hemp' and a.get('hemp_active_v17'):
+    E[k]-=a['hemp_active_v17']['seed_per_stalk']*a['hemp_active_v17']['seed_processing_MWh_t']
    if row.type in ['crop','wood']:
     for i in range(3): nutrient[i][k]=a[row.type+'_npk_t_per_t'][i]*(1-sum(v[i] for v in fractions(a,route,row.type).values()))
     carbon[k]=a[row.type+'_stable_C_t_t']-sum(stable_streams(a,route,row.type).values())
+    if row.pool=='new hemp' and a.get('hemp_active_v17'):
+     for i in range(3):nutrient[i][k]+=a['hemp_active_v17']['seed_per_stalk']*a['hemp_active_v17']['seed_npk_t_t'][i]
   P.le(dict.fromkeys(pool,1),row.cap_Mt,'cap:'+row.pool)
+ if a.get('minimum_hemp_Mt',0)>0:
+  P.le({k:-1 for k,typ,pool in bio_names if pool=='new hemp'},-a['minimum_hemp_Mt'],'conditional minimum hemp deployment')
  if a.get('minimum_fuel_seaweed_Mt',0)>0:
   P.le({k:-1 for k,typ,pool in bio_names if typ=='seaweed'},-a['minimum_fuel_seaweed_Mt'],'conditional minimum seaweed deployment')
  # separate potential food and nearshore accounts; no food or nutrient sale revenue
@@ -156,6 +162,8 @@ def solve(a,name='central',include_avbunk=False):
   carbon_market_power_TWh=sum(x[k]*fate['markets'][m]['electric_MWh_t'] for m,k in fatevars.items())
   carbon_market_emissions_Mt=sum(x[k]*fate['markets'][m]['nonenergy_kgCO2e_t']/1000 for m,k in fatevars.items())
   emissions+=-retained_fossil_C*44/12*a['carbon_oxidation_fraction']+carbon_market_emissions_Mt
+ if a.get('hemp_active_v17'):
+  hemp=sum(x[k] for k,typ,pool in bio_names if pool=='new hemp'); emissions+=hemp*a['hemp_active_v17']['extra_supply_kgCO2e_t_stalk']/1000
  if pools is not None: emissions+=sum(x['co2:'+k]*v['kgCO2e_t']/1000 for k,v in pools.items())
  grid=d[d.fuel=='ELECTRICITY'] if a.get('matched_existing_grid',False) else d.iloc[:0]
  matched=d[(d.fuel.eq('ELECTRICITY') & a.get('matched_existing_grid',False)) | (d.subsector.eq('PIPELINE') & a.get('pipeline_unchanged',False))]

@@ -18,3 +18,6 @@
 
 ## Owner-inclusive extension
 Russia-specific matched BEV/FCEV/ICE purchase prices, useful lives, maintenance, annual utilization, charging sites, hydrogen refuelling and machinery/vessel duty cycles remain unverified. Service-equivalent equipment counts are not fleet census data except the passenger-car stock proxy. The highest adoption bounds remain binding. The 128 draws address annual cost uncertainty at the selected mix, not chronological selection uncertainty. V16 applies a common central recourse uplift and multiplier sensitivities; individual chronological outcomes remain unverified. The FOAK cost stress is illustrative. Actual V16 repository commit and archival DOI not yet established. Full expanded end-to-end rerun and Windows execution outstanding.
+
+## Industrial hemp
+Russian site-specific seed-maturity stalk and seed yields, licensed cultivar and food-grade safety, land availability and existing crop displacement, water, actual delivered and processing costs, N/P/K and stable-carbon coefficients, full lifecycle land-use effects and finished fuel yield are unverified. No food revenue or environmental credit is assumed. The proposed areas are stress cases, not mapped farm parcels.

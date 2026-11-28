@@ -1,0 +1,74 @@
+zero_hemp 0.0 0.0 0.0 77.10906987307918 3.2586256258811863
+seed_area_scale 6357.0 0.012714 0.0004290975 77.10740967454113 3.2510449033811857
+50k_optional 50000.0 0.1 0.003375 77.09601183832979 3.199000625881187
+250k_optional 250000.0 0.5 0.016875 77.04377969933222 2.960500625881186
+1M_optional 1000000.0 2.0 0.0675 76.84790917809138 2.0661256258811873
+250k_lower_cost 250000.0 0.5 0.016875 76.99377969933222 2.960500625881186
+1M_lower_cost 1000000.0 2.0 0.0675 76.64790917809138 2.0661256258811873
+250k_required 250000.0 0.5 0.016875 77.04377969933222 2.960500625881186
+1M_required 1000000.0 2.0 0.0675 76.84790917809138 2.0661256258811873
+250k_low_yield_required 250000.0 0.375 0.011250000000000001 77.08398870017565 3.0350318758811854
+250k_high_yield_required 250000.0 0.75 0.028125 76.9633616976454 2.8114381258811876
+CHRONO 250k_required optimal 82.69880649277061
+CHRONO 1M_required optimal 82.49853912243776
+CHRONO 1M_lower_cost optimal 82.29853912243776
+test_aviation (__main__.Tests.test_aviation) ... ok
+test_chronological (__main__.Tests.test_chronological) ... ok
+test_co2 (__main__.Tests.test_co2) ... ok
+test_demand_match (__main__.Tests.test_demand_match) ... ok
+test_draws (__main__.Tests.test_draws) ... ok
+test_edgar_evidence (__main__.Tests.test_edgar_evidence) ... ok
+test_figure_files (__main__.Tests.test_figure_files) ... ok
+test_fire (__main__.Tests.test_fire) ... ok
+test_food (__main__.Tests.test_food) ... ok
+test_greenhouse_heat (__main__.Tests.test_greenhouse_heat) ... ok
+test_hourly_balance (__main__.Tests.test_hourly_balance) ... ok
+test_hourly_profiles (__main__.Tests.test_hourly_profiles) ... ok
+test_htl_methane (__main__.Tests.test_htl_methane) ... ok
+test_lp (__main__.Tests.test_lp) ... ok
+test_no_duplicates (__main__.Tests.test_no_duplicates) ... ok
+test_nutrient_ledger (__main__.Tests.test_nutrient_ledger) ... ok
+test_nutrient_partition (__main__.Tests.test_nutrient_partition) ... ok
+test_observed_inputs (__main__.Tests.test_observed_inputs) ... ok
+test_prices (__main__.Tests.test_prices) ... ok
+test_pyrolysis (__main__.Tests.test_pyrolysis) ... ok
+test_qualified_pyro (__main__.Tests.test_qualified_pyro) ... ok
+test_regional_screens (__main__.Tests.test_regional_screens) ... ok
+test_resource_caps (__main__.Tests.test_resource_caps) ... ok
+test_road_geometry (__main__.Tests.test_road_geometry) ... ok
+test_road_optimization (__main__.Tests.test_road_optimization) ... ok
+test_scenarios (__main__.Tests.test_scenarios) ... ok
+test_units (__main__.Tests.test_units) ... ok
+test_v11_boundary (__main__.Tests.test_v11_boundary) ... ok
+test_weather_draw_pairs (__main__.Tests.test_weather_draw_pairs) ... ok
+test_weather_evidence (__main__.Tests.test_weather_evidence) ... ok
+test_weather_solve (__main__.Tests.test_weather_solve) ... ok
+test_weather_update (__main__.Tests.test_weather_update) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 1.153s
+
+OK
+REPRODUCED scenario_results.csv
+REPRODUCED sensitivity_draws.csv
+REPRODUCED transport_demand.csv
+REPRODUCED resource_caps.csv
+REPRODUCED food_heat_screen.csv
+REPRODUCED central_variables.csv
+REPRODUCED central_constraints.csv
+REPRODUCED nutrient_balance.csv
+REPRODUCED nutrient_by_feedstock.csv
+REPRODUCED capture_relaxation_v12.csv
+REPRODUCED dac_heat_sensitivity_v12.csv
+PASS: offline model checks; not field validation or Windows execution.
+PASS: 2268 menu cases, 14 minima, modal share closure
+PASS: 27 chronological cases, hourly feasibility and balance residuals
+PASS: 28 reactor cases, heat closure, fuel-resource ratios
+PASS: 24 carbon cases, carbon fate, oxidation, soil restitution
+PASS: marine area, harvester energy, unit counts and map footprint inventory
+PASS: paired fuel repricing, export costs and emissions screen
+PASS: 512 distinct owner-inclusive cases; 406 feasible; selected annual minimum 77.10906987 BUSD
+PASS: 128 draws, 128 feasible; 16 below reference; quantiles [55.99338516197249, 83.63611278518512, 107.90997976463842]
+PASS: both chronological solves; owner, delivery, conditional repricing, export identities and regional ammonia field
+PASS: 640 uplift-adjusted rows, matched comparators, quantiles, parity counts and central chronology identity
+PASS: 11 hemp scenarios, observed inventory, area/mass/protein/CO2 identities, 44 nutrient balances and 3 chronological cases with 43,824 hours each.
