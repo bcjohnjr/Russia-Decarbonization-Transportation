@@ -1,0 +1,681 @@
+FIPSCODE,GEOGRAPHY,PRODUCT,ACTIVITY,UNIT,UNIT_DESCRIPTION,FREQUENCY,DATE,DATAVALUE_UNROUNDED,SOURCE_NAME,NOTE
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-1992,16481.51,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-1993,16184.86,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-1994,15213.7,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-1995,14507.4,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-1996,13085.6201,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-1997,12298.44875,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-1998,12603.57035,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-1999,12582.38135,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2000,13058.7807,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2001,12905.5136,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2002,13564.13835,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2003,14204.3993,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2004,14567.08435,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2005,14330.47385,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2006,15223.94335,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2007,15226.76855,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2008,15545.663,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2009,13504.80915,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2010,16333.54065,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2011,16872.0944,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2012,16561.3224,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2013,16308.82015,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2014,16217.00115,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2015,15538.24685,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2016,15490.71326,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2017,15857.9646,Gazprom,
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2018,16676.96759,Gazprom,
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2019,16280.46614,Gazprom,
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2020,15614.21371,Gazprom,
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2021,17421.2203,Gazprom,
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2022,16462.4668,Gazprom,
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2023,16754.96787,Gazprom,
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2024,17634.94875,International Energy Agency (IEA),
+RS,Russia,dry natural gas,consumption,BCF,billion cubic feet,A,01-Jan-2025,16946.55527,International Energy Agency (IEA),
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-1992,466.7043904,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-1993,458.3041979,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-1994,430.8040091,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-1995,410.8038204,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-1996,370.543497,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-1997,348.2532867,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-1998,356.8933682,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-1999,356.2933626,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2000,369.7834899,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2001,365.4434489,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2002,384.0936249,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2003,402.223796,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2004,412.4938929,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2005,405.7938297,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2006,431.0940685,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2007,431.1740692,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2008,440.2041545,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2009,382.4136091,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2010,462.514365,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2011,477.7645089,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2012,468.9644259,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2013,461.8143584,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2014,459.2143339,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2015,439.9941525,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2016,438.6481512,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2017,449.047551,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2018,472.239133,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2019,461.0114623,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2020,442.1452944,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2021,493.3140228,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2022,466.165147,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2023,474.447855,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2024,499.3661386,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,BCM,billion cubic meters,A,01-Jan-2025,479.873006,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,418.649682,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,411.1144241,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,386.4458212,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,368.8705533,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,332.7198482,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,312.7049364,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,320.4630718,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,319.9243124,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,332.0374197,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,328.1403933,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,344.8868314,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,361.1663447,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,376.6285437,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,370.5110349,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,393.6114789,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,393.6845238,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,401.9294649,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,349.163668,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,422.2998564,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,436.2240371,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,428.1891,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,421.6607137,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,419.286755,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,401.737722,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,400.5087523,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,410.0039494,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,431.1790793,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,420.9276274,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,403.7018274,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,450.4215582,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,425.6332117,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,433.1957582,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2024,455.9474571,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2025,438.1492054,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1992,16.61336208,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1993,16.31433888,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1994,15.3354096,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1995,14.6379666,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1996,13.20339068,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1997,12.40913479,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1998,12.71700248,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1999,12.69562278,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,13.17630973,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,13.02166322,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,13.6862156,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,14.33223889,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,14.94582854,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,14.70306617,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,15.61976588,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,15.62266453,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,15.94985024,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,13.85593419,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,16.75821271,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,17.31076885,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,16.99191678,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,16.73284947,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,16.63864318,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,15.94224127,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,15.89347181,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,16.27027168,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,17.11056875,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,16.70375826,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,16.02018327,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,17.87417203,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,16.89049094,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,17.19059703,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2024,18.09345742,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2025,17.38716571,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-1992,17528024.89,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-1993,17212538.72,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-1994,16179713.65,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-1995,15443872.33,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-1996,13930314.61,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-1997,13092330.28,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-1998,13417147.9,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-1999,13394591.12,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2000,13901742.69,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2001,13738581.99,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2002,14439721.86,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2003,15121312.53,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2004,15768683.88,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2005,15512556.01,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2006,16479725.41,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2007,16482783.65,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2008,16827982.84,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2009,14618784.46,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2010,17680850.4,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2011,18263827.99,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2012,17927421.25,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2013,17654090.77,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2014,17554697.87,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2015,16819954.95,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2016,16768500.45,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2017,17166045.36,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2018,18052605.7,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2019,17623397.91,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2020,16902188.12,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2021,18858249.81,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2022,17820411.32,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2023,18137040.01,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2024,19089608.14,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,consumption,TJ,terajoules,A,01-Jan-2025,18344430.94,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-1992,6868.77,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-1993,6342.57,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-1994,6494.43,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-1995,6787.54,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-1996,6941.5164,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-1997,6708.08425,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-1998,7020.97515,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-1999,7160.4694,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2000,6590.4853,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2001,6316.4409,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2002,6198.13565,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2003,6789.6619,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2004,7218.73915,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2005,7861.47215,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2006,8401.79165,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2007,8187.07645,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2008,8380.2495,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2009,7122.68235,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2010,6466.1765,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2011,6642.7515,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2012,6310.7905,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2013,6875.8305,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2014,6662.887084,International Energy Agency (IEA),
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2015,7055.654809,International Energy Agency (IEA),
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2016,7545.209033,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2017,7925.520372,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2018,8534.530234,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2019,9078.462031,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2020,8455.965215,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2021,8858.857624,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2022,9373.6049,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2023,4594.141692,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2024,5356.634001,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCF,billion cubic feet,A,01-Jan-2025,5180.430946,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-1992,194.5019064,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-1993,179.6015817,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-1994,183.9017781,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-1995,192.201729,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-1996,196.5618551,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-1997,189.9517927,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-1998,198.8118763,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-1999,202.7619136,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2000,186.6217613,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2001,178.861688,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2002,175.5116564,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2003,192.2618145,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2004,204.4119292,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2005,222.6121009,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2006,237.9122453,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2007,231.8321879,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2008,237.3022396,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2009,201.6919035,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2010,183.101728,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2011,188.1017752,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2012,178.7016865,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2013,194.7018375,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2014,188.6719515,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2015,199.7938949,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2016,213.6565268,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2017,224.4257446,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2018,241.6709834,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2019,257.0734167,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2020,239.4462698,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2021,250.8549124,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2022,265.430932,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2023,130.0916056,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2024,151.6829833,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,BCM,billion cubic meters,A,01-Jan-2025,146.6934684,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,174.4748131,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,161.108716,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,164.9661381,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,172.4114758,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,176.4975802,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,170.5622475,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,178.517928,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,182.0647607,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,167.5721328,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,160.6041778,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,157.5961045,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,172.6364712,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,186.6388049,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,203.2565156,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,217.2263494,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,211.6749383,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,216.6693821,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,184.1552789,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,167.1814744,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,171.7467795,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,163.1640058,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,177.7729823,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,157.5943336,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,169.3728208,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,180.6462896,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,204.9124673,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,220.6582743,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,234.7215031,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,218.6269941,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,229.0436827,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,242.3523526,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,118.7804542,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2024,138.4945137,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2025,133.9388251,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-1992,6.92372016,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-1993,6.39331056,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-1994,6.54638544,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-1995,6.84184032,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-1996,7.003990048,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-1997,6.768457008,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-1998,7.084163926,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-1999,7.224913625,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2000,6.649799668,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2001,6.373288868,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2002,6.253918871,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2003,6.850768857,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2004,7.406426368,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2005,8.065870426,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2006,8.620238233,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2007,8.399940438,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2008,8.598135987,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2009,7.307872091,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2010,6.634297089,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2011,6.815463039,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2012,6.474871053,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2013,7.054602093,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2014,6.253848594,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2015,6.721256745,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2016,7.168624141,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2017,8.131583902,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2018,8.75642802,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2019,9.314502044,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2020,8.675820311,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2021,9.089187922,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2022,9.617318627,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2023,4.713589376,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2024,5.495906485,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,QBTU,quadrillion Btu,A,01-Jan-2025,5.315122151,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-1992,7304911.477,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-1993,6745299.724,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-1994,6906802.272,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-1995,7218523.672,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-1996,7389600.691,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-1997,7141100.18,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-1998,7474188.611,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-1999,7622687.404,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2000,7015910.058,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2001,6724175.721,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2002,6598233.707,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2003,7227943.778,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2004,7814193.486,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2005,8509943.799,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2006,9094832.799,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2007,8862406.32,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2008,9071513.695,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2009,7710213.22,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2010,6999553.972,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2011,7190694.168,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2012,6831350.599,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2013,7442999.226,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2014,6598159.56,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2015,7091301.266,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2016,7563298.856,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2017,8579275.187,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2018,9238520.631,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2019,9827319.896,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2020,9153474.995,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2021,9589600.913,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2022,10146808.3,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2023,4973100.058,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2024,5798488.302,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,exports,TJ,terajoules,A,01-Jan-2025,5607750.732,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-1992,734.55,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-1993,713.36,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-1994,257.8,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-1995,289.58,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-1996,162.449,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-1997,105.945,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-1998,70.63,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-1999,150.08875,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2000,314.3035,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2001,0,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2002,77.693,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2003,486.6407,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2004,794.5875,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2005,967.631,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2006,1889.3525,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2007,1818.7225,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2008,1984.703,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2009,1317.2495,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2010,1341.97,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2011,1306.655,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2012,1130.08,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2013,1045.324,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2014,844.0285,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2015,557.977,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2016,562.7444845,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2017,557.3766501,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2018,578.5351441,International Energy Agency (IEA),
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2019,678.1846376,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2020,454.3027147,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2021,526.7580066,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2022,218.1859143,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2023,213.8520044,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2024,204.2967134,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCF,billion cubic feet,A,01-Jan-2025,37.06620318,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-1992,20.80013967,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-1993,20.20010569,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-1994,7.300083053,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-1995,8.199992438,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-1996,4.600043413,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-1997,3.000028313,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-1998,2.000018875,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-1999,4.25004011,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2000,8.900083995,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2002,2.200020763,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2003,13.78013005,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2004,22.50021235,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2005,27.40025859,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2006,53.50050492,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2007,51.50048604,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2008,56.2005304,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2009,37.30035203,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2010,38.00035863,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2011,37.00034919,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2012,32.00030201,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2013,29.60027936,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2014,23.90022556,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2015,15.80014912,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2016,15.93514924,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2017,15.7831491,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2018,16.38229093,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2019,19.20405035,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2020,12.86442028,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2021,14.91612567,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2022,6.178337066,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2023,6.055614404,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2024,5.785038694,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,BCM,billion cubic meters,A,01-Jan-2025,1.04959799,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,18.65843141,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,18.12018056,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,6.548422324,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,7.362968886,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,4.130488751,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,2.693797012,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,1.795864674,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,3.816212433,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,7.991597801,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,1.975451142,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,12.37350761,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,20.54387315,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,25.01787219,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,48.84876504,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,47.02264298,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,51.31402982,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,34.05717637,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,34.69631909,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,33.78325806,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,29.21795292,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,27.02660645,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,21.82215859,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,14.42636425,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,14.54962645,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,14.41084235,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,14.95789024,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,17.53430449,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,11.74588996,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,13.61920451,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,5.641145558,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,5.529093335,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2024,5.282043531,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,MMTOE,million metric tons of oil equivalent,A,01-Jan-2025,0.9583379756,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-1992,0.7404264,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-1993,0.71906688,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-1994,0.2598624,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-1995,0.29218622,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-1996,0.163911041,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-1997,0.106898505,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-1998,0.07126567,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-1999,0.1514395488,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2000,0.3171322315,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2002,0.078392237,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2003,0.4910204663,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2004,0.815246775,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2005,0.992789406,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2006,1.938475665,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2007,1.866009285,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2008,2.036305278,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2009,1.351497987,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2010,1.37686122,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2011,1.34062803,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2012,1.15946208,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2013,1.072502424,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2014,0.865973241,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2015,0.572484402,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2016,0.5773758411,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2017,0.571868443,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2018,0.5935770578,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2019,0.6958174382,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2020,0.4661145853,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2021,0.5404537148,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2022,0.2238587481,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2023,0.2194121565,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2024,0.2096084279,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,QBTU,quadrillion Btu,A,01-Jan-2025,0.0380299245,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-1992,781191.2068,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-1993,758655.7202,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-1994,274169.346,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-1995,308272.7815,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-1996,172935.3031,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-1997,112783.8933,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-1998,75189.26222,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-1999,159777.1822,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2000,334592.2169,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2002,82708.18845,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2003,518054.0167,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2004,860130.8813,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2005,1047448.273,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2006,2045200.096,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2007,1968744.017,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2008,2148415.801,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2009,1425905.861,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2010,1452665.488,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2011,1414437.449,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2012,1223297.253,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2013,1131549.959,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2014,913650.1361,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2015,604003.0189,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2016,609163.7603,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2017,603353.1477,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2018,626256.9489,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2019,734126.2605,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2020,491776.9212,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2021,570208.8548,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2022,236183.4823,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2023,231492.0799,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2024,221148.5987,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,imports,TJ,terajoules,A,01-Jan-2025,40123.69438,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-1992,22615.73,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-1993,21814.08,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-1994,21450.33,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-1995,21005.36,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-1996,19864.6875,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-1997,18900.588,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-1998,19553.9155,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-1999,19592.762,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2000,19334.9625,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2001,19221.9545,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2002,19684.581,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2003,20507.4205,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2004,20991.236,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2005,21224.315,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2006,21736.3825,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2007,21595.1225,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2008,21515,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2009,19303,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2010,21457.74715,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2011,22208.1909,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2012,21742.0329,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2013,22139.32665,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2014,21468.34165,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2015,21531.20235,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2016,21750.04755,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2017,23539.30276,International Energy Agency (IEA),
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2018,24673.47889,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2019,25035.53021,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2020,23598.69998,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2021,25872.73326,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2022,22916.35739,British Petroleum,
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2023,21103.70731,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2024,22673.46303,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCF,billion cubic feet,A,01-Jan-2025,21970.58568,"Energy Information Administration, United States",
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-1992,640.4061572,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-1993,617.7059571,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-1994,607.4057041,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-1995,594.8055569,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-1996,562.5053087,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-1997,535.205051,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-1998,553.7052256,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-1999,554.805236,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2000,547.5051671,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2001,544.3051369,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2002,557.4052606,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2003,580.7054805,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2004,594.4056098,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2005,601.005672,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2006,615.5058089,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2007,611.5057711,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2008,609.2369546,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2009,546.6000899,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2010,607.6157344,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2011,628.865935,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2012,615.6658104,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2013,626.9159166,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2014,607.9157373,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2015,609.6957541,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2016,615.8927599,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2017,666.5588253,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2018,698.6751168,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2019,708.9272685,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2020,668.2407673,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2021,732.6342188,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2022,648.9189768,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2023,597.5904426,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2024,642.0409745,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,BCM,billion cubic meters,A,01-Jan-2025,622.1377044,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,574.4660637,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,554.1032136,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,544.863537,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,533.5607772,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,505.0869397,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,480.5733869,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,497.1851351,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,498.1728607,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,491.6179546,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,488.7445712,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,500.5074848,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,521.4293082,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,542.7234755,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,548.7496783,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,561.9890632,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,558.3368191,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,556.2652707,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,499.0745303,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,554.7850117,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,574.1875585,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,562.135153,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,572.4070895,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,555.05893,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,556.6841786,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,562.3423697,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,637.1902096,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,667.8914557,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,677.6918971,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,638.7980452,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,700.354318,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,620.3275738,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,571.2605774,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2024,613.7526166,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2025,594.7262856,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1992,22.79665584,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1993,21.98859264,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1994,21.62193264,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1995,21.17340288,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1996,20.04346969,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1997,19.07069329,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1998,19.72990074,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1999,19.76909686,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2000,19.50897716,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2001,19.39495209,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2002,19.86174223,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2003,20.69198728,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2004,21.53700814,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2005,21.77614719,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2006,22.30152844,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2007,22.15659568,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2008,22.07439,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2009,19.804878,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2010,22.01564858,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2011,22.78560386,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2012,22.30732576,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2013,22.71494914,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2014,22.02651853,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2015,22.09101361,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2016,22.31554878,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2017,25.28575112,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2018,26.50407503,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2019,26.89298798,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2020,25.34955519,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2021,27.79230552,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2022,24.61658765,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2023,22.66945186,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2024,24.35567226,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2025,23.60064642,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-1992,24051745.16,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-1993,23199193.36,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-1994,22812346.58,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-1995,22339122.63,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-1996,21146980,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-1997,20120646.57,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-1998,20816147.25,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-1999,20857501.34,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2000,20583060.53,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2001,20462757.71,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2002,20955247.38,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2003,21831202.29,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2004,22722746.48,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2005,22975051.54,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2006,23529358.11,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2007,23376445.95,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2008,23289714.36,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2009,20895252.44,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2010,23227738.88,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2011,24040084.71,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2012,23535474.59,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2013,23965540.04,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2014,23239207.29,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2015,23307253.2,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2016,23544150.35,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2017,26677879.71,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2018,27963279.48,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2019,28373604.36,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2020,26745196.57,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2021,29322434.6,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2022,25971874.87,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2023,23917537.86,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2024,25696594.56,"Energy Information Administration, United States",Derived
+RS,Russia,dry natural gas,production,TJ,terajoules,A,01-Jan-2025,24900000.14,"Energy Information Administration, United States",Derived

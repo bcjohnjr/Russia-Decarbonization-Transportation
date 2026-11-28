@@ -1,0 +1,78 @@
+﻿source,kind,status,matched_rows,error
+raw/weather/daily/kaliningrad_1991_1995.json,weather,OK,1826,
+raw/weather/daily/kaliningrad_1996_2000.json,weather,OK,1827,
+raw/weather/daily/kaliningrad_2001_2005.json,weather,OK,1826,
+raw/weather/daily/kaliningrad_2006_2010.json,weather,OK,1826,
+raw/weather/daily/kaliningrad_2011_2015.json,weather,OK,1826,
+raw/weather/daily/kaliningrad_2016_2020.json,weather,OK,1827,
+raw/weather/daily/kaliningrad_2021_2025.json,weather,OK,1826,
+raw/weather/daily/petersburg_1991_1995.json,weather,OK,1826,
+raw/weather/daily/petersburg_1996_2000.json,weather,OK,1827,
+derived/weather/daily/kaliningrad_1991_1995.csv,weather,SKIPPED_DUPLICATE_SOURCE,0,
+derived/weather/daily/kaliningrad_1996_2000.csv,weather,SKIPPED_DUPLICATE_SOURCE,0,
+derived/weather/daily/kaliningrad_2001_2005.csv,weather,SKIPPED_DUPLICATE_SOURCE,0,
+derived/weather/daily/kaliningrad_2006_2010.csv,weather,SKIPPED_DUPLICATE_SOURCE,0,
+derived/weather/daily/kaliningrad_2011_2015.csv,weather,SKIPPED_DUPLICATE_SOURCE,0,
+derived/weather/daily/kaliningrad_2016_2020.csv,weather,SKIPPED_DUPLICATE_SOURCE,0,
+derived/weather/daily/kaliningrad_2021_2025.csv,weather,SKIPPED_DUPLICATE_SOURCE,0,
+derived/weather/daily/petersburg_1991_1995.csv,weather,SKIPPED_DUPLICATE_SOURCE,0,
+derived/weather/daily/petersburg_1996_2000.csv,weather,SKIPPED_DUPLICATE_SOURCE,0,
+weather/hourly,weather,MISSING,0,No usable files
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2000_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2001_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2002_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2003_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2004_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2005_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2006_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2007_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2008_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2009_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2010_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2011_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2012_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2013_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2014_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2015_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2016_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2017_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2018_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2019_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2020_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2021_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2022_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2023_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2024_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!EDGAR_2026_GHG_CO2_2025_bkl_AGRICULTURE_emi.nc,edgar,SKIPPED,0,Not supported
+raw/edgar/bkl_AGRICULTURE_emi_nc.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/EDGAR_AR5_GHG_1970_2025.zip!EDGAR_AR5_GHG_1970_2025.xlsx,edgar,OK,93,Candidate rows; units and sectors need review
+raw/edgar/EDGAR_AR5_GHG_1970_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/EDGAR_AR5g_F-gases_1990_2025.zip!EDGAR_AR5g_F-gases_1990_2025.xlsx,edgar,OK,26,Candidate rows; units and sectors need review
+raw/edgar/EDGAR_AR5g_F-gases_1990_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/EDGAR_CH4_1970_2025.zip!EDGAR_CH4_1970_2025.xlsx,edgar,OK,56,Candidate rows; units and sectors need review
+raw/edgar/EDGAR_CH4_1970_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/EDGAR_CH4_m_1970_2025.zip!EDGAR_CH4_m_1970_2025.xlsx,edgar,OK,2809,Candidate rows; units and sectors need review
+raw/edgar/EDGAR_CH4_m_1970_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/EDGAR_CO2bio_1970_2025.zip!EDGAR_CO2bio_1970_2025.xlsx,edgar,OK,18,Candidate rows; units and sectors need review
+raw/edgar/EDGAR_CO2bio_1970_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/EDGAR_CO2bio_m_1970_2025.zip!EDGAR_CO2bio_m_1970_2025.xlsx,edgar,OK,578,Candidate rows; units and sectors need review
+raw/edgar/EDGAR_CO2bio_m_1970_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/EDGAR_F-gases_1990_2025.zip!EDGAR_F-gases_1990_2025.xlsx,edgar,OK,75,Candidate rows; units and sectors need review
+raw/edgar/EDGAR_F-gases_1990_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/EDGAR_N2O_1970_2025.zip!EDGAR_N2O_1970_2025.xlsx,edgar,OK,57,Candidate rows; units and sectors need review
+raw/edgar/EDGAR_N2O_1970_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/EDGAR_N2O_m_1970_2025.zip!EDGAR_N2O_m_1970_2025.xlsx,edgar,OK,2853,Candidate rows; units and sectors need review
+raw/edgar/EDGAR_N2O_m_1970_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/IEA_EDGAR_CO2_1970_2025.zip!IEA_EDGAR_CO2_1970_2025.xlsx,edgar,OK,47,Candidate rows; units and sectors need review
+raw/edgar/IEA_EDGAR_CO2_1970_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/IEA_EDGAR_CO2_m_1970_2025.zip!IEA_EDGAR_CO2_m_1970_2025.xlsx,edgar,OK,2579,Candidate rows; units and sectors need review
+raw/edgar/IEA_EDGAR_CO2_m_1970_2025.zip!_readme.html,edgar,SKIPPED,0,Not supported
+raw/edgar/index.html,edgar,SKIPPED,0,Not a supported tabular format
+derived/faostat/crops_livestock.csv,faostat,COPIED,0,Already country-filtered by original collector; not revalidated
+derived/faostat/emissions_totals.csv,faostat,COPIED,0,Already country-filtered by original collector; not revalidated
+derived/faostat/fertilizers.csv,faostat,COPIED,0,Already country-filtered by original collector; not revalidated
+derived/faostat/food_balances.csv,faostat,COPIED,0,Already country-filtered by original collector; not revalidated
+derived/faostat/forestry.csv,faostat,COPIED,0,Already country-filtered by original collector; not revalidated
+derived/faostat/land_use.csv,faostat,COPIED,0,Already country-filtered by original collector; not revalidated
+derived/faostat/producer_prices.csv,faostat,COPIED,0,Already country-filtered by original collector; not revalidated
+derived/faostat/trade.csv,faostat,COPIED,0,Already country-filtered by original collector; not revalidated

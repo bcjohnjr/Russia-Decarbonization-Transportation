@@ -1,0 +1,595 @@
+FIPSCODE,GEOGRAPHY,PRODUCT,ACTIVITY,UNIT,UNIT_DESCRIPTION,FREQUENCY,DATE,DATAVALUE_UNROUNDED,SOURCE_NAME,NOTE
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-1992,7.414726273,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-1993,6.604003017,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-1994,6.082043586,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-1995,6.022794578,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-1996,5.881157546,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-1997,5.392865769,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-1998,5.119433523,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-1999,5.151996042,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,5.316051126,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,5.337823687,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,5.170921824,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,5.205164032,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,4.959854776,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,4.904207939,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,4.973248395,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,4.770460685,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,5.003547809,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,4.28828301,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,4.121763498,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,4.42202948,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,4.594792876,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,4.11017353,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,3.945839964,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,4.502217409,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,4.278693798,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,4.398653051,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,4.601795476,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,4.77657496,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,4.293906219,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,5.21399338,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,5.754894217,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,5.075745503,"Energy Information Administration, United States",Derived
+RS,Russia,coal,consumption,QBTU,quadrillion Btu,A,01-Jan-2024,5.692770875,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-1992,7.574643989,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-1993,6.87033237,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-1994,6.115188232,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-1995,5.889409734,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-1996,5.762919059,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-1997,5.505362579,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-1998,5.240617359,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-1999,5.634968154,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2000,5.74278165,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2001,5.930227169,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2002,5.682175598,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2003,6.12290655,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2004,6.160280454,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2005,6.729709061,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2006,6.748356448,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2007,6.84930965,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2008,7.246705942,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2009,6.528363449,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2010,7.061007789,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2011,6.998486442,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2012,7.771957729,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2013,8.278697649,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2014,8.503512861,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2015,8.847654395,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2016,9.136911534,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2017,9.834606669,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2018,10.40535561,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2019,10.5165844,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2020,9.651781077,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2021,10.46956892,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2022,10.19154603,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2023,10.63168464,"Energy Information Administration, United States",Derived
+RS,Russia,coal,production,QBTU,quadrillion Btu,A,01-Jan-2024,10.59997104,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1992,16.61336208,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1993,16.31433888,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1994,15.3354096,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1995,14.6379666,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1996,13.20339068,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1997,12.40913479,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1998,12.71700248,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-1999,12.69562278,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,13.17630973,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,13.02166322,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,13.6862156,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,14.33223889,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,14.94582854,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,14.70306617,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,15.61976588,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,15.62266453,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,15.94985024,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,13.85593419,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,16.75821271,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,17.31076885,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,16.99191678,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,16.73284947,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,16.63864318,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,15.94224127,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,15.89347181,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,16.27027168,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,17.11056875,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,16.70375826,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,16.02018327,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,17.87417203,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,16.89049094,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,17.19059703,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,consumption,QBTU,quadrillion Btu,A,01-Jan-2024,18.10980416,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1992,22.79665584,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1993,21.98859264,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1994,21.62193264,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1995,21.17340288,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1996,20.04346969,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1997,19.07069329,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1998,19.72990074,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-1999,19.76909686,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2000,19.50897716,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2001,19.39495209,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2002,19.86174223,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2003,20.69198728,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2004,21.53700814,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2005,21.77614719,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2006,22.30152844,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2007,22.15659568,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2008,22.07439,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2009,19.804878,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2010,22.01564858,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2011,22.78560386,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2012,22.30732576,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2013,22.71494914,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2014,22.02651853,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2015,22.09101361,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2016,22.31554878,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2017,25.28575112,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2018,26.50407503,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2019,26.89298798,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2020,25.34955519,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2021,27.79230552,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2022,24.61658765,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2023,22.66945186,"Energy Information Administration, United States",Derived
+RS,Russia,natural gas,production,QBTU,quadrillion Btu,A,01-Jan-2024,24.35567226,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-1992,1.25418962,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-1993,1.249089048,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-1994,1.02483984,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-1995,1.040558242,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-1996,1.139666906,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-1997,1.152682846,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-1998,1.084624921,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-1999,1.223388081,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,1.350734717,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,1.382778197,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,1.477210997,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,1.55462857,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,1.512905707,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,1.514774429,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,1.591888389,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,1.628692755,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,1.673461751,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,1.68138346,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,1.753356528,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,1.781041529,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,1.828039283,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,1.774022591,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,1.857594261,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,1.994689974,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,2.001670337,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,2.067586448,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,1.976412883,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,2.105803824,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,2.285408494,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,2.356297524,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,2.366202073,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,2.298702835,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,consumption,QBTU,quadrillion Btu,A,01-Jan-2024,2.283056826,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-1992,1.25418962,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-1993,1.249089048,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-1994,1.02483984,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-1995,1.040558242,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-1996,1.139666906,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-1997,1.152682846,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-1998,1.084624921,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-1999,1.223388081,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2000,1.350734717,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2001,1.382778197,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2002,1.477210997,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2003,1.55462857,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2004,1.512905707,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2005,1.514774429,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2006,1.591888389,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2007,1.628692755,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2008,1.673461751,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2009,1.68138346,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2010,1.753356528,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2011,1.781041529,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2012,1.828039283,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2013,1.774022591,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2014,1.857594261,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2015,1.994689974,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2016,2.001670337,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2017,2.067586448,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2018,1.976412883,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2019,2.105803824,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2020,2.285408494,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2021,2.356297524,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2022,2.366202073,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2023,2.298702835,"Energy Information Administration, United States",Derived
+RS,Russia,nuclear,production,QBTU,quadrillion Btu,A,01-Jan-2024,2.283056826,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-1992,1.740978985,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-1993,1.740387775,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-1994,1.520696998,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-1995,1.545831933,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-1996,1.568446013,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-1997,1.590575192,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-1998,1.536079514,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-1999,1.671225567,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2000,1.845310338,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2001,1.893533619,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2002,1.920891319,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2003,1.960831822,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2004,1.987116896,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2005,2.012781584,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2006,2.1112787,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2007,2.124362612,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2008,2.120039773,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2009,2.198544202,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2010,2.217225608,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2011,2.233017923,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2012,2.305398992,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2013,2.306925117,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2014,2.391607458,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2015,2.489515605,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2016,2.545296908,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2017,2.610004746,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2018,2.538491596,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2019,2.660873267,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2020,2.942694138,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2021,2.993574527,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2022,3.040339626,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2023,2.964577341,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",consumption,QBTU,quadrillion Btu,A,01-Jan-2024,2.993137006,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-1992,1.853933346,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-1993,1.853033237,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-1994,1.63262322,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-1995,1.64948621,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-1996,1.673798193,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-1997,1.697372135,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-1998,1.635623139,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-1999,1.786855224,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2000,1.936684621,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2001,2.00610323,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2002,2.059766899,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2003,2.105553578,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2004,2.132347343,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2005,2.13177413,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2006,2.212169448,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2007,2.254223547,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2008,2.262329766,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2009,2.30311416,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2010,2.350221151,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2011,2.375705397,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2012,2.424618046,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2013,2.421579507,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2014,2.487566876,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2015,2.597384648,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2016,2.657944442,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2017,2.727416641,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2018,2.657109495,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2019,2.802635615,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2020,3.054705981,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2021,3.143279956,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2022,3.101913166,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2023,3.044614868,"Energy Information Administration, United States",Derived
+RS,Russia,"nuclear, renewables, and other",production,QBTU,quadrillion Btu,A,01-Jan-2024,3.080237116,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-1992,9.32037666,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-1993,6.84827016,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-1994,5.552769455,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-1995,5.837708165,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-1996,5.678771454,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-1997,5.43147886,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-1998,5.154106235,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-1999,5.282896485,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,5.328103965,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,5.36454825,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,5.313461954,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,5.319533141,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,5.286031583,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,5.335765348,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,5.534945904,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,5.487763705,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,5.740772701,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,5.521553381,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,5.934786029,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,6.283443234,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,6.381065235,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,6.686291637,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,7.139472884,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,6.919438152,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,7.033789283,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,6.841326947,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,6.852024509,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,7.27679139,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,6.81882742,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,7.1562966,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,7.26872638,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,7.367095943,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,consumption,QBTU,quadrillion Btu,A,01-Jan-2024,7.488414175,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-1992,16.54476606,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-1993,14.55403399,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-1994,13.74772258,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-1995,13.28763654,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-1996,12.98171086,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-1997,13.12488847,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-1998,12.9895404,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-1999,13.05954111,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2000,14.01458697,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2001,15.12168546,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2002,16.57279116,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2003,18.36199981,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2004,20.08845788,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2005,20.58910351,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2006,20.76797028,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2007,21.4089476,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2008,20.89572998,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2009,21.19491542,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2010,21.67450829,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2011,21.90069544,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2012,22.33506356,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2013,22.61344273,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2014,22.78217085,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2015,23.15084177,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2016,23.72304732,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2017,23.66938663,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2018,23.99883988,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2019,24.18946373,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2020,22.15112992,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2021,22.66788965,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2022,23.10454664,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2023,22.96853438,"Energy Information Administration, United States",Derived
+RS,Russia,petroleum and other liquids,production,QBTU,quadrillion Btu,A,01-Jan-2024,22.22049512,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,884.2391143,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,793.9630399,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,717.9590976,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,706.7045042,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,663.5493334,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,625.5556533,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,618.0604714,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,624.9933566,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,646.7666542,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,645.5518739,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,657.4945053,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,675.7963828,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,684.8950402,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,679.2752637,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,711.6168491,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,705.7204672,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,726.1058908,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,651.7697686,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,731.593787,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,762.2685165,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,762.8711491,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,751.8605943,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,758.8994339,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,752.2933385,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,749.7189337,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,759.0176939,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,783.7793998,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,791.7202284,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,757.8926493,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,837.5844311,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,830.4381998,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,821.4561804,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2024,863.9454477,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-1992,35.089444,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-1993,31.50699983,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-1994,28.49091964,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-1995,28.04430128,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-1996,26.33176569,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-1997,24.82405461,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-1998,24.52662176,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-1999,24.80174088,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,25.66577516,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,25.61756878,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,26.09149069,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,26.81776789,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,27.1788318,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,26.95582104,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,28.23923888,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,28.00525153,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,28.81421052,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,25.86431478,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,29.03198784,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,30.24925949,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,30.27317389,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,29.83623976,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,30.11556349,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,29.85341243,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,29.7512518,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,30.12025642,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,31.10288033,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,31.41799788,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,30.07561104,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,33.23803653,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,32.95445116,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,32.59801582,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,QBTU,quadrillion Btu,A,01-Jan-2024,34.28412622,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-1992,37021323.26,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-1993,33241644.57,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-1994,30059511.51,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-1995,29588304.19,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-1996,27781483.51,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-1997,26190764.1,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-1998,25876955.83,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-1999,26167221.87,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2000,27078826.29,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2001,27027965.87,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2002,27527979.96,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2003,28294242.97,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2004,28675185.56,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2005,28439896.75,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2006,29793974.25,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2007,29547104.53,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2008,30400601.45,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2009,27288296.68,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2010,30630368.69,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2011,31914658.26,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2012,31939889.29,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2013,31478899.38,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2014,31773601.51,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2015,31497017.51,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2016,31389232.33,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2017,31778552.82,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2018,32815275.92,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2019,33147742.54,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2020,31731449.45,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2021,35067984.98,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2022,34768786.57,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2023,34392727.38,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,consumption,TJ,terajoules,A,01-Jan-2024,36171668.02,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,1228.983307,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,1140.683816,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,1086.541883,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,1058.380567,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,1019.622673,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,992.8208743,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,997.7943926,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,1014.294564,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,1038.2989,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,1069.796796,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,1113.228466,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,1191.497627,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,1257.914804,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,1290.891979,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,1311.134565,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,1327.238401,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,1322.452477,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,1255.726906,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,1338.132413,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,1362.301461,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,1381.918674,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,1411.898709,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,1406.130528,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,1428.48571,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,1457.378477,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,1550.206382,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,1601.820631,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,1622.894828,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,1517.195217,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,1614.61355,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,1537.541892,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,1494.694857,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2024,1518.435121,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-1992,48.76999923,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-1993,45.26599224,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-1994,43.11746667,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-1995,41.99993536,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-1996,40.4618978,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-1997,39.39831648,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-1998,39.59568163,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-1999,40.25046134,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2000,41.2030304,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2001,42.45296795,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2002,44.17647588,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2003,47.28244722,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2004,49.91809381,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2005,51.22673389,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2006,52.03002462,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2007,52.66907648,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2008,52.47915569,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2009,49.83127103,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2010,53.10138581,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2011,54.06049115,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2012,54.83896509,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2013,56.02866903,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2014,55.79976912,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2015,56.68689442,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2016,57.83345208,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2017,61.51716106,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2018,63.56538001,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2019,64.40167173,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2020,60.20717217,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2021,64.07304405,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2022,61.01459349,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2023,59.31428575,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,QBTU,quadrillion Btu,A,01-Jan-2024,60.25637554,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-1992,51455073.12,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-1993,47758150.03,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-1994,45491335.56,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-1995,44312277.61,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-1996,42689562.08,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-1997,41567424.38,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-1998,41775655.65,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-1999,42466484.81,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2000,43471498.37,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2001,44790252.29,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2002,46608649.43,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2003,49885622.67,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2004,52666377.03,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2005,54047065.4,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2006,54894581.98,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2007,55568817.39,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2008,55368440.35,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2009,52574774.14,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2010,56024927.88,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2011,57036837.58,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2012,57858171.07,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2013,59113375.17,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2014,58871872.98,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2015,59807839.73,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2016,61017522.1,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2017,64904040.81,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2018,67065026.21,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2019,67947360.67,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2020,63521929.37,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2021,67600640.12,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2022,64373803.96,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2023,62579884.32,"Energy Information Administration, United States",Derived
+RS,Russia,primary energy,production,TJ,terajoules,A,01-Jan-2024,63573841.67,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-1992,0.4867893654,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-1993,0.4912987268,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-1994,0.4958571581,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-1995,0.5052736905,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-1996,0.4287791074,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-1997,0.4378923457,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-1998,0.4514545928,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-1999,0.4478374858,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,0.4945756213,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,0.5107554217,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,0.4436803221,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,0.406203252,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,0.4742111891,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,0.4980071553,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,0.5193903104,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,0.4956698574,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,0.4465780221,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,0.5171607413,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,0.4638690803,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,0.4519763942,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,0.4773597093,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,0.5329025258,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,0.5340131966,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,0.494825631,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,0.5436265712,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,0.5424182982,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,0.5620787133,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,0.5550694429,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,0.6572856439,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,0.637277003,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,0.6741375536,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,0.6658745054,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,consumption,QBTU,quadrillion Btu,A,01-Jan-2024,0.71008018,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-1992,0.5997437265,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-1993,0.6039441889,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-1994,0.6077833802,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-1995,0.6089279677,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-1996,0.534131287,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-1997,0.5446892893,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-1998,0.5509982181,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-1999,0.5634671427,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2000,0.5859499039,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2001,0.6233250333,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2002,0.5825559021,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2003,0.5509250081,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2004,0.6194416361,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2005,0.6169997008,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2006,0.620281059,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2007,0.6255307929,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2008,0.5888680151,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2009,0.6217306992,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2010,0.596864623,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2011,0.5946638676,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2012,0.5965787631,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2013,0.6475569162,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2014,0.6299726153,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2015,0.602694674,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2016,0.656274105,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2017,0.6598301935,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2018,0.6806966115,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2019,0.6968317916,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2020,0.7692974865,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2021,0.7869824328,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2022,0.7357110933,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2023,0.7459120325,"Energy Information Administration, United States",Derived
+RS,Russia,renewables and other,production,QBTU,quadrillion Btu,A,01-Jan-2024,0.7971802899,"Energy Information Administration, United States",Derived

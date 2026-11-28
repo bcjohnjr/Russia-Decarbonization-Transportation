@@ -1,0 +1,881 @@
+FIPSCODE,GEOGRAPHY,PRODUCT,ACTIVITY,UNIT,UNIT_DESCRIPTION,FREQUENCY,DATE,DATAVALUE_UNROUNDED,SOURCE_NAME,NOTE
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MT,1000 metric tons,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-1992,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-1993,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-1994,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-1995,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-1996,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-1997,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-1998,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-1999,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2000,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2001,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2002,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2003,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2004,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2005,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,MBPD,thousand barrels per day,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2009,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2019,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,consumption,TJ,terajoules,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MT,1000 metric tons,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,QBTU,quadrillion Btu,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-1992,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-1993,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-1994,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-1995,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-1996,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-1997,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-1998,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-1999,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2000,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2001,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2002,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2003,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2004,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2005,0,"Energy Information Administration, United States",
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,MBPD,thousand barrels per day,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2019,0,"Energy Information Administration, United States",Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biofuels,production,TJ,terajoules,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MT,1000 metric tons,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2000,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2001,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2002,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2003,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2004,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2005,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,biomass-based diesel,consumption,MBPD,thousand barrels per day,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2009,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,consumption,TJ,terajoules,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MT,1000 metric tons,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,QBTU,quadrillion Btu,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2000,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2001,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2002,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2003,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2004,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2005,0,"Energy Information Administration, United States",
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,biomass-based diesel,production,MBPD,thousand barrels per day,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2009,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,biomass-based diesel,production,TJ,terajoules,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MT,1000 metric tons,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,QBTU,quadrillion Btu,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-1992,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-1993,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-1994,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-1995,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-1996,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-1997,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-1998,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-1999,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2000,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2001,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2002,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2003,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2004,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2005,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,fuel ethanol,consumption,MBPD,thousand barrels per day,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2009,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,consumption,TJ,terajoules,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MT,1000 metric tons,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MMTOE,million metric tons of oil equivalent,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,QBTU,quadrillion Btu,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-1992,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-1993,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-1994,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-1995,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-1996,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-1997,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-1998,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-1999,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2000,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2001,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2002,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2003,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2004,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2005,0,"Energy Information Administration, United States",
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2006,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2007,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2008,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2010,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2011,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2012,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2013,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2014,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2015,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2016,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2017,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2018,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,fuel ethanol,production,MBPD,thousand barrels per day,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),No Data
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-1992,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-1993,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-1994,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-1995,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-1996,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-1997,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-1998,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-1999,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2000,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2001,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2002,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2003,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2004,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2005,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2006,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2007,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2008,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2009,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2010,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2011,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2012,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2013,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2014,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2015,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2016,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2017,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2018,0,"Energy Information Administration, United States",Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2019,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2020,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2021,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2022,0,USDA Foreign Agricultural Service (GAIN),Derived
+RS,Russia,fuel ethanol,production,TJ,terajoules,A,01-Jan-2023,0,USDA Foreign Agricultural Service (GAIN),Derived

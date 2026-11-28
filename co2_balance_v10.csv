@@ -1,0 +1,3 @@
+pool,cap_Mt,used_Mt,nonenergy_price_USD_t,nonenergy_cost_BUSD,capture_electricity_TWh,capture_heat_TWh,supply_emissions_Mt,gross_fuel_cycle_uptake_Mt,gross_eventual_CO2_release_Mt,net_cycle_Mt
+biogenic,10,10.0,100,1.0,1.0,0.0,0.5,-10.0,10.0,0.0
+DAC,80,37.48954686,200,7.497909371999999,9.372386715,65.60670700499999,1.8744773429999997,-37.48954686,37.48954686,0.0
