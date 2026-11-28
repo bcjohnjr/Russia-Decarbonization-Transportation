@@ -1,0 +1,251 @@
+                  EIA_fuel_direct_CO2_Mt  EDGAR_direct_CO2_Mt  difference_Mt  relative_difference_pct
+IPCC_2006_sector                                                                                     
+1.A.3.a                        16.013904            17.205729      -1.191825                -6.926908
+1.A.3.b                       166.921189           170.950345      -4.029156                -2.356916
+1.A.3.c                        12.467988            13.785490      -1.317502                -9.557165
+1.A.3.d                         1.162406             1.275488      -0.113082                -8.865800
+1.A.3.e                        68.687203            72.898981      -4.211778                -5.777554
+sector                 item  year  FAO_CH4_Mt  EDGAR_CH4_Mt FAO_flag
+ 3.A.1 Enteric Fermentation  2024    1.497529      1.707811        E
+ 3.A.2    Manure Management  2024    0.297899      0.395206        E
+                     scenario  wind_cf  solar_cf                                                                       basis
+weather_sample_equal_capacity 0.168475  0.111110           equal installed capacity per sampled site; not national weighting
+  weather_sample_top_quartile 0.222666  0.135713 independent top 13 sites for each technology; no siting or land constraints
+ weather_sample_low_wind_year 0.155505  0.109807                          2025 lowest sampled portfolio wind year; paired PV
+  weather_sample_equal_no_gas 0.168475  0.111110                                    equal sampled portfolio; zero fossil gas
+Hourly sites 52 annual rows 260 source files 280
+PASS: resource-only prerequisite regenerated from 260 site-year profiles
+                               scenario  feasible  project_cost_BUSD  partial_emissions_Mt  shortfall_TWh_equivalent   wood_Mt  efuel_TWh
+                                central      True          79.574151            148.449582                  0.000000  3.919420 179.205837
+                          no_fossil_gas      True          91.794812             51.530647                  0.000000  3.919420 179.205837
+                                no_wood      True          80.898859            147.050076                  0.000000  0.000000 187.436619
+                 conservative_resources      True          84.161935            147.854705                  0.000000  1.468693 206.248625
+                  biomass_only_no_efuel     False                NaN                   NaN                179.205837  3.919420   0.000000
+     managed_wood_expansion_conditional      True          75.622025            149.209161                  0.000000 18.919420 147.705837
+              thinning_1Mha_conditional      True          76.970577            151.306140                  0.000000 11.919420 162.405837
+              thinning_3Mha_conditional      True          73.249464            145.233884                  0.000000 27.919420 128.805837
+               thinning_no_fire_benefit      True          76.970577            151.306140                  0.000000 11.919420 162.405837
+             thinning_high_fire_benefit      True          76.970577            151.306140                  0.000000 11.919420 162.405837
+                  thinning_adverse_fire      True          76.970577            151.306140                  0.000000 11.919420 162.405837
+                  both_aviation_entries      True         100.942695            153.882470                  0.000000  3.919420 250.752027
+                          severe_winter      True          85.543598            143.635980                  0.000000  3.919420 179.205837
+                     marine_conditional      True          79.381117            148.403504                  0.000000  3.919420 177.405837
+              light_water_reactor_proxy      True          83.300234            148.810263                  0.000000  3.919420 179.205837
+                     fast_reactor_proxy      True          83.633878            148.445170                  0.000000  3.919420 179.205837
+              molten_salt_reactor_proxy      True          80.137188            148.456200                  0.000000  3.919420 179.205837
+         high_temperature_reactor_proxy      True          80.631297            148.458406                  0.000000  3.919420 179.205837
+             fusion_electric_only_proxy      True          89.688572            150.616807                  0.000000  3.919420 179.205837
+                     high_forest_carbon      True          79.574151            153.936770                  0.000000  3.919420 179.205837
+        no_carbon_oxidation_conditional      True          79.574151             65.949582                  0.000000  3.919420 179.205837
+       htl_methane_recovery_conditional      True          79.427818            148.593549                  0.000000  3.919420 179.205837
+  htl_methane_no_fossil_gas_conditional      True          91.768783             51.674615                  0.000000  3.919420 179.205837
+        qualified_pyrolysis_soil_carbon      True          79.530151            148.449582                  0.000000  3.919420 179.205837
+      qualified_pyrolysis_no_fossil_gas      True          91.794812             51.530647                  0.000000  3.919420 179.205837
+                  low_nutrient_recovery      True          79.733212            148.629773                  0.000000  3.919420 179.205837
+         edgar_matched_fuel_sensitivity      True          83.149044            149.398403                  0.000000  3.919420 188.345859
+edgar_agriculture_inventory_sensitivity      True          79.574151            148.449582                  0.000000  3.919420 179.205837
+          weather_sample_equal_capacity      True          81.083311            142.945500                  0.000000  3.919420 179.205837
+            weather_sample_top_quartile      True          79.574151            148.449582                  0.000000  3.919420 179.205837
+           weather_sample_low_wind_year      True          81.083311            142.945500                  0.000000  3.919420 179.205837
+            weather_sample_equal_no_gas      True          94.012423             43.442764                  0.000000  3.919420 179.205837
+                             no_capture     False                NaN                   NaN                179.205837  3.919420   0.000000
+                        limited_capture     False                NaN                   NaN                 65.998290  3.919420 113.207547
+                    no_biogenic_capture      True          80.983728            147.990960                  0.000000  3.919420 179.205837
+                       low_capture_cost      True          75.825196            148.449582                  0.000000  3.919420 179.205837
+                      high_capture_cost      True          85.197583            148.449582                  0.000000  3.919420 179.205837
+                        dac_2050_energy      True          79.176219            148.346711                  0.000000  3.919420 179.205837
+                        dac_high_energy      True          80.531963            146.955499                  0.000000  3.919420 179.205837
+      with_international_marine_bunkers      True          98.867283            153.353100                  0.000000  3.919420 240.879568
+                          gas_price_low      True          78.324051            148.449582                  0.000000  3.919420 179.205837
+                         gas_price_high      True          83.741151            148.449582                  0.000000  3.919420 179.205837
+                     pipeline_unchanged      True          84.560378            246.860738                  0.000000  3.919420 179.205837
+                   pipeline_electrified      True          91.491666            160.324795                  0.000000  3.919420 179.205837
+                 existing_grid_replaced      True          81.276271            125.694712                  0.000000  3.919420 179.205837
+                 nuclear_build_envelope      True          80.845397            148.662811                  0.000000  3.919420 179.205837
+PASS: 260 complete UTC site-years, 52 matched resource averages, 6 residual screens, 24 storage/backup screens
+SOLVING top13_flexible
+top13_flexible 83.90201002346102 174.17948666320493
+SOLVING top13_fixed
+top13_fixed 84.70878934361639 179.61083259860155
+SOLVING equal_flexible
+equal_flexible 83.90201002346102 174.17948666320493
+SOLVING top13_no_gas
+top13_no_gas 96.8311215425447 249.80672696491712
+SOLVING top13_reserve10
+top13_reserve10 87.89546940169485 192.4022028676119
+SOLVING pipeline_electrified
+pipeline_electrified 97.43397333857853 224.53415366744954
+SOLVING existing_grid_replaced
+existing_grid_replaced 86.38644229445946 198.5798377399714
+SOLVING nuclear_build_envelope
+nuclear_build_envelope 133.67039660970443 73.24749999999999
+SOLVING with_international_marine_bunkers
+with_international_marine_bunkers 103.58840418707713 214.70052547284857
+      district  forest_fund_Mha  exploitation_forest_Mha  fire_2024_ha  fire_2023_ha  harvest_2025_Mm3  grain_2024_Mt  exposure_proxy  logging_cap_Mt  treatment_Mha_y_1pct  thinning_cap_Mt_1pct  grain_residue_proxy_Mt  grain_allocatable_proxy_Mt
+       Central          22.8310                  12.6959       2358.00        631.35           21.1435          29.42        0.000065        0.214078              0.006348              0.050784                3.261930                    3.261930
+     Northwest         112.9385                  70.5088       2587.29       2978.90           48.2463           1.20        0.000025        0.488494              0.035254              0.282035                0.133049                    0.133049
+         Volga          39.0862                  26.2741       6572.78       6062.63           27.1028          27.95        0.000162        0.274416              0.013137              0.105096                3.098944                    3.098944
+          Ural         112.0228                  87.4373      14010.74     530143.63           13.3821           6.43        0.002429        0.135494              0.043719              0.349749                0.712923                    0.712923
+       Siberia         298.7629                 141.9353     333998.15     192519.24           53.4450          15.91        0.000881        0.541131              0.070968              0.567741                1.764014                    1.764014
+      Far East         554.4692                 252.8843    8097142.76    3780956.98           12.4734           1.66        0.010711        0.126293              0.126442              1.011537                0.184052                    0.184052
+         South              NaN                      NaN           NaN           NaN            0.3305          31.82             NaN        0.003346                   NaN                   NaN                3.528029                    0.000000
+North Caucasus              NaN                      NaN           NaN           NaN            0.0829          11.50             NaN        0.000839                   NaN                   NaN                1.275057                    1.275057
+   product  output_Mt  heat_TWh  electric_TWh  variable_delivery_cost_BUSD  target_Mt  shortfall_Mt
+vegetables      2.000 13.782251        4.0000                     0.350258       2.00         0.000
+      fish      0.500  4.000000        2.5000                     0.182000       0.50         0.000
+    shrimp      0.050  0.750000        0.4000                     0.030000       0.05         0.000
+     grain     13.344  4.670400        0.6672                     0.077395      20.00         6.656
+   seaweed      0.100  0.200000        0.0300                     0.003400       0.10         0.000
+ ref  ways  gross_way_km  link_way_km  mainline_way_km  unique_exact_segment_km  exact_duplicate_km  coordinate_components  largest_component_km  largest_component_share  published_route_km  way_to_published_ratio
+A370  1163    898.622189     8.957586       889.664603               889.664603        2.273737e-12                      4            854.240154                 0.960182                 NaN                     NaN
+ M10  2454   1107.660076     1.470602      1106.189473              1106.189473       -2.501110e-12                      4            947.470690                 0.856518                 NaN                     NaN
+ M11  1598   1403.268740    44.115903      1359.152837              1359.152837        4.547474e-13                      5            677.336841                 0.498352               669.0                2.031619
+ M12  1663   3493.747876     4.566129      3489.181747              3489.181747        4.092726e-12                     21            887.258319                 0.254288                 NaN                     NaN
+  M4  5548   3215.013867    38.824981      3176.188887              3176.188887       -1.909939e-11                     17           2497.575374                 0.786343              1542.0                2.059785
+  M5  2977   3882.838953     1.904175      3880.934777              3880.934777       -1.273293e-11                     17           1729.784012                 0.445713                 NaN                     NaN
+  M7  2377   1572.148605     3.087021      1569.061584              1569.061584        9.094947e-13                     16            837.587769                 0.533814                 NaN                     NaN
+ R22  1498   2191.078096     3.975337      2187.102758              2187.102758        4.547474e-13                     11           1001.433963                 0.457882                 NaN                     NaN
+R254   770   1865.837507     1.246775      1864.590732              1864.590732        4.547474e-13                      4            866.298512                 0.464605                 NaN                     NaN
+R255  1176   2117.563521     3.152187      2114.411334              2114.411334        1.364242e-12                     16            713.254097                 0.337330                 NaN                     NaN
+R258   747   1107.033638     0.948574      1106.085065              1106.085065       -1.364242e-12                      6            699.665167                 0.632560                 NaN                     NaN
+R297   895   2233.047831     1.552320      2231.495511              2231.495511        4.547474e-12                      2           2230.194870                 0.999417                 NaN                     NaN
+{
+  "source_zip_sha256": "9b7ee55298d48f70910b72edad4e3d4e1e0fdba7216d494549189015119d0c70",
+  "reported_pbf_sha256": "aecb333c9c849ceb6b615b40ca6e46a9b2c53f84311eab4ab15577c7bb57fb31",
+  "pbf_hash_independently_verified": false,
+  "geojson_sha256": "2999f6b1986296609f01581f546bab7cca3979eb55ac75bf8a7e9c6a160bd882",
+  "ways": 22866,
+  "refs": 12,
+  "multi_ref_ways": 0,
+  "zero_length_segments": 0,
+  "unique_mainline_way_segment_km": 24974.059308210286,
+  "summed_per_ref_unique_km": 24974.059308210315,
+  "coordinate_components_all_refs": 114,
+  "largest_component_km": 3403.596165871379,
+  "annual_wire_cost_USD_per_assumed_km": 153092.58314449782,
+  "note": "Exact segment deduplication does not merge separate carriageways. Shared coordinates imply geometric contact only, not legal routing; disconnected components can be tag gaps. No node IDs, directions, lane counts or route relations in source. No independently checked jurisdiction mask."
+}
+{
+  "attributes_zip_sha256": "26426be9537f2858d178fa15169925e9998d4aee3eed6a57bcc676a45ea973ae",
+  "road_zip_sha256": "9b7ee55298d48f70910b72edad4e3d4e1e0fdba7216d494549189015119d0c70",
+  "reported_matching_pbf_sha256": "aecb333c9c849ceb6b615b40ca6e46a9b2c53f84311eab4ab15577c7bb57fb31",
+  "pbf_independently_verified": false,
+  "original_ways": 22866,
+  "additional_ways": 1614,
+  "relations": 27,
+  "russian_network_relations": 23,
+  "missing_relation_way_ids": 664,
+  "missing_russian_network_way_ids": 0,
+  "node_coordinate_conflicts": 0,
+  "russian_relation_additional_mainroad_ways": 862,
+  "russian_relation_additional_mainroad_km": 464.96833042861573,
+  "original": {
+    "ref": "ALL",
+    "mainline_ways": 22315,
+    "way_km": 24974.059308210475,
+    "explicit_oneway_km": 13200.355946297808,
+    "implicit_oneway_km": 2.981391045051095,
+    "explicit_twoway_km": 1234.5850988572324,
+    "unknown_direction_km": 10536.136872010127,
+    "tagged_lane_way_km": 22185.606819758465,
+    "observed_lane_km": 47179.91675523634,
+    "speed_tag_way_km": 21336.392471981788,
+    "hgv_tag_way_km": 3.3184478284919487,
+    "access_tag_way_km": 624.1252657001822,
+    "explicit_restriction_way_km": 3.084137317573263,
+    "node_components": 114,
+    "largest_component_km": 3403.596165871379,
+    "node_unique_segment_km": 24974.059308210297,
+    "paired_oneway_proxy_km": 18372.390639539044,
+    "published_route_km": null,
+    "proxy_to_published_ratio": null
+  },
+  "augmented": {
+    "ref": "ALL",
+    "mainline_ways": 23177,
+    "way_km": 25439.02763863912,
+    "explicit_oneway_km": 13428.206544757022,
+    "implicit_oneway_km": 3.278033103512612,
+    "explicit_twoway_km": 1271.3348213808845,
+    "unknown_direction_km": 10736.208239397409,
+    "tagged_lane_way_km": 22589.398654197485,
+    "observed_lane_km": 48072.896364030385,
+    "speed_tag_way_km": 21747.68572690689,
+    "hgv_tag_way_km": 3.781893957719466,
+    "access_tag_way_km": 644.4831261475665,
+    "explicit_restriction_way_km": 3.5475834468007803,
+    "node_components": 115,
+    "largest_component_km": 3559.5711350477554,
+    "node_unique_segment_km": 25439.027638638912,
+    "paired_oneway_proxy_km": 18723.28534970885,
+    "published_route_km": null,
+    "proxy_to_published_ratio": null
+  },
+  "note": "Direction-weighted proxy halves tagged one-way lengths without matching pairs; unknowns retained at full length. Not bounds. Relation tags do not establish national jurisdiction. Node graph undirected; no turn rules or legal routing. Original map retained; no additional geometry assigned to electrification."
+}
+CHRONOLOGICAL LP extra TWh 0.0
+evidence_central  85.91550861534023 0.0 0
+CHRONOLOGICAL LP extra TWh 1.1376288
+evidence_high_uptake M4 85.78838309839668 0.12712551694355056 0
+CHRONOLOGICAL LP extra TWh 0.382536
+evidence_low_wire_cost M4 85.91141626531444 0.004092350025786118 0
+CHRONOLOGICAL LP extra TWh 0.4845456
+evidence_favorable M11;M4 88.23873050466752 0.36144289984501654 0
+expanded_assumed_traffic  85.91550861534023 0.0 0
+CHRONOLOGICAL LP extra TWh 1.6676499333
+expanded_favorable A370;M11;M4;M5;R22;R254;R255;R258;R297 87.9158757175787 0.6842976869338315 0
+CHRONOLOGICAL LP extra TWh 1.3865926888
+expanded_favorable_raw_way_cost A370;M11;M4;R22;R254;R255;R258;R297 88.22427757024934 0.37589583426318995 0
+evidence_favorable_small_budget M4 88.29924456202909 0.30092884248344376 0
+Export opportunity scenarios: 168
+PASS: central first-law ledger and separate dryer replacement electricity screen
+PASS: V12 first law, export bounds/valuation/emissions, capture relaxation and DAC heat-pump closure
+test_aviation (__main__.Tests.test_aviation) ... ok
+test_chronological (__main__.Tests.test_chronological) ... ok
+test_co2 (__main__.Tests.test_co2) ... ok
+test_demand_match (__main__.Tests.test_demand_match) ... ok
+test_draws (__main__.Tests.test_draws) ... ok
+test_edgar_evidence (__main__.Tests.test_edgar_evidence) ... ok
+test_figure_files (__main__.Tests.test_figure_files) ... ok
+test_fire (__main__.Tests.test_fire) ... ok
+test_food (__main__.Tests.test_food) ... ok
+test_greenhouse_heat (__main__.Tests.test_greenhouse_heat) ... ok
+test_hourly_balance (__main__.Tests.test_hourly_balance) ... ok
+test_hourly_profiles (__main__.Tests.test_hourly_profiles) ... ok
+test_htl_methane (__main__.Tests.test_htl_methane) ... ok
+test_lp (__main__.Tests.test_lp) ... ok
+test_no_duplicates (__main__.Tests.test_no_duplicates) ... ok
+test_nutrient_ledger (__main__.Tests.test_nutrient_ledger) ... ok
+test_nutrient_partition (__main__.Tests.test_nutrient_partition) ... ok
+test_observed_inputs (__main__.Tests.test_observed_inputs) ... ok
+test_prices (__main__.Tests.test_prices) ... ok
+test_pyrolysis (__main__.Tests.test_pyrolysis) ... ok
+test_qualified_pyro (__main__.Tests.test_qualified_pyro) ... ok
+test_regional_screens (__main__.Tests.test_regional_screens) ... ok
+test_resource_caps (__main__.Tests.test_resource_caps) ... ok
+test_road_geometry (__main__.Tests.test_road_geometry) ... ok
+test_road_optimization (__main__.Tests.test_road_optimization) ... ok
+test_scenarios (__main__.Tests.test_scenarios) ... ok
+test_units (__main__.Tests.test_units) ... ok
+test_v11_boundary (__main__.Tests.test_v11_boundary) ... ok
+test_weather_draw_pairs (__main__.Tests.test_weather_draw_pairs) ... ok
+test_weather_evidence (__main__.Tests.test_weather_evidence) ... ok
+test_weather_solve (__main__.Tests.test_weather_solve) ... ok
+test_weather_update (__main__.Tests.test_weather_update) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 1.134s
+
+OK
+REPRODUCED scenario_results.csv
+REPRODUCED sensitivity_draws.csv
+REPRODUCED transport_demand.csv
+REPRODUCED resource_caps.csv
+REPRODUCED food_heat_screen.csv
+REPRODUCED central_variables.csv
+REPRODUCED central_constraints.csv
+REPRODUCED nutrient_balance.csv
+REPRODUCED nutrient_by_feedstock.csv
+REPRODUCED capture_relaxation_v12.csv
+REPRODUCED dac_heat_sensitivity_v12.csv
+PASS: offline model checks; not field validation or Windows execution.

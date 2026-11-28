@@ -1,0 +1,51 @@
+test_aviation (__main__.Tests.test_aviation) ... ok
+test_chronological (__main__.Tests.test_chronological) ... ok
+test_co2 (__main__.Tests.test_co2) ... ok
+test_demand_match (__main__.Tests.test_demand_match) ... ok
+test_draws (__main__.Tests.test_draws) ... ok
+test_edgar_evidence (__main__.Tests.test_edgar_evidence) ... ok
+test_figure_files (__main__.Tests.test_figure_files) ... ok
+test_fire (__main__.Tests.test_fire) ... ok
+test_food (__main__.Tests.test_food) ... ok
+test_greenhouse_heat (__main__.Tests.test_greenhouse_heat) ... ok
+test_hourly_balance (__main__.Tests.test_hourly_balance) ... ok
+test_hourly_profiles (__main__.Tests.test_hourly_profiles) ... ok
+test_htl_methane (__main__.Tests.test_htl_methane) ... ok
+test_lp (__main__.Tests.test_lp) ... ok
+test_no_duplicates (__main__.Tests.test_no_duplicates) ... ok
+test_nutrient_ledger (__main__.Tests.test_nutrient_ledger) ... ok
+test_nutrient_partition (__main__.Tests.test_nutrient_partition) ... ok
+test_observed_inputs (__main__.Tests.test_observed_inputs) ... ok
+test_prices (__main__.Tests.test_prices) ... ok
+test_pyrolysis (__main__.Tests.test_pyrolysis) ... ok
+test_qualified_pyro (__main__.Tests.test_qualified_pyro) ... ok
+test_regional_screens (__main__.Tests.test_regional_screens) ... ok
+test_resource_caps (__main__.Tests.test_resource_caps) ... ok
+test_road_geometry (__main__.Tests.test_road_geometry) ... ok
+test_road_optimization (__main__.Tests.test_road_optimization) ... ok
+test_scenarios (__main__.Tests.test_scenarios) ... ok
+test_units (__main__.Tests.test_units) ... ok
+test_v11_boundary (__main__.Tests.test_v11_boundary) ... ok
+test_weather_draw_pairs (__main__.Tests.test_weather_draw_pairs) ... ok
+test_weather_evidence (__main__.Tests.test_weather_evidence) ... ok
+test_weather_solve (__main__.Tests.test_weather_solve) ... ok
+test_weather_update (__main__.Tests.test_weather_update) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 1.294s
+
+OK
+REPRODUCED scenario_results.csv
+REPRODUCED sensitivity_draws.csv
+REPRODUCED transport_demand.csv
+REPRODUCED resource_caps.csv
+REPRODUCED food_heat_screen.csv
+REPRODUCED central_variables.csv
+REPRODUCED central_constraints.csv
+REPRODUCED nutrient_balance.csv
+REPRODUCED nutrient_by_feedstock.csv
+REPRODUCED capture_relaxation_v12.csv
+REPRODUCED dac_heat_sensitivity_v12.csv
+PASS: offline model checks; not field validation or Windows execution.
+PASS: V12 first law, export bounds/valuation/emissions, capture relaxation and DAC heat-pump closure
+PASS: V13 paired gas opportunity, 1,050 export cases, annual gas repricing, lower COPs

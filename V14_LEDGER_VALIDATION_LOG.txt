@@ -1,0 +1,6 @@
+PASS: 2268 menu cases, 14 minima, modal share closure
+PASS: 27 chronological cases, hourly feasibility and balance residuals
+PASS: 28 reactor cases, heat closure, fuel-resource ratios
+PASS: 24 carbon cases, carbon fate, oxidation, soil restitution
+PASS: marine area, harvester energy, unit counts and map footprint inventory
+PASS: paired fuel repricing, export costs and emissions screen
