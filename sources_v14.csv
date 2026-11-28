@@ -1,0 +1,13 @@
+parameter,source,url,status
+HTGR outlet temperature,Rosatom 2 March 2026,https://niirosatom.ru/en/press-center/news/v-rosatome-sozdali-pervye-elementy-konstruktsii-dlya-vysokotemperaturnogo-gazookhlazhdaemogo-reaktora/,200 MWth design concept; 850 C helium and 750 C steam
+uranium identified resources,WNA Russia nuclear fuel cycle citing OECD NEA IAEA Uranium 2026,https://world-nuclear.org/information-library/country-profiles/countries-o-s/russia-nuclear-fuel-cycle,471686 tU recoverable at USD130/kg as of 2025
+uranium higher-cost historical resources,OECD NEA IAEA Uranium 2024,https://cms.oecd-nea.org/jcms/pl_103179/uranium-2024-resources-production-and-demand,652535 tU total recoverable 2023; do not add to 2025 lower-cost resource
+thorium in situ,WNA Thorium citing Red Book 2016,https://world-nuclear.org/information-library/current-and-future-generation/thorium,155000 tTh in situ; not recoverable reserves
+uranium mine production,WNA Uranium production by country,https://world-nuclear.org/information-library/facts-and-figures/uranium-production-by-country,2738 tU 2024
+civilian reactor requirements,WNA World Nuclear Power Reactors and Uranium Requirements,https://world-nuclear.org/information-library/facts-and-figures/world-nuclear-power-reactors-and-uranium-requirements,6251 tU/year benchmark; existing demand not forecast
+solid carbon product potential,Solid carbon co-products review Carbon 2023,https://doi.org/10.1016/j.carbon.2023.118507,product qualification and market constraints; numerical offtake caps illustrative
+battery material research,Graphitic Co-Products of Clean Hydrogen Production Enabling High-Rate-Performance Dual-Carbon Batteries,https://doi.org/10.1002/aenm.202300495,proof of concept not commercial Russian qualification
+soil restitution,IPCC AR6 WGIII chapter 12,https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-12/,residue removal and carbon return; fossil carbon amendment requires validation
+reactor fuel utilization multipliers,scenario assumptions,NA,20/40/60 fold conditional feed-utilization; no fuel fabrication or startup inventory
+Grid Harvester engineering data,author-supplied reference figures,Grid_Harvester_Original_Schematic.jpg,90.9 55.6 33.9 23.8 20.3 MJ per 1.44 ha cycle; conditional not field test
+transport end-use adoption and ammonia,scenario assumptions,assumptions.json,finite menu not market forecast

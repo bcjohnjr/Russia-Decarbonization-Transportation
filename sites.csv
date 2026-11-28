@@ -1,0 +1,53 @@
+id,name,latitude,longitude,region,purpose
+kaliningrad,Kaliningrad,54.71,20.51,Baltic,port and western climate
+petersburg,Saint Petersburg,59.93,30.34,Northwest,port and urban demand
+murmansk,Murmansk,68.97,33.08,Northwest,Arctic port
+arkhangelsk,Arkhangelsk,64.54,40.54,Northwest,White Sea port
+petrozavodsk,Petrozavodsk,61.79,34.36,Northwest,forestry and lakes
+pskov,Pskov,57.82,28.33,Northwest,western agriculture
+moscow,Moscow,55.76,37.62,Central,urban demand
+tver,Tver,56.86,35.91,Central,road and rail
+smolensk,Smolensk,54.78,32.05,Central,western road corridor
+voronezh,Voronezh,51.67,39.18,Central,crop agriculture
+belgorod,Belgorod,50.60,36.59,Central,crop agriculture
+kursk,Kursk,51.73,36.19,Central,crop agriculture
+tambov,Tambov,52.72,41.45,Central,crop agriculture
+nizhny_novgorod,Nizhny Novgorod,56.30,44.00,Volga,transport and industry
+kazan,Kazan,55.79,49.12,Volga,transport and agriculture
+samara,Samara,53.20,50.15,Volga,transport and agriculture
+saratov,Saratov,51.53,46.03,Volga,crops and river
+orenburg,Orenburg,51.77,55.10,Volga,steppe agriculture
+ufa,Ufa,54.74,55.96,Volga,industry and agriculture
+rostov,Rostov-on-Don,47.24,39.70,South,crops and river port
+krasnodar,Krasnodar,45.04,38.98,South,crops and horticulture
+novorossiysk,Novorossiysk,44.72,37.77,South,Black Sea port
+volgograd,Volgograd,48.71,44.51,South,Volga and agriculture
+astrakhan,Astrakhan,46.35,48.04,South,Caspian and aquaculture
+stavropol,Stavropol,45.04,41.97,North Caucasus,crops and wind
+makhachkala,Makhachkala,42.98,47.50,North Caucasus,Caspian port
+yekaterinburg,Yekaterinburg,56.84,60.61,Urals,rail and industry
+chelyabinsk,Chelyabinsk,55.16,61.40,Urals,industry and agriculture
+kurgan,Kurgan,55.44,65.34,Urals,grain agriculture
+tyumen,Tyumen,57.15,65.53,Urals,regional industry
+surgut,Surgut,61.25,73.40,Urals,gas region and cold climate
+salekhard,Salekhard,66.53,66.61,Urals,permafrost and Arctic climate
+omsk,Omsk,54.99,73.37,Siberia,grain and industry
+novosibirsk,Novosibirsk,55.03,82.92,Siberia,rail and urban demand
+barnaul,Barnaul,53.35,83.78,Siberia,grain agriculture
+krasnoyarsk,Krasnoyarsk,56.02,92.89,Siberia,hydropower and industry
+norilsk,Norilsk,69.35,88.20,Siberia,Arctic climate and industry
+dikson,Dikson,73.51,80.53,Siberia,Arctic shipping climate
+irkutsk,Irkutsk,52.29,104.28,Siberia,Baikal and rail
+ulan_ude,Ulan-Ude,51.83,107.58,Far East,rail and continental climate
+chita,Chita,52.03,113.50,Far East,rail and continental climate
+yakutsk,Yakutsk,62.03,129.73,Far East,extreme cold and permafrost
+tiksi,Tiksi,71.64,128.87,Far East,Arctic coast
+khabarovsk,Khabarovsk,48.48,135.07,Far East,Amur and rail
+vladivostok,Vladivostok,43.12,131.89,Far East,Pacific port
+nakhodka,Nakhodka,42.82,132.87,Far East,Pacific port
+yuzhno_sakhalinsk,Yuzhno-Sakhalinsk,46.96,142.74,Far East,island climate
+magadan,Magadan,59.56,150.80,Far East,Okhotsk coast
+petropavlovsk,Petropavlovsk-Kamchatsky,53.04,158.65,Far East,Pacific fishery
+anadyr,Anadyr,64.73,177.51,Far East,Arctic Pacific climate
+pevek,Pevek,69.70,170.30,Far East,Arctic port and cold climate
+provideniya,Provideniya,64.42,-173.23,Far East,dateline and Bering Sea

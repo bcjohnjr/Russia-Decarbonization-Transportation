@@ -1,0 +1,6 @@
+case,assumed_cost_km,annual_wire_cost_BUSD,interpretation
+illustrative 10000 km,10000.000000000,1.530925831,Wire cost only; not selected route length or feasible traffic allocation
+illustrative 15000 km,15000.000000000,2.296388747,Wire cost only; not selected route length or feasible traffic allocation
+illustrative 20000 km,20000.000000000,3.061851663,Wire cost only; not selected route length or feasible traffic allocation
+half way-length diagnostic,12487.029654105,1.911671626,Wire cost only; not selected route length or feasible traffic allocation
+all unique way segments diagnostic,24974.059308210,3.823343251,Wire cost only; not selected route length or feasible traffic allocation

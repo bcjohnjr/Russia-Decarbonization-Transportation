@@ -1,0 +1,26 @@
+source,scope,url,limitation
+Rosleskhoz,2025 timber harvest by district,https://rosleshoz.gov.ru/opendata/7705598840-woodvolume/,South excludes Crimea and Sevastopol reported entries; harvest not residue supply
+Rosleskhoz,forest fund and exploitation forest as of 1 January 2026,https://rosleshoz.gov.ru/opendata/7705598840-forestfund/,not eligible treatment area; six districts only in exposure proxy
+MChS,2023 and 2024 reported forest-fire area sections 2.5 pp 165–166,https://mchs.gov.ru/uploads/document/2025-03-24/d024103b1a3e96c702fb4874599272fd.pdf,not harmonized stand probability or measured treatment efficacy; national and district scopes differ
+VSU journal,2024 grain harvest table 2,https://journals.vsu.ru/meps/ru/article/download/13432/13454,secondary Rosstat-based data; South aggregate unharmonized and withheld from allocation
+Rosstat,22 December 2025 fuel retail prices,https://rosstat.gov.ru/storage/mediabank/202_24-12-2025.pdf,retail tax-inclusive; not pre-tax system price
+World Bank,2025 exchange rate RUB per USD,https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=RU,from supplied worldbank_rus.csv
+Autostat,47.5 million passenger cars January 2025,https://eng.autostat.ru/news/25826/,not 2050 fleet forecast
+Autostat,3.54 million RUB new-car weighted average November 2025,https://eng.autostat.ru/news/27088/,not matched EV and ICE prices
+Russian Ministry of Transport,2025 Avtodor traffic,https://mintrans.gov.ru/press-center/branch-news/8406,all vehicles and reported scopes; no truck-km separation
+Avtodor,traffic reporting,https://www.russianhighways.com/en/press/news/140925/,no geospatial selection
+Avtodor,published M4 and M11 lengths,https://www.russianhighways.ru/11year/,not selected eHighway chainage
+Avtodor,2025 M4/M11/M12 all-vehicle distances,https://www.russianhighways.ru/press/news/139252/,M4 approximately 12 billion km; M11 3.2 billion; M12 above 3.2 billion modeled at rounded value; not freight VKT or exact OSM scope
+Börjesson and Proost,Costs and benefits of e-roads versus battery trucks,https://www.sciencedirect.com/science/article/pii/S0928765525000168/,methodological context only; Russian equipment and charging assumptions not measured
+User-supplied OSM extraction and attributes,candidate road ways and relation attributes,https://www.openstreetmap.org/copyright,ODbL 1.0; original PBF hash reported but not independently verified; route proxy not chainage
+EIA,Annual end-use energy,https://www.eia.gov/international/data/,2023 baseline; aviation labels duplicate
+EDGAR,GHG 2026 sector data,https://edgar.jrc.ec.europa.eu/dataset_ghg2026,"Inventory cross-check, not measured fuel service"
+FAOSTAT,Agricultural and forestry data,https://www.fao.org/faostat/en/#data,National resource amounts not sustainable supply
+Open-Meteo,Historical weather API,https://open-meteo.com/en/docs/historical-weather-api,"52 sampled locations, not national wind farm survey"
+NOAA,GHCN daily station archive,https://www.ncei.noaa.gov/pub/data/ghcn/daily/,Regional climate screen
+NOAA,ERSST,https://www.ncei.noaa.gov/products/extended-reconstructed-sst,Coarse SST not farm design
+Russian Federation,Federal Law 362-FZ; 2025 fuel excises,https://www.consultant.ru/document/cons_doc_LAW_489269/,Statutory excise; no inference of complete tax incidence
+Gazprom Mezhregiongaz Moscow,2025 regional regulated wholesale tariff,https://gazmsk.ru/consumers/legal/tseny-i-tarify/,Conditional delivered gas proxy; local wholesale excludes delivery
+IEA,Direct Air Capture 2022,https://www.iea.org/reports/direct-air-capture-2022/executive-summary,"Technology cost context, not Russian delivered CO2 price"
+Government of Russian Federation,"General Scheme through 2042, Order 4153-r",https://www.consultant.ru/document/cons_doc_LAW_495635/,"All-sector planned additions, not available transport capacity"
+OpenStreetMap contributors,"Candidate public roads, ODbL",https://www.openstreetmap.org/copyright,Geometry and attributes do not prove electrifiable chainage

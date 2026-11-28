@@ -1,0 +1,6 @@
+product,output_Mt,heat_TWh,electric_TWh,variable_delivery_cost_BUSD,target_Mt,shortfall_Mt
+vegetables,2.0,13.782250799999998,4.0,0.35025800639999993,2.0,0.0
+fish,0.5,4.0,2.5,0.182,0.5,0.0
+shrimp,0.05,0.75,0.4,0.03,0.05,0.0
+grain,13.344000000000001,4.6704,0.6672,0.0773952,20.0,6.655999999999999
+seaweed,0.1,0.2,0.03,0.0034,0.1,0.0

@@ -1,0 +1,53 @@
+site,anchor,station_id,station_name,distance_km,tavg_months,complete_years,january_mean_C,annual_HDD18_month_mean_proxy,status
+kaliningrad,Kaliningrad,RSM00026702,KALININGRAD,2.6751786289779376,416,34,-0.8786175115657143,3532.621675420738,nearest station proxy; not site measurement; not applied to LP
+petersburg,Saint Petersburg,RSM00026063,ST. PETERSBURG,4.649144327231292,416,34,-4.866820276468573,4340.885410080515,nearest station proxy; not site measurement; not applied to LP
+murmansk,Murmansk,RSM00022113,MURMANSK,1.2636051644066348,416,34,-10.505898618171427,6240.393794053314,nearest station proxy; not site measurement; not applied to LP
+arkhangelsk,Arkhangelsk,RSM00022550,ARHANGELSK,10.252122005984049,407,32,-11.377695852828571,5855.942064070232,nearest station proxy; not site measurement; not applied to LP
+petrozavodsk,Petrozavodsk,RSM00022820,PETROZAWODSK,5.730913676572289,420,35,-8.358156682057144,5172.013723795862,nearest station proxy; not site measurement; not applied to LP
+pskov,Pskov,RSM00026258,PSKOV,0.4103085675332255,416,34,-4.451705069214285,4269.743001584427,nearest station proxy; not site measurement; not applied to LP
+moscow,Moscow,RSM00027612,MOSCOW,8.130965956055407,323,24,-6.2244536938261295,4428.199275364179,nearest station proxy; not site measurement; not applied to LP
+tver,Tver,RSM00027402,TVER,3.65637594622592,347,25,-6.826832565148572,4651.419305881956,nearest station proxy; not site measurement; not applied to LP
+smolensk,Smolensk,RSM00026781,SMOLENSK,3.503661036389693,321,24,-5.8123829345025815,4513.10486110675,nearest station proxy; not site measurement; not applied to LP
+voronezh,Voronezh,RSM00034123,VORONEZ,4.186778395519288,416,34,-5.7987096771174285,3994.4776335538763,nearest station proxy; not site measurement; not applied to LP
+belgorod,Belgorod,RSM00034214,BELGOROD,3.702519594705661,61,4,-7.048387097600001,3855.074999972725,nearest station proxy; not site measurement; not applied to LP
+kursk,Kursk,RSM00034009,KURSK,4.384779282084831,270,22,-5.938288919904348,4207.209090897386,nearest station proxy; not site measurement; not applied to LP
+tambov,Tambov,RSM00027947,TAMBOV,1.840267458014811,270,22,-7.58036465573913,4427.981818098005,nearest station proxy; not site measurement; not applied to LP
+nizhny_novgorod,Nizhny Novgorod,RSM00027459,NIZNIJ NOVGOROD,3.7027910572630662,416,34,-8.4459907834,4685.350106961926,nearest station proxy; not site measurement; not applied to LP
+kazan,Kazan,RSM00027595,KAZAN,8.067269958886259,416,34,-10.136958525657143,4855.434937054493,nearest station proxy; not site measurement; not applied to LP
+samara,Samara,RSM00028900,SAMARA,7.115197510686195,270,22,-9.657784011086958,4604.668181847958,nearest station proxy; not site measurement; not applied to LP
+saratov,Saratov,RSM00034172,SARATOW,4.086479679510114,332,26,-7.750000000017857,4196.2923076436955,nearest station proxy; not site measurement; not applied to LP
+orenburg,Orenburg,RSM00035121,ORENBURG,9.662839125412289,416,34,-11.903686636028574,4811.542671210931,nearest station proxy; not site measurement; not applied to LP
+ufa,Ufa,RSM00028722,UFA,8.550218899213771,416,34,-12.131981566371426,5137.987270828639,nearest station proxy; not site measurement; not applied to LP
+rostov,Rostov-on-Don,RSM00034730,ROSTOV-NA-DONU,9.126350885695862,312,26,-3.237593052126923,3298.123076919198,nearest station proxy; not site measurement; not applied to LP
+krasnodar,Krasnodar,RSM00034927,KRASNODAR,13.404565956415446,303,23,0.67968936685,2591.252173933276,nearest station proxy; not site measurement; not applied to LP
+novorossiysk,Novorossiysk,RSM00037000,NOVOROSSIJSK,0.4092247834064548,0,0,,,nearest station proxy; not site measurement; not applied to LP
+volgograd,Volgograd,RS000034561,VOLSHSKIY GMO,6.259386163313556,415,33,-5.93314285700743,3799.0888339665453,nearest station proxy; not site measurement; not applied to LP
+astrakhan,Astrakhan,RSM00034880,ASTRAKAN,7.478479227552984,327,24,-3.5099879992468748,3287.450000027653,nearest station proxy; not site measurement; not applied to LP
+stavropol,Stavropol,RSM00034949,STAVROPOL (AMSG),4.082590219915765,415,33,-1.9499539170722853,3226.5490833359554,nearest station proxy; not site measurement; not applied to LP
+makhachkala,Makhachkala,RSM00037472,MAHACKALA,4.328390868518309,348,25,1.147781362063,2596.6008378295646,nearest station proxy; not site measurement; not applied to LP
+yekaterinburg,Yekaterinburg,RSM00028440,EKATERINBURG,1.6009290521543662,416,34,-12.814470045485715,5442.0448324458785,nearest station proxy; not site measurement; not applied to LP
+chelyabinsk,Chelyabinsk,RSM00028642,CHELJABINSK-BALANDI,17.705100230460868,415,33,-13.158282790428572,5322.118224219952,nearest station proxy; not site measurement; not applied to LP
+kurgan,Kurgan,RSM00028661,KURGAN,4.809183460313795,389,27,-15.33188940077143,5578.990099313633,nearest station proxy; not site measurement; not applied to LP
+tyumen,Tyumen,RSM00028367,TYUMEN AMSG,1.809502391758426,346,26,-15.244640999483872,5753.523076949092,nearest station proxy; not site measurement; not applied to LP
+surgut,Surgut,RSM00023849,SURGUT,5.348350565899066,407,29,-19.827698925428567,6938.452992766799,nearest station proxy; not site measurement; not applied to LP
+salekhard,Salekhard,RSM00023330,SALEKHARD,3.570075513480825,370,27,-23.109554079411765,8440.069230811503,nearest station proxy; not site measurement; not applied to LP
+omsk,Omsk,RSM00028698,OMSK,3.0842083819507917,415,33,-16.7062672816,5764.437011794297,nearest station proxy; not site measurement; not applied to LP
+novosibirsk,Novosibirsk,RSM00029634,NOVOSIBIRSK,6.02941648128495,416,34,-16.792866359799994,5866.699008198856,nearest station proxy; not site measurement; not applied to LP
+barnaul,Barnaul,RSM00029838,BARNAUL,19.753912457853197,416,34,-15.593732718485713,5545.793992718806,nearest station proxy; not site measurement; not applied to LP
+krasnoyarsk,Krasnoyarsk,RSM00029570,KRASNOJARSK,8.820248814023415,294,24,-15.687483869839998,5952.449999941929,nearest station proxy; not site measurement; not applied to LP
+norilsk,Norilsk,RSM00023074,DUDINKA,79.70234063710481,256,18,-26.775366568636368,9861.467857060123,nearest station proxy; not site measurement; not applied to LP
+dikson,Dikson,RSM00020674,DIKSON,4.25228636335836,415,33,-23.92617182428571,10169.355294072704,nearest station proxy; not site measurement; not applied to LP
+irkutsk,Irkutsk,RSM00030710,IRKUTSK,5.421378977355505,416,34,-17.757050691142858,6131.858352280179,nearest station proxy; not site measurement; not applied to LP
+ulan_ude,Ulan-Ude,RSM00030823,ULAN-UDE,1.4168848331210966,415,33,-23.026543779714284,6565.793555262976,nearest station proxy; not site measurement; not applied to LP
+chita,Chita,RSM00030758,CHITA,6.016451019864049,416,34,-24.15410138314286,6895.135804217477,nearest station proxy; not site measurement; not applied to LP
+yakutsk,Yakutsk,RSM00024959,JAKUTSK,1.6335342121222336,416,34,-37.22248847942857,9490.250479141292,nearest station proxy; not site measurement; not applied to LP
+tiksi,Tiksi,RSW00037201,TIKSI 4 SSE,6.2586801524358355,0,0,,,nearest station proxy; not site measurement; not applied to LP
+khabarovsk,Khabarovsk,RSM00031735,HABAROVSK,5.337941764298567,416,34,-19.602672810857143,5764.951054537359,nearest station proxy; not site measurement; not applied to LP
+vladivostok,Vladivostok,RSM00031960,VLADIVOSTOK,3.509374796736864,405,31,-11.942975855676469,4736.049865349321,nearest station proxy; not site measurement; not applied to LP
+nakhodka,Nakhodka,RSM00031987,PARTIZANSK,38.593404193111844,410,31,-11.542485407514285,4653.075319626904,nearest station proxy; not site measurement; not applied to LP
+yuzhno_sakhalinsk,Yuzhno-Sakhalinsk,RSM00032150,JUZHNO-SAHALINSK,1.881666928582373,416,34,-11.665161290742855,5431.776350756585,nearest station proxy; not site measurement; not applied to LP
+magadan,Magadan,RSM00025913,MAGADAN,1.4639440134562736,416,34,-18.278156682285715,7646.133838616589,nearest station proxy; not site measurement; not applied to LP
+petropavlovsk,Petropavlovsk-Kamchatsky,RSM00032583,PETROPAVLOVSK-KAMCHATSKIJ,6.326991326075734,269,16,-6.246124896615384,5460.322677678831,nearest station proxy; not site measurement; not applied to LP
+anadyr,Anadyr,RSM00025563,ANADYR,6.48783095122258,416,34,-21.983041474857146,8735.115664053696,nearest station proxy; not site measurement; not applied to LP
+pevek,Pevek,RSM00025042,OSTROV AION,92.60862138654421,265,22,-27.781767180869565,10728.308766266728,nearest station proxy; not site measurement; not applied to LP
+provideniya,Provideniya,RSM00025594,BUHTA PROVIDENJA,0.3996900799613646,389,20,-14.696941926741937,7671.931441968758,nearest station proxy; not site measurement; not applied to LP

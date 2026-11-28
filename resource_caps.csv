@@ -1,0 +1,16 @@
+pool,type,observed,observed_unit,year,flag,cap_Mt,cost_USD_t
+Wheat,crop,82588000.0,t harvested crop,2024.0,X,9.6524725,65
+Barley,crop,16667000.0,t harvested crop,2024.0,X,1.7708687500000002,65
+Maize (corn),crop,13954000.0,t harvested crop,2024.0,X,2.0756575,65
+Oats,crop,3000000.0,t harvested crop,2024.0,X,0.31875,65
+Rye,crop,1200000.0,t harvested crop,2024.0,X,0.14025,65
+Sunflower seed,crop,17200000.0,t harvested crop,2024.0,X,3.655,65
+Rape or colza seed,crop,4610000.0,t harvested crop,2024.0,X,0.7347187500000001,65
+Soya beans,crop,7000000.0,t harvested crop,2024.0,X,1.1156249999999999,65
+mill residues,wood,21823000.0,m3,2024.0,E,1.9640700000000004,60
+logging residues,wood,193121000.0,m3,2024.0,E,1.955350125,95
+wildfire treatment biomass,wood,,scenario only,,scenario,0.0,90
+extra timber,wood,,scenario only,,scenario,0.0,120
+energy plantations,wood,,scenario only,,scenario,0.0,100
+offshore seaweed,seaweed,,scenario only,,scenario,0.0,220
+new hemp,crop,,scenario only,,scenario,0.0,100

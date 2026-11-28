@@ -1,0 +1,4 @@
+case,diagnostic_route_km,annual_wire_cost_BUSD,interpretation
+illustrative 15000 km,15000.000000000,2.296388747,Wire cost only; not validated centerline or selected route
+original ways paired-oneway proxy,18372.390639539,2.812676742,Wire cost only; not validated centerline or selected route
+Russian-tagged relation augmented proxy,18723.285349709,2.866396119,Wire cost only; not validated centerline or selected route

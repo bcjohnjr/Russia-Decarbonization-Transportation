@@ -1,0 +1,8 @@
+id,anchor,latitude,longitude,marine_box,species,evidence,offshore_fraction,nearshore_fraction,source
+S1,Onega Bay (White Sea),64.75,36.5,white_sea,Saccharina latissima; Laminaria digitata,Occurrence documented; seasonal trial only,0.15,0.15,https://www.vniro.ru/files/trydi_vniro/archive/tv_2025_t200_article_6.pdf
+S2,Primorye (Sea of Japan),43.1,134.33,japan_sea,Saccharina japonica; Saccharina cichorioides,Regional cultivation documented; expansion hypothetical,0.60,0.60,https://medcraveonline.com/JAMB/JAMB-14-00430.pdf
+S3,Southern Sakhalin / Aniva Bay,46.4,142.65,okhotsk,Saccharina japonica,Regional harvest and cultivation documented; expansion hypothetical,0.25,0.25,https://www.jstage.jst.go.jp/article/jsap/8/2/8_155/_article
+S4,Barents coast,69.5,35.0,barents,Saccharina latissima (trial screen),Cold-water research option; no area or output,0,0,https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.613453/full
+S5,Baltic (Gulf of Finland),59.9,29.3,baltic,Local brackish macroalgae (unselected),Salinity and species validation required; no area or output,0,0,https://www.ncei.noaa.gov/products/extended-reconstructed-sst
+S6,Black Sea (Novorossiysk coast),44.55,37.8,black_sea,Local macroalgae (unselected),Species and salinity validation required; no area or output,0,0,https://www.ncei.noaa.gov/products/extended-reconstructed-sst
+S7,Kamchatka Pacific shelf,52.8,159.4,kamchatka,Local kelps (unselected),Ice and wave screening; no area or output,0,0,https://www.ncei.noaa.gov/products/extended-reconstructed-sst

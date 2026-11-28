@@ -1,0 +1,105 @@
+site,frequency,expected_months,uploaded_complete_months,local_manifest_OK_files,local_manifest_rows,status
+kaliningrad,daily,420,420,7,12784,see uploaded coverage
+kaliningrad,hourly,60,0,5,43824,local file manifest only; upload required
+petersburg,daily,420,120,7,12784,local file manifest only; upload required
+petersburg,hourly,60,0,5,43824,local file manifest only; upload required
+murmansk,daily,420,0,6,10958,local file manifest only; upload required
+murmansk,hourly,60,0,5,43824,local file manifest only; upload required
+arkhangelsk,daily,420,0,0,0,see uploaded coverage
+arkhangelsk,hourly,60,0,5,43824,local file manifest only; upload required
+petrozavodsk,daily,420,0,0,0,see uploaded coverage
+petrozavodsk,hourly,60,0,5,43824,local file manifest only; upload required
+pskov,daily,420,0,0,0,see uploaded coverage
+pskov,hourly,60,0,5,43824,local file manifest only; upload required
+moscow,daily,420,0,0,0,see uploaded coverage
+moscow,hourly,60,0,5,43824,local file manifest only; upload required
+tver,daily,420,0,0,0,see uploaded coverage
+tver,hourly,60,0,5,43824,local file manifest only; upload required
+smolensk,daily,420,0,0,0,see uploaded coverage
+smolensk,hourly,60,0,5,43824,local file manifest only; upload required
+voronezh,daily,420,0,0,0,see uploaded coverage
+voronezh,hourly,60,0,5,43824,local file manifest only; upload required
+belgorod,daily,420,0,0,0,see uploaded coverage
+belgorod,hourly,60,0,5,43824,local file manifest only; upload required
+kursk,daily,420,0,0,0,see uploaded coverage
+kursk,hourly,60,0,5,43824,local file manifest only; upload required
+tambov,daily,420,0,0,0,see uploaded coverage
+tambov,hourly,60,0,5,43824,local file manifest only; upload required
+nizhny_novgorod,daily,420,0,0,0,see uploaded coverage
+nizhny_novgorod,hourly,60,0,5,43824,local file manifest only; upload required
+kazan,daily,420,0,0,0,see uploaded coverage
+kazan,hourly,60,0,5,43824,local file manifest only; upload required
+samara,daily,420,0,0,0,see uploaded coverage
+samara,hourly,60,0,5,43824,local file manifest only; upload required
+saratov,daily,420,0,0,0,see uploaded coverage
+saratov,hourly,60,0,5,43824,local file manifest only; upload required
+orenburg,daily,420,0,0,0,see uploaded coverage
+orenburg,hourly,60,0,5,43824,local file manifest only; upload required
+ufa,daily,420,0,0,0,see uploaded coverage
+ufa,hourly,60,0,5,43824,local file manifest only; upload required
+rostov,daily,420,0,0,0,see uploaded coverage
+rostov,hourly,60,0,5,43824,local file manifest only; upload required
+krasnodar,daily,420,0,0,0,see uploaded coverage
+krasnodar,hourly,60,0,5,43824,local file manifest only; upload required
+novorossiysk,daily,420,0,0,0,see uploaded coverage
+novorossiysk,hourly,60,0,5,43824,local file manifest only; upload required
+volgograd,daily,420,0,0,0,see uploaded coverage
+volgograd,hourly,60,0,5,43824,local file manifest only; upload required
+astrakhan,daily,420,0,0,0,see uploaded coverage
+astrakhan,hourly,60,0,5,43824,local file manifest only; upload required
+stavropol,daily,420,0,0,0,see uploaded coverage
+stavropol,hourly,60,0,5,43824,local file manifest only; upload required
+makhachkala,daily,420,0,0,0,see uploaded coverage
+makhachkala,hourly,60,0,5,43824,local file manifest only; upload required
+yekaterinburg,daily,420,0,0,0,see uploaded coverage
+yekaterinburg,hourly,60,0,5,43824,local file manifest only; upload required
+chelyabinsk,daily,420,0,0,0,see uploaded coverage
+chelyabinsk,hourly,60,0,5,43824,local file manifest only; upload required
+kurgan,daily,420,0,0,0,see uploaded coverage
+kurgan,hourly,60,0,5,43824,local file manifest only; upload required
+tyumen,daily,420,0,0,0,see uploaded coverage
+tyumen,hourly,60,0,5,43824,local file manifest only; upload required
+surgut,daily,420,0,0,0,see uploaded coverage
+surgut,hourly,60,0,5,43824,local file manifest only; upload required
+salekhard,daily,420,0,0,0,see uploaded coverage
+salekhard,hourly,60,0,5,43824,local file manifest only; upload required
+omsk,daily,420,0,0,0,see uploaded coverage
+omsk,hourly,60,0,5,43824,local file manifest only; upload required
+novosibirsk,daily,420,0,0,0,see uploaded coverage
+novosibirsk,hourly,60,0,0,0,see uploaded coverage
+barnaul,daily,420,0,0,0,see uploaded coverage
+barnaul,hourly,60,0,0,0,see uploaded coverage
+krasnoyarsk,daily,420,0,0,0,see uploaded coverage
+krasnoyarsk,hourly,60,0,0,0,see uploaded coverage
+norilsk,daily,420,0,0,0,see uploaded coverage
+norilsk,hourly,60,0,0,0,see uploaded coverage
+dikson,daily,420,0,0,0,see uploaded coverage
+dikson,hourly,60,0,0,0,see uploaded coverage
+irkutsk,daily,420,0,0,0,see uploaded coverage
+irkutsk,hourly,60,0,0,0,see uploaded coverage
+ulan_ude,daily,420,0,0,0,see uploaded coverage
+ulan_ude,hourly,60,0,0,0,see uploaded coverage
+chita,daily,420,0,0,0,see uploaded coverage
+chita,hourly,60,0,0,0,see uploaded coverage
+yakutsk,daily,420,0,0,0,see uploaded coverage
+yakutsk,hourly,60,0,0,0,see uploaded coverage
+tiksi,daily,420,0,0,0,see uploaded coverage
+tiksi,hourly,60,0,0,0,see uploaded coverage
+khabarovsk,daily,420,0,0,0,see uploaded coverage
+khabarovsk,hourly,60,0,0,0,see uploaded coverage
+vladivostok,daily,420,0,0,0,see uploaded coverage
+vladivostok,hourly,60,0,0,0,see uploaded coverage
+nakhodka,daily,420,0,0,0,see uploaded coverage
+nakhodka,hourly,60,0,0,0,see uploaded coverage
+yuzhno_sakhalinsk,daily,420,0,0,0,see uploaded coverage
+yuzhno_sakhalinsk,hourly,60,0,0,0,see uploaded coverage
+magadan,daily,420,0,0,0,see uploaded coverage
+magadan,hourly,60,0,0,0,see uploaded coverage
+petropavlovsk,daily,420,0,0,0,see uploaded coverage
+petropavlovsk,hourly,60,0,0,0,see uploaded coverage
+anadyr,daily,420,0,0,0,see uploaded coverage
+anadyr,hourly,60,0,0,0,see uploaded coverage
+pevek,daily,420,0,0,0,see uploaded coverage
+pevek,hourly,60,0,0,0,see uploaded coverage
+provideniya,daily,420,0,0,0,see uploaded coverage
+provideniya,hourly,60,0,0,0,see uploaded coverage

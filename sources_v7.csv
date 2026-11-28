@@ -1,0 +1,12 @@
+source,scope,url,limitation
+Rosleskhoz,2025 timber harvest by district,https://rosleshoz.gov.ru/opendata/7705598840-woodvolume/,South excludes Crimea and Sevastopol reported entries; harvest not residue supply
+Rosleskhoz,forest fund and exploitation forest as of 1 January 2026,https://rosleshoz.gov.ru/opendata/7705598840-forestfund/,not eligible treatment area; six districts only in exposure proxy
+MChS,2023 and 2024 reported forest-fire area sections 2.5 pp 165–166,https://mchs.gov.ru/uploads/document/2025-03-24/d024103b1a3e96c702fb4874599272fd.pdf,not harmonized stand probability or measured treatment efficacy; national and district scopes differ
+VSU journal,2024 grain harvest table 2,https://journals.vsu.ru/meps/ru/article/download/13432/13454,secondary Rosstat-based data; South aggregate unharmonized and withheld from allocation
+Rosstat,22 December 2025 fuel retail prices,https://rosstat.gov.ru/storage/mediabank/202_24-12-2025.pdf,retail tax-inclusive; not pre-tax system price
+World Bank,2025 exchange rate RUB per USD,https://data.worldbank.org/indicator/PA.NUS.FCRF?locations=RU,from supplied worldbank_rus.csv
+Autostat,47.5 million passenger cars January 2025,https://eng.autostat.ru/news/25826/,not 2050 fleet forecast
+Autostat,3.54 million RUB new-car weighted average November 2025,https://eng.autostat.ru/news/27088/,not matched EV and ICE prices
+Russian Ministry of Transport,2025 Avtodor traffic,https://mintrans.gov.ru/press-center/branch-news/8406,all vehicles and reported scopes; no truck-km separation
+Avtodor,traffic reporting,https://www.russianhighways.com/en/press/news/140925/,no geospatial selection
+Avtodor,published M4 and M11 lengths,https://www.russianhighways.ru/11year/,not selected eHighway chainage

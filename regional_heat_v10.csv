@@ -1,0 +1,43 @@
+site,district,product,cap_Mt,heat_TWh_Mt,elec_TWh_Mt,tier,output_Mt,heat_TWh,electric_TWh,variable_delivery_cost_BUSD
+moscow,Central,vegetables,0.4,8.0827845,2.0,low,0.4,3.2331138000000004,0.8,0.0738649104
+moscow,Central,fish,0.1,8.0,5.0,low,0.1,0.8,0.5,0.0364
+moscow,Central,grain,4.0,0.35,0.05,dry,4.0,1.4,0.2,0.0232
+kazan,Volga,vegetables,0.4,8.689521,2.0,low,0.3999999999999999,3.4758083999999987,0.7999999999999998,0.07580646719999998
+kazan,Volga,fish,0.1,8.0,5.0,low,0.1,0.8,0.5,0.0364
+kazan,Volga,grain,4.0,0.35,0.05,dry,4.0,1.4,0.2,0.0232
+omsk,Siberia,vegetables,0.4,10.0278555,2.0,low,0.0,0.0,0.0,0.0
+omsk,Siberia,fish,0.1,8.0,5.0,low,0.1,0.8,0.5,0.0364
+omsk,Siberia,grain,4.0,0.35,0.05,dry,3.1820000000000004,1.1137000000000001,0.15910000000000002,0.018455600000000003
+novosibirsk,Siberia,vegetables,0.4,10.379762999999999,2.0,low,0.0,0.0,0.0,0.0
+novosibirsk,Siberia,fish,0.1,8.0,5.0,low,0.1,0.8,0.5,0.0364
+novosibirsk,Siberia,grain,4.0,0.35,0.05,dry,0.0,0.0,0.0,0.0
+krasnodar,South,vegetables,0.4,4.378365,2.0,low,0.4,1.7513459999999998,0.8,0.062010768
+krasnodar,South,fish,0.1,8.0,5.0,low,0.09999999999999998,0.7999999999999998,0.4999999999999999,0.036399999999999995
+krasnodar,South,shrimp,0.025,15.0,8.0,low,0.025,0.375,0.2,0.015
+krasnodar,South,grain,4.0,0.35,0.05,dry,-0.0,-0.0,-0.0,-0.0
+astrakhan,South,vegetables,0.4,5.3491905,2.0,low,0.4,2.1396762,0.8,0.0651174096
+astrakhan,South,fish,0.1,8.0,5.0,low,0.0,0.0,0.0,0.0
+astrakhan,South,shrimp,0.025,15.0,8.0,low,0.025,0.375,0.2,0.015
+astrakhan,South,grain,4.0,0.35,0.05,dry,0.0,0.0,0.0,0.0
+murmansk,Northwest,vegetables,0.4,10.674108,2.0,low,0.0,0.0,0.0,0.0
+murmansk,Northwest,fish,0.1,8.0,5.0,low,0.0,0.0,0.0,0.0
+murmansk,Northwest,grain,4.0,0.35,0.05,dry,0.24,0.08399999999999999,0.012,0.001392
+murmansk,Northwest,seaweed,0.05,2.0,0.3,dry,0.05,0.1,0.015,0.0017
+petrozavodsk,Northwest,vegetables,0.4,9.0404085,2.0,low,0.0,0.0,0.0,0.0
+petrozavodsk,Northwest,fish,0.1,8.0,5.0,low,0.0,0.0,0.0,0.0
+petrozavodsk,Northwest,grain,4.0,0.35,0.05,dry,0.0,0.0,0.0,0.0
+vladivostok,Far East,vegetables,0.4,7.955766,2.0,low,0.4,3.1823064,0.8,0.0734584512
+vladivostok,Far East,fish,0.1,8.0,5.0,low,0.0,0.0,0.0,0.0
+vladivostok,Far East,shrimp,0.025,15.0,8.0,low,0.0,0.0,0.0,0.0
+vladivostok,Far East,grain,4.0,0.35,0.05,dry,0.332,0.1162,0.0166,0.0019256
+vladivostok,Far East,seaweed,0.05,2.0,0.3,dry,0.05,0.1,0.015,0.0017
+yuzhno_sakhalinsk,Far East,vegetables,0.4,9.020785499999999,2.0,low,0.0,0.0,0.0,0.0
+yuzhno_sakhalinsk,Far East,fish,0.1,8.0,5.0,low,0.0,0.0,0.0,0.0
+yuzhno_sakhalinsk,Far East,grain,4.0,0.35,0.05,dry,0.0,0.0,0.0,0.0
+yuzhno_sakhalinsk,Far East,seaweed,0.05,2.0,0.3,dry,0.0,0.0,0.0,0.0
+khabarovsk,Far East,vegetables,0.4,10.7454495,2.0,low,0.0,0.0,0.0,0.0
+khabarovsk,Far East,fish,0.1,8.0,5.0,low,0.0,0.0,0.0,0.0
+khabarovsk,Far East,grain,4.0,0.35,0.05,dry,0.0,0.0,0.0,0.0
+nizhny_novgorod,Volga,vegetables,0.4,8.745591,2.0,low,0.0,0.0,0.0,0.0
+nizhny_novgorod,Volga,fish,0.1,8.0,5.0,low,0.0,0.0,0.0,0.0
+nizhny_novgorod,Volga,grain,4.0,0.35,0.05,dry,1.5899999999999999,0.5564999999999999,0.0795,0.009222

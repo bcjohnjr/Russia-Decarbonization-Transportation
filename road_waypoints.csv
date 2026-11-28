@@ -1,0 +1,145 @@
+ref,sequence,place,lat,lon
+M10,1,Moscow,55.76,37.62
+M10,2,Klin,56.33,36.73
+M10,3,Tver,56.86,35.91
+M10,4,Torzhok,57.04,34.96
+M10,5,Vyshny Volochyok,57.59,34.56
+M10,6,Valday,57.98,33.25
+M10,7,Veliky Novgorod,58.52,31.28
+M10,8,Chudovo,59.12,31.67
+M10,9,Tosno,59.54,30.88
+M10,10,Saint Petersburg,59.93,30.34
+M4,1,Moscow,55.76,37.62
+M4,2,Kashira,54.84,38.15
+M4,3,Venev,54.35,38.27
+M4,4,Yefremov,53.15,38.1
+M4,5,Yelets,52.62,38.5
+M4,6,Voronezh,51.67,39.18
+M4,7,Pavlovsk,50.46,40.12
+M4,8,Boguchar,49.94,40.55
+M4,9,Millerovo,48.92,40.4
+M4,10,Kamensk-Shakhtinsky,48.32,40.26
+M4,11,Rostov-on-Don,47.24,39.7
+M4,12,Kushchyovskaya,46.56,39.63
+M4,13,Pavlovskaya,46.13,39.78
+M4,14,Korenovsk,45.47,39.45
+M4,15,Krasnodar,45.04,38.98
+M4,16,Goryachy Klyuch,44.63,39.13
+M4,17,Dzhubga,44.32,38.7
+M4,18,Gelendzhik,44.56,38.08
+M4,19,Novorossiysk,44.72,37.77
+M5,1,Moscow,55.76,37.62
+M5,2,Kolomna,55.08,38.78
+M5,3,Ryazan,54.63,39.74
+M5,4,Shatsk,54.03,41.71
+M5,5,Nizhny Lomov,53.53,43.68
+M5,6,Penza,53.2,45.0
+M5,7,Kuznetsk,53.12,46.6
+M5,8,Syzran,53.15,48.46
+M5,9,Tolyatti,53.51,49.42
+M5,10,Samara,53.2,50.15
+M5,11,Sergiyevsk,53.94,51.17
+M5,14,Oktyabrsky,54.48,53.47
+M5,15,Ufa,54.74,55.96
+M5,16,Sim,54.99,57.69
+M5,17,Satka,55.04,59.04
+M5,18,Zlatoust,55.17,59.67
+M5,19,Miass,55.05,60.1
+M5,20,Chelyabinsk,55.16,61.4
+M7,1,Moscow,55.76,37.62
+M7,2,Noginsk,55.85,38.44
+M7,3,Petushki,55.93,39.46
+M7,4,Vladimir,56.13,40.41
+M7,5,Vyazniki,56.25,42.15
+M7,6,Gorokhovets,56.2,42.69
+M7,7,Nizhny Novgorod,56.3,44.0
+M7,8,Lyskovo,56.03,45.04
+M7,9,Cheboksary,56.13,47.25
+M7,10,Kazan,55.79,49.12
+R254,1,Chelyabinsk,55.16,61.4
+R254,2,Shchuchye,55.21,62.74
+R254,3,Kurgan,55.44,65.34
+R254,4,Makushino,55.21,67.25
+R254 bypass screen,6,Ishim,56.11,69.49
+R254 bypass screen,7,Abatskoye,56.29,70.45
+R254 bypass screen,8,Tyukalinsk,55.87,72.19
+R254 bypass screen,9,Omsk,54.99,73.37
+R254,10,Kalachinsk,55.05,74.58
+R254,11,Tatarsk,55.22,75.97
+R254,12,Barabinsk,55.35,78.35
+R254,13,Kargat,55.19,80.28
+R254,14,Chulym,55.1,80.95
+R254,15,Novosibirsk,55.03,82.92
+R255,1,Novosibirsk,55.03,82.92
+R255,2,Bolotnoye,55.67,84.4
+R255,3,Yurga,55.73,84.89
+R255,4,Kemerovo,55.36,86.09
+R255,5,Mariinsk,56.21,87.75
+R255,6,Bogotol,56.21,89.52
+R255,7,Achinsk,56.27,90.5
+R255,8,Krasnoyarsk,56.02,92.89
+R255,9,Kansk,56.2,95.71
+R255,10,Nizhny Ingash,56.2,96.54
+R255,11,Tayshet,55.94,98.0
+R255,12,Nizhneudinsk,54.9,99.03
+R255,13,Tulun,54.56,100.58
+R255,14,Zima,53.92,102.04
+R255,15,Zalari,53.56,102.51
+R255,16,Cheremkhovo,53.14,103.07
+R255,17,Angarsk,52.54,103.89
+R255,18,Irkutsk,52.29,104.28
+R258,1,Irkutsk,52.29,104.28
+R258,2,Kultuk,51.72,103.7
+R258,3,Slyudyanka,51.66,103.7
+R258,4,Baykalsk,51.52,104.15
+R258,5,Vydrino,51.47,104.65
+R258,6,Tankhoy,51.56,105.13
+R258,7,Babushkin,51.71,105.86
+R258,8,Kabansk,52.05,106.65
+R258,9,Ulan-Ude,51.83,107.58
+R258,12,Petrovsk-Zabaykalsky,51.27,108.83
+R258,13,Khilok,51.36,110.47
+R258,15,Chita,52.03,113.5
+R297,1,Chita,52.03,113.5
+R297,2,Amazar,53.86,120.88
+R297,3,Never,54.0,124.15
+R297,4,Skovorodino,53.98,123.92
+R297,6,Magdagachi,53.45,125.8
+R297,7,Tygda,53.11,126.33
+R297,8,Shimanovsk,52.0,127.69
+R297,9,Svobodny,51.39,128.13
+R297,10,Serishevo,51.09,128.38
+R297,11,Belogorsk,50.92,128.48
+R297,12,Yekaterinoslavka,50.37,129.11
+R297,13,Zavitinsk,50.11,129.44
+R297,14,Bureya,49.81,129.81
+R297,15,Arkhara,49.42,130.08
+R297,16,Obluchye,49.0,131.08
+R297,17,Birobidzhan,48.79,132.93
+R297,18,Smidovich,48.6,133.81
+R297,19,Khabarovsk,48.48,135.07
+A370,1,Khabarovsk,48.48,135.07
+A370,2,Vyazemsky,47.53,134.75
+A370,3,Bikin,46.82,134.25
+A370,5,Dalnerechensk,45.93,133.73
+A370,6,Lesozavodsk,45.48,133.42
+A370,7,Spassk-Dalny,44.6,132.82
+A370,8,Sibirtsevo,44.2,132.47
+A370,9,Ussuriysk,43.8,131.95
+A370,10,Artyom,43.36,132.19
+A370,11,Vladivostok,43.12,131.89
+R22,1,Kashira,54.84,38.15
+R22,2,Mikhaylov,54.23,39.02
+R22,3,Skopin,53.82,39.55
+R22,4,Ryazhsk,53.7,40.07
+R22,5,Michurinsk,52.89,40.49
+R22,6,Tambov,52.72,41.45
+R22,9,Borisoglebsk,51.37,42.09
+R22,10,Novonikolayevsky,50.97,42.36
+R22,11,Mikhaylovka,50.07,43.24
+R22,12,Ilovlya,49.31,43.98
+R22,13,Volgograd,48.71,44.51
+R22,14,Svetly Yar,48.48,44.78
+R22,15,Chyorny Yar,48.06,46.11
+R22,16,Yenotayevka,47.25,47.03
+R22,17,Astrakhan,46.35,48.04

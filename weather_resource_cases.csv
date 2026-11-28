@@ -1,0 +1,5 @@
+scenario,wind_cf,solar_cf,basis
+weather_sample_equal_capacity,0.16847523792520575,0.11110963910273959,equal installed capacity per sampled site; not national weighting
+weather_sample_top_quartile,0.22266564215829535,0.13571348426924473,independent top 13 sites for each technology; no siting or land constraints
+weather_sample_low_wind_year,0.15550494874100737,0.10980743062873197,2025 lowest sampled portfolio wind year; paired PV
+weather_sample_equal_no_gas,0.16847523792520575,0.11110963910273959,equal sampled portfolio; zero fossil gas

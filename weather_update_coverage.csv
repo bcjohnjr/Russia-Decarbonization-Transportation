@@ -1,0 +1,105 @@
+site,region,frequency,months,target_months,complete_years,years,complete_baseline
+kaliningrad,Baltic,daily,420,420,35,1991;1992;1993;1994;1995;1996;1997;1998;1999;2000;2001;2002;2003;2004;2005;2006;2007;2008;2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,True
+kaliningrad,Baltic,hourly,60,60,5,2021;2022;2023;2024;2025,True
+petersburg,Northwest,daily,420,420,35,1991;1992;1993;1994;1995;1996;1997;1998;1999;2000;2001;2002;2003;2004;2005;2006;2007;2008;2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020;2021;2022;2023;2024;2025,True
+petersburg,Northwest,hourly,60,60,5,2021;2022;2023;2024;2025,True
+murmansk,Northwest,daily,360,420,30,1991;1992;1993;1994;1995;1996;1997;1998;1999;2000;2001;2002;2003;2004;2005;2006;2007;2008;2009;2010;2011;2012;2013;2014;2015;2016;2017;2018;2019;2020,False
+murmansk,Northwest,hourly,60,60,5,2021;2022;2023;2024;2025,True
+arkhangelsk,Northwest,daily,0,420,0,,False
+arkhangelsk,Northwest,hourly,60,60,5,2021;2022;2023;2024;2025,True
+petrozavodsk,Northwest,daily,0,420,0,,False
+petrozavodsk,Northwest,hourly,60,60,5,2021;2022;2023;2024;2025,True
+pskov,Northwest,daily,0,420,0,,False
+pskov,Northwest,hourly,60,60,5,2021;2022;2023;2024;2025,True
+moscow,Central,daily,0,420,0,,False
+moscow,Central,hourly,60,60,5,2021;2022;2023;2024;2025,True
+tver,Central,daily,0,420,0,,False
+tver,Central,hourly,60,60,5,2021;2022;2023;2024;2025,True
+smolensk,Central,daily,0,420,0,,False
+smolensk,Central,hourly,60,60,5,2021;2022;2023;2024;2025,True
+voronezh,Central,daily,0,420,0,,False
+voronezh,Central,hourly,60,60,5,2021;2022;2023;2024;2025,True
+belgorod,Central,daily,0,420,0,,False
+belgorod,Central,hourly,60,60,5,2021;2022;2023;2024;2025,True
+kursk,Central,daily,0,420,0,,False
+kursk,Central,hourly,60,60,5,2021;2022;2023;2024;2025,True
+tambov,Central,daily,0,420,0,,False
+tambov,Central,hourly,60,60,5,2021;2022;2023;2024;2025,True
+nizhny_novgorod,Volga,daily,0,420,0,,False
+nizhny_novgorod,Volga,hourly,60,60,5,2021;2022;2023;2024;2025,True
+kazan,Volga,daily,0,420,0,,False
+kazan,Volga,hourly,60,60,5,2021;2022;2023;2024;2025,True
+samara,Volga,daily,0,420,0,,False
+samara,Volga,hourly,60,60,5,2021;2022;2023;2024;2025,True
+saratov,Volga,daily,0,420,0,,False
+saratov,Volga,hourly,60,60,5,2021;2022;2023;2024;2025,True
+orenburg,Volga,daily,0,420,0,,False
+orenburg,Volga,hourly,60,60,5,2021;2022;2023;2024;2025,True
+ufa,Volga,daily,0,420,0,,False
+ufa,Volga,hourly,60,60,5,2021;2022;2023;2024;2025,True
+rostov,South,daily,0,420,0,,False
+rostov,South,hourly,60,60,5,2021;2022;2023;2024;2025,True
+krasnodar,South,daily,0,420,0,,False
+krasnodar,South,hourly,60,60,5,2021;2022;2023;2024;2025,True
+novorossiysk,South,daily,0,420,0,,False
+novorossiysk,South,hourly,60,60,5,2021;2022;2023;2024;2025,True
+volgograd,South,daily,0,420,0,,False
+volgograd,South,hourly,60,60,5,2021;2022;2023;2024;2025,True
+astrakhan,South,daily,0,420,0,,False
+astrakhan,South,hourly,60,60,5,2021;2022;2023;2024;2025,True
+stavropol,North Caucasus,daily,0,420,0,,False
+stavropol,North Caucasus,hourly,60,60,5,2021;2022;2023;2024;2025,True
+makhachkala,North Caucasus,daily,0,420,0,,False
+makhachkala,North Caucasus,hourly,60,60,5,2021;2022;2023;2024;2025,True
+yekaterinburg,Urals,daily,0,420,0,,False
+yekaterinburg,Urals,hourly,60,60,5,2021;2022;2023;2024;2025,True
+chelyabinsk,Urals,daily,0,420,0,,False
+chelyabinsk,Urals,hourly,60,60,5,2021;2022;2023;2024;2025,True
+kurgan,Urals,daily,0,420,0,,False
+kurgan,Urals,hourly,60,60,5,2021;2022;2023;2024;2025,True
+tyumen,Urals,daily,0,420,0,,False
+tyumen,Urals,hourly,60,60,5,2021;2022;2023;2024;2025,True
+surgut,Urals,daily,0,420,0,,False
+surgut,Urals,hourly,60,60,5,2021;2022;2023;2024;2025,True
+salekhard,Urals,daily,0,420,0,,False
+salekhard,Urals,hourly,60,60,5,2021;2022;2023;2024;2025,True
+omsk,Siberia,daily,0,420,0,,False
+omsk,Siberia,hourly,60,60,5,2021;2022;2023;2024;2025,True
+novosibirsk,Siberia,daily,0,420,0,,False
+novosibirsk,Siberia,hourly,60,60,5,2021;2022;2023;2024;2025,True
+barnaul,Siberia,daily,0,420,0,,False
+barnaul,Siberia,hourly,60,60,5,2021;2022;2023;2024;2025,True
+krasnoyarsk,Siberia,daily,0,420,0,,False
+krasnoyarsk,Siberia,hourly,60,60,5,2021;2022;2023;2024;2025,True
+norilsk,Siberia,daily,0,420,0,,False
+norilsk,Siberia,hourly,60,60,5,2021;2022;2023;2024;2025,True
+dikson,Siberia,daily,0,420,0,,False
+dikson,Siberia,hourly,60,60,5,2021;2022;2023;2024;2025,True
+irkutsk,Siberia,daily,0,420,0,,False
+irkutsk,Siberia,hourly,60,60,5,2021;2022;2023;2024;2025,True
+ulan_ude,Far East,daily,0,420,0,,False
+ulan_ude,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+chita,Far East,daily,0,420,0,,False
+chita,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+yakutsk,Far East,daily,0,420,0,,False
+yakutsk,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+tiksi,Far East,daily,0,420,0,,False
+tiksi,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+khabarovsk,Far East,daily,0,420,0,,False
+khabarovsk,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+vladivostok,Far East,daily,0,420,0,,False
+vladivostok,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+nakhodka,Far East,daily,0,420,0,,False
+nakhodka,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+yuzhno_sakhalinsk,Far East,daily,0,420,0,,False
+yuzhno_sakhalinsk,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+magadan,Far East,daily,0,420,0,,False
+magadan,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+petropavlovsk,Far East,daily,0,420,0,,False
+petropavlovsk,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+anadyr,Far East,daily,0,420,0,,False
+anadyr,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+pevek,Far East,daily,0,420,0,,False
+pevek,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True
+provideniya,Far East,daily,0,420,0,,False
+provideniya,Far East,hourly,60,60,5,2021;2022;2023;2024;2025,True

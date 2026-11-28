@@ -1,0 +1,4 @@
+source,scope,url,limitation
+Avtodor,2025 M4/M11/M12 all-vehicle distances,https://www.russianhighways.ru/press/news/139252/,M4 approximately 12 billion km; M11 3.2 billion; M12 above 3.2 billion modeled at rounded value; not freight VKT or exact OSM scope
+Börjesson and Proost,Costs and benefits of e-roads versus battery trucks,https://www.sciencedirect.com/science/article/pii/S0928765525000168/,methodological context only; Russian equipment and charging assumptions not measured
+User-supplied OSM extraction and attributes,candidate road ways and relation attributes,https://www.openstreetmap.org/copyright,ODbL 1.0; original PBF hash reported but not independently verified; route proxy not chainage
