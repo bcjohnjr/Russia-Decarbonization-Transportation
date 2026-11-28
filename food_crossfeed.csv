@@ -1,0 +1,4 @@
+source,wet_coproduct_Mt,dry_meal_Mt,protein_Mt,destination,assumed
+Fish processing,0.15,0.0345,0.0207,shrimp,True
+Shrimp processing,0.015,0.003,0.00135,fish,True
+Greenhouse residues via insects,0.2,0.016,0.007200000000000001,fish,True

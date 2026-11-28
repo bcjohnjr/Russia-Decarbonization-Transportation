@@ -1,0 +1,8 @@
+id,anchor,species,marine_box,months,mean_SST_C,coldest_climatological_month_C,warmest_climatological_month_C,offshore_candidate_ha,nearshore_candidate_ha,offshore_dry_Mt_conditional,nearshore_dry_Mt_conditional,evidence
+S1,Onega Bay (White Sea),Saccharina latissima; Laminaria digitata,white_sea,420,3.5616334266744523,-0.9763617584488571,9.533747778371428,15000.0,1500.0,0.12,0.0075,Occurrence documented; seasonal trial only
+S2,Primorye (Sea of Japan),Saccharina japonica; Saccharina cichorioides,japan_sea,420,9.703397365019049,2.4350570059714283,19.87324257485714,60000.0,6000.0,0.48,0.03,Regional cultivation documented; expansion hypothetical
+S3,Southern Sakhalin / Aniva Bay,Saccharina japonica,okhotsk,420,5.461600562138482,0.4819527237189143,13.232117186571429,25000.0,2500.0,0.2,0.0125,Regional harvest and cultivation documented; expansion hypothetical
+S4,Barents coast,Saccharina latissima (trial screen),barents,420,2.700391595434031,0.36842082206637145,6.549874384714286,0.0,0.0,0.0,0.0,Cold-water research option; no area or output
+S5,Baltic (Gulf of Finland),Local brackish macroalgae (unselected),baltic,420,8.56696764543069,1.5424146306525715,18.257772769714286,0.0,0.0,0.0,0.0,Salinity and species validation required; no area or output
+S6,Black Sea (Novorossiysk coast),Local macroalgae (unselected),black_sea,420,15.573199961185717,7.743920907085714,25.244942620285713,0.0,0.0,0.0,0.0,Species and salinity validation required; no area or output
+S7,Kamchatka Pacific shelf,Local kelps (unselected),kamchatka,420,4.938074480665239,1.0677159376285714,11.149088906085714,0.0,0.0,0.0,0.0,Ice and wave screening; no area or output

@@ -1,0 +1,25 @@
+id,category,anchor,latitude,longitude,species_or_feedstock,scope,source
+C1,crop,Rostov and Krasnodar,46.6,39.6,Wheat; maize; sunflower; barley,Regional crop focus not a farm boundary,https://doi.org/10.3390/risks10010017
+C2,crop,Central Chernozem (Voronezh),51.67,39.18,Wheat; maize; sunflower; soybean,Regional crop focus,https://www.icar.gov.in/sites/default/files/Circulars/Russia_BRICS_Agriculture_Report.pdf
+C3,crop,Volga (Saratov),51.53,46.03,Wheat; sunflower; barley,Regional crop focus,https://www.icar.gov.in/sites/default/files/Circulars/Russia_BRICS_Agriculture_Report.pdf
+C4,crop,Southern Western Siberia (Altai),53.35,83.78,Spring cereals; oilseeds (screen),Regional crop focus; crop shares unverified,https://roschart.ru/en/dataset/val1-2024-udelnyy-ves-respublik-kraev-i-oblastey-v-obschem-p
+C5,crop,Amur (Blagoveshchensk),50.29,127.53,Soybean,Regional crop focus,https://www.icar.gov.in/sites/default/files/Circulars/Russia_BRICS_Agriculture_Report.pdf
+F1,forest,Karelia (Petrozavodsk),61.79,34.36,Managed boreal forest; mill waste,Screen for already managed accessible forest only,https://www.wri.org/research/atlas-russias-intact-forest-landscapes
+F2,forest,Arkhangelsk,64.54,40.54,Managed boreal forest; mill waste,Screen for already managed accessible forest only,https://sibjforsci.com/articles/archive/-/sekerin-i-m-eritsov-a-m-kuksin-g-v-zalesov-s-v-seasonal-dynamics-of-forest-fires-in-russia-dates-of-/
+F3,forest,Central Urals (Yekaterinburg),56.84,60.61,Managed mixed/boreal forest,Screen for thinning near assets; no area assigned,https://sibjforsci.com/articles/archive/-/sekerin-i-m-eritsov-a-m-kuksin-g-v-zalesov-s-v-seasonal-dynamics-of-forest-fires-in-russia-dates-of-/
+F4,forest,Krasnoyarsk southern taiga,56.02,92.89,Managed taiga; sawmill and treatment residues,Intact forest excluded; fire risk not calibrated,https://pmc.ncbi.nlm.nih.gov/articles/PMC8497665/
+F5,forest,Irkutsk southern taiga,52.29,104.28,Managed taiga; sawmill and treatment residues,Intact forest excluded; fire risk not calibrated,https://pmc.ncbi.nlm.nih.gov/articles/PMC8497665/
+F6,forest,Primorye and Khabarovsk,48.48,135.07,Managed forest; treatment residues,Exclude intact habitat and sensitive ecosystems,https://www.wri.org/research/atlas-russias-intact-forest-landscapes
+F7,excluded,Yakutia (Yakutsk),62.03,129.73,Permafrost and fire exposure screen,No thinning allocation; remote and sensitive,https://izvestiageo.isu.ru/en/article?id=535
+H1,heat,Moscow region,55.76,37.62,Greenhouse vegetables; RAS; industrial drying,Candidate demand anchor only; not a reactor site,model design
+H2,heat,Nizhny Novgorod,56.30,44.00,Greenhouses; RAS; grain drying,Candidate demand anchor only; not a reactor site,model design
+H3,heat,Kazan,55.79,49.12,Greenhouses; grain drying; RAS,Candidate demand anchor only; not a reactor site,model design
+H4,heat,Omsk,54.99,73.37,Greenhouses; grain drying; RAS,Candidate demand anchor only; not a reactor site,model design
+H5,heat,Novosibirsk,55.03,82.92,Greenhouses; grain drying; RAS,Candidate demand anchor only; not a reactor site,model design
+H6,heat,Khabarovsk,48.48,135.07,Greenhouses; RAS; drying,Candidate demand anchor only; not a reactor site,model design
+A1,aquaculture,Murmansk,68.97,33.08,Atlantic salmon; sea trout; rainbow trout,Existing regional species evidence; no new sites assigned,https://sciup.org/aquaculture-in-the-north-west-of-russiastatistics-conditions-and-development-148334380
+A2,aquaculture,Karelia,61.79,34.36,Rainbow trout,Existing regional species evidence; no new sites assigned,https://sciup.org/aquaculture-in-the-north-west-of-russiastatistics-conditions-and-development-148334380
+A3,aquaculture,Astrakhan,46.35,48.04,Sturgeon; carp (regional screen),Freshwater / brackish suitability and permitting required,https://www.ipcinfo.org/fileadmin/user_upload/tci/docs/RS12-Russian%20Federation_Review%20of%20the%20Fishery%20Sector.pdf
+A4,aquaculture,Krasnodar,45.04,38.98,Carp and warm-water RAS screen,Regional food-production candidate; no farm location claimed,https://www.ipcinfo.org/fileadmin/user_upload/tci/docs/RS12-Russian%20Federation_Review%20of%20the%20Fishery%20Sector.pdf
+A5,aquaculture,Vladivostok / Primorye,43.12,131.89,Japanese scallop; sea cucumber; RAS fish,Regional mariculture evidence; local feasibility not verified,https://medcraveonline.com/JAMB/JAMB-14-00430.pdf
+A6,aquaculture,Sakhalin,46.96,142.74,Scallops; mussels; oysters,Regional cultivation evidence; local feasibility not verified,https://sciup.org/aquaculture-in-the-north-west-of-russiastatistics-conditions-and-development-148334380

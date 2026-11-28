@@ -1,0 +1,16 @@
+id,west,east,south,north,notes
+baltic,19,30,54,61,Baltic including Gulf of Finland
+barents,25,60,67,79,Barents Sea coastal shelf
+white_sea,32,45,63,68,White Sea model mask must be checked
+kara,55,95,66,79,Kara Sea
+laptev,95,145,70,80,Laptev Sea
+east_siberian,140,180,69,80,East Siberian Sea eastern longitudes
+chukchi_west,170,180,63,78,Chukchi west of dateline
+chukchi_east,-180,-165,63,78,Chukchi east of dateline
+bering_west,160,180,51,67,Bering Sea west of dateline
+bering_east,-180,-165,51,67,Bering Sea east of dateline
+okhotsk,135,165,44,63,Sea of Okhotsk
+japan_sea,128,143,41,52,Sea of Japan
+kamchatka,156,170,49,61,Pacific shelf
+black_sea,30,42,41,47,Black Sea including coastal waters
+caspian,46,55,36,48,Caspian inland water separate product required

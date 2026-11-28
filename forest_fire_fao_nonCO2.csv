@@ -1,0 +1,100 @@
+Year,Item,Element,Unit,Value,Flag,Source
+1992,Forest fires,Emissions (CH4),kt,135.3604,E,FAO TIER 1
+1993,Forest fires,Emissions (CH4),kt,135.3604,E,FAO TIER 1
+1994,Forest fires,Emissions (CH4),kt,135.3604,E,FAO TIER 1
+1995,Forest fires,Emissions (CH4),kt,135.3604,E,FAO TIER 1
+1996,Forest fires,Emissions (CH4),kt,492.4786,E,FAO TIER 1
+1997,Forest fires,Emissions (CH4),kt,184.1698,E,FAO TIER 1
+1998,Forest fires,Emissions (CH4),kt,351.3282,E,FAO TIER 1
+1999,Forest fires,Emissions (CH4),kt,234.9764,E,FAO TIER 1
+2000,Forest fires,Emissions (CH4),kt,264.3422,E,FAO TIER 1
+2001,Forest fires,Emissions (CH4),kt,58.0072,E,FAO TIER 1
+2002,Forest fires,Emissions (CH4),kt,105.0132,E,FAO TIER 1
+2003,Forest fires,Emissions (CH4),kt,151.4323,E,FAO TIER 1
+2004,Forest fires,Emissions (CH4),kt,128.3225,E,FAO TIER 1
+2005,Forest fires,Emissions (CH4),kt,66.1547,E,FAO TIER 1
+2006,Forest fires,Emissions (CH4),kt,114.3786,E,FAO TIER 1
+2007,Forest fires,Emissions (CH4),kt,57.0522,E,FAO TIER 1
+2008,Forest fires,Emissions (CH4),kt,193.4258,E,FAO TIER 1
+2009,Forest fires,Emissions (CH4),kt,87.4491,E,FAO TIER 1
+2010,Forest fires,Emissions (CH4),kt,129.3459,E,FAO TIER 1
+2011,Forest fires,Emissions (CH4),kt,132.4797,E,FAO TIER 1
+2012,Forest fires,Emissions (CH4),kt,204.4511,E,FAO TIER 1
+2013,Forest fires,Emissions (CH4),kt,58.6355,E,FAO TIER 1
+2014,Forest fires,Emissions (CH4),kt,200.923,E,FAO TIER 1
+2015,Forest fires,Emissions (CH4),kt,66.3622,E,FAO TIER 1
+2016,Forest fires,Emissions (CH4),kt,133.6784,E,FAO TIER 1
+2017,Forest fires,Emissions (CH4),kt,76.0349,E,FAO TIER 1
+2018,Forest fires,Emissions (CH4),kt,128.9708,E,FAO TIER 1
+2019,Forest fires,Emissions (CH4),kt,110.6778,E,FAO TIER 1
+2020,Forest fires,Emissions (CH4),kt,56.8725,E,FAO TIER 1
+2021,Forest fires,Emissions (CH4),kt,58.6984,E,FAO TIER 1
+2022,Forest fires,Emissions (CH4),kt,58.6531,E,FAO TIER 1
+2023,Forest fires,Emissions (CH4),kt,50.549,E,FAO TIER 1
+2024,Forest fires,Emissions (CH4),kt,70.5423,E,FAO TIER 1
+1992,Forest fires,Emissions (N2O),kt,10.527,E,FAO TIER 1
+1993,Forest fires,Emissions (N2O),kt,10.527,E,FAO TIER 1
+1994,Forest fires,Emissions (N2O),kt,10.527,E,FAO TIER 1
+1995,Forest fires,Emissions (N2O),kt,10.527,E,FAO TIER 1
+1996,Forest fires,Emissions (N2O),kt,27.2435,E,FAO TIER 1
+1997,Forest fires,Emissions (N2O),kt,10.1881,E,FAO TIER 1
+1998,Forest fires,Emissions (N2O),kt,19.4352,E,FAO TIER 1
+1999,Forest fires,Emissions (N2O),kt,12.9987,E,FAO TIER 1
+2000,Forest fires,Emissions (N2O),kt,14.6232,E,FAO TIER 1
+2001,Forest fires,Emissions (N2O),kt,5.2963,E,FAO TIER 1
+2002,Forest fires,Emissions (N2O),kt,9.5882,E,FAO TIER 1
+2003,Forest fires,Emissions (N2O),kt,13.8264,E,FAO TIER 1
+2004,Forest fires,Emissions (N2O),kt,11.7164,E,FAO TIER 1
+2005,Forest fires,Emissions (N2O),kt,6.0402,E,FAO TIER 1
+2006,Forest fires,Emissions (N2O),kt,10.4433,E,FAO TIER 1
+2007,Forest fires,Emissions (N2O),kt,5.2091,E,FAO TIER 1
+2008,Forest fires,Emissions (N2O),kt,17.6606,E,FAO TIER 1
+2009,Forest fires,Emissions (N2O),kt,7.9845,E,FAO TIER 1
+2010,Forest fires,Emissions (N2O),kt,11.8098,E,FAO TIER 1
+2011,Forest fires,Emissions (N2O),kt,12.096,E,FAO TIER 1
+2012,Forest fires,Emissions (N2O),kt,18.6673,E,FAO TIER 1
+2013,Forest fires,Emissions (N2O),kt,5.3537,E,FAO TIER 1
+2014,Forest fires,Emissions (N2O),kt,18.3451,E,FAO TIER 1
+2015,Forest fires,Emissions (N2O),kt,6.0592,E,FAO TIER 1
+2016,Forest fires,Emissions (N2O),kt,12.2054,E,FAO TIER 1
+2017,Forest fires,Emissions (N2O),kt,6.9423,E,FAO TIER 1
+2018,Forest fires,Emissions (N2O),kt,11.7756,E,FAO TIER 1
+2019,Forest fires,Emissions (N2O),kt,10.1054,E,FAO TIER 1
+2020,Forest fires,Emissions (N2O),kt,5.1927,E,FAO TIER 1
+2021,Forest fires,Emissions (N2O),kt,5.3594,E,FAO TIER 1
+2022,Forest fires,Emissions (N2O),kt,5.3553,E,FAO TIER 1
+2023,Forest fires,Emissions (N2O),kt,4.6153,E,FAO TIER 1
+2024,Forest fires,Emissions (N2O),kt,6.4408,E,FAO TIER 1
+1992,Forest fires,Emissions (CO2eq) (AR5),kt,6579.7462,E,FAO TIER 1
+1993,Forest fires,Emissions (CO2eq) (AR5),kt,6579.7462,E,FAO TIER 1
+1994,Forest fires,Emissions (CO2eq) (AR5),kt,6579.7462,E,FAO TIER 1
+1995,Forest fires,Emissions (CO2eq) (AR5),kt,6579.7462,E,FAO TIER 1
+1996,Forest fires,Emissions (CO2eq) (AR5),kt,21008.9283,E,FAO TIER 1
+1997,Forest fires,Emissions (CO2eq) (AR5),kt,7856.6009,E,FAO TIER 1
+1998,Forest fires,Emissions (CO2eq) (AR5),kt,14987.5176,E,FAO TIER 1
+1999,Forest fires,Emissions (CO2eq) (AR5),kt,10023.9947,E,FAO TIER 1
+2000,Forest fires,Emissions (CO2eq) (AR5),kt,11276.7296,E,FAO TIER 1
+2001,Forest fires,Emissions (CO2eq) (AR5),kt,3027.7211,E,FAO TIER 1
+2002,Forest fires,Emissions (CO2eq) (AR5),kt,5481.2426,E,FAO TIER 1
+2003,Forest fires,Emissions (CO2eq) (AR5),kt,7904.1004,E,FAO TIER 1
+2004,Forest fires,Emissions (CO2eq) (AR5),kt,6697.876,E,FAO TIER 1
+2005,Forest fires,Emissions (CO2eq) (AR5),kt,3452.9846,E,FAO TIER 1
+2006,Forest fires,Emissions (CO2eq) (AR5),kt,5970.0753,E,FAO TIER 1
+2007,Forest fires,Emissions (CO2eq) (AR5),kt,2977.8731,E,FAO TIER 1
+2008,Forest fires,Emissions (CO2eq) (AR5),kt,10095.9814,E,FAO TIER 1
+2009,Forest fires,Emissions (CO2eq) (AR5),kt,4564.4673,E,FAO TIER 1
+2010,Forest fires,Emissions (CO2eq) (AR5),kt,6751.2822,E,FAO TIER 1
+2011,Forest fires,Emissions (CO2eq) (AR5),kt,6914.8716,E,FAO TIER 1
+2012,Forest fires,Emissions (CO2eq) (AR5),kt,10671.4653,E,FAO TIER 1
+2013,Forest fires,Emissions (CO2eq) (AR5),kt,3060.5245,E,FAO TIER 1
+2014,Forest fires,Emissions (CO2eq) (AR5),kt,10487.2955,E,FAO TIER 1
+2015,Forest fires,Emissions (CO2eq) (AR5),kt,3463.8296,E,FAO TIER 1
+2016,Forest fires,Emissions (CO2eq) (AR5),kt,6977.4262,E,FAO TIER 1
+2017,Forest fires,Emissions (CO2eq) (AR5),kt,3968.6867,E,FAO TIER 1
+2018,Forest fires,Emissions (CO2eq) (AR5),kt,6731.7164,E,FAO TIER 1
+2019,Forest fires,Emissions (CO2eq) (AR5),kt,5776.9094,E,FAO TIER 1
+2020,Forest fires,Emissions (CO2eq) (AR5),kt,2968.4955,E,FAO TIER 1
+2021,Forest fires,Emissions (CO2eq) (AR5),kt,3063.7962,E,FAO TIER 1
+2022,Forest fires,Emissions (CO2eq) (AR5),kt,3061.4413,E,FAO TIER 1
+2023,Forest fires,Emissions (CO2eq) (AR5),kt,2638.4265,E,FAO TIER 1
+2024,Forest fires,Emissions (CO2eq) (AR5),kt,3681.9964,E,FAO TIER 1

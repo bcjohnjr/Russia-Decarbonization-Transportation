@@ -1,0 +1,25 @@
+total_area_ha,feedstock_USD_t,site,anchor,species,area_ha,dry_t,harvester_units,harvest_electric_TWh,harvester_capital_om_BUSD
+100000,220,S1,Onega Bay (White Sea),Saccharina latissima; Laminaria digitata,15000.0,120000.0,240,0.012,0.021540548995854794
+100000,220,S2,Primorye (Sea of Japan),Saccharina japonica; Saccharina cichorioides,60000.0,480000.0,960,0.048,0.08616219598341918
+100000,220,S3,Southern Sakhalin / Aniva Bay,Saccharina japonica,25000.0,200000.0,400,0.02,0.03590091499309133
+500000,220,S1,Onega Bay (White Sea),Saccharina latissima; Laminaria digitata,75000.0,600000.0,1200,0.06,0.10770274497927397
+500000,220,S2,Primorye (Sea of Japan),Saccharina japonica; Saccharina cichorioides,300000.0,2400000.0,4800,0.24,0.4308109799170959
+500000,220,S3,Southern Sakhalin / Aniva Bay,Saccharina japonica,125000.0,1000000.0,2000,0.1,0.17950457496545663
+1000000,220,S1,Onega Bay (White Sea),Saccharina latissima; Laminaria digitata,150000.0,1200000.0,2400,0.12,0.21540548995854794
+1000000,220,S2,Primorye (Sea of Japan),Saccharina japonica; Saccharina cichorioides,600000.0,4800000.0,9600,0.48,0.8616219598341918
+1000000,220,S3,Southern Sakhalin / Aniva Bay,Saccharina japonica,250000.0,2000000.0,4000,0.2,0.35900914993091326
+2000000,220,S1,Onega Bay (White Sea),Saccharina latissima; Laminaria digitata,300000.0,2400000.0,4800,0.24,0.4308109799170959
+2000000,220,S2,Primorye (Sea of Japan),Saccharina japonica; Saccharina cichorioides,1200000.0,9600000.0,19200,0.96,1.7232439196683835
+2000000,220,S3,Southern Sakhalin / Aniva Bay,Saccharina japonica,500000.0,4000000.0,8000,0.4,0.7180182998618265
+100000,140,S1,Onega Bay (White Sea),Saccharina latissima; Laminaria digitata,15000.0,120000.0,240,0.012,0.021540548995854794
+100000,140,S2,Primorye (Sea of Japan),Saccharina japonica; Saccharina cichorioides,60000.0,480000.0,960,0.048,0.08616219598341918
+100000,140,S3,Southern Sakhalin / Aniva Bay,Saccharina japonica,25000.0,200000.0,400,0.02,0.03590091499309133
+500000,140,S1,Onega Bay (White Sea),Saccharina latissima; Laminaria digitata,75000.0,600000.0,1200,0.06,0.10770274497927397
+500000,140,S2,Primorye (Sea of Japan),Saccharina japonica; Saccharina cichorioides,300000.0,2400000.0,4800,0.24,0.4308109799170959
+500000,140,S3,Southern Sakhalin / Aniva Bay,Saccharina japonica,125000.0,1000000.0,2000,0.1,0.17950457496545663
+1000000,140,S1,Onega Bay (White Sea),Saccharina latissima; Laminaria digitata,150000.0,1200000.0,2400,0.12,0.21540548995854794
+1000000,140,S2,Primorye (Sea of Japan),Saccharina japonica; Saccharina cichorioides,600000.0,4800000.0,9600,0.48,0.8616219598341918
+1000000,140,S3,Southern Sakhalin / Aniva Bay,Saccharina japonica,250000.0,2000000.0,4000,0.2,0.35900914993091326
+2000000,140,S1,Onega Bay (White Sea),Saccharina latissima; Laminaria digitata,300000.0,2400000.0,4800,0.24,0.4308109799170959
+2000000,140,S2,Primorye (Sea of Japan),Saccharina japonica; Saccharina cichorioides,1200000.0,9600000.0,19200,0.96,1.7232439196683835
+2000000,140,S3,Southern Sakhalin / Aniva Bay,Saccharina japonica,500000.0,4000000.0,8000,0.4,0.7180182998618265

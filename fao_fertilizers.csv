@@ -1,0 +1,694 @@
+Area Code,Area Code (M49),Area,Item Code,Item,Element Code,Element,Year Code,Year,Unit,Value,Flag,Note
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,1992,1992,t,5825000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,1993,1993,t,4805000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,1994,1994,t,4129000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,1995,1995,t,4856000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,1996,1996,t,4900000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,1997,1997,t,4094700.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,1998,1998,t,4135000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,1999,1999,t,4966100.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2000,2000,t,5451900.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2001,2001,t,5874000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2002,2002,t,5968000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2003,2003,t,5995000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2004,2004,t,6591000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2005,2005,t,6725000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2006,2006,t,6830000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2007,2007,t,7203000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2008,2008,t,6890000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2009,2009,t,5463668.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2010,2010,t,7583682.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2011,2011,t,7776514.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2012,2012,t,7706191.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2013,2013,t,8237800.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2014,2014,t,8216800.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2015,2015,t,8732400.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2016,2016,t,9474800.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2017,2017,t,10052200.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2018,2018,t,10421300.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2019,2019,t,10913200.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2020,2020,t,11189700.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2021,2021,t,11403300.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2022,2022,t,11921200.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2023,2023,t,12470295.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5510,Production,2024,2024,t,12403125.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,1992,1992,t,0.000000,I,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,1993,1993,t,0.000000,I,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,1994,1994,t,0.000000,I,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,1995,1995,t,0.000000,I,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,1996,1996,t,11242.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,1997,1997,t,14101.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,1998,1998,t,18686.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,1999,1999,t,3605.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2000,2000,t,4605.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2001,2001,t,3121.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2002,2002,t,4192.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2003,2003,t,4971.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2004,2004,t,6561.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2005,2005,t,7592.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2006,2006,t,11950.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2007,2007,t,10803.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2008,2008,t,11191.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2009,2009,t,6710.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2010,2010,t,19733.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2011,2011,t,15719.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2012,2012,t,20098.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2013,2013,t,21307.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2014,2014,t,18559.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2015,2015,t,13249.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2016,2016,t,14515.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2017,2017,t,22131.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2018,2018,t,27598.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2019,2019,t,36750.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2020,2020,t,37986.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2021,2021,t,29256.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2022,2022,t,19736.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2023,2023,t,18590.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5610,Import quantity,2024,2024,t,15748.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,1992,1992,t,2163000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,1993,1993,t,2589000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,1994,1994,t,2707600.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,1995,1995,t,3564100.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,1996,1996,t,3646000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,1997,1997,t,2845200.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,1998,1998,t,3314000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,1999,1999,t,3487800.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2000,2000,t,4336300.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2001,2001,t,4041300.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2002,2002,t,4341555.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2003,2003,t,4334317.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2004,2004,t,4678079.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2005,2005,t,4902550.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2006,2006,t,4941933.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2007,2007,t,4852062.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2008,2008,t,4502495.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2009,2009,t,5241485.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2010,2010,t,5149994.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2011,2011,t,5377636.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2012,2012,t,5517434.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2013,2013,t,5827419.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2014,2014,t,5788810.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2015,2015,t,5641264.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2016,2016,t,6249356.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2017,2017,t,6486829.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2018,2018,t,7080716.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2019,2019,t,7188072.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2020,2020,t,7020503.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2021,2021,t,7227782.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2022,2022,t,7382585.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2023,2023,t,8547792.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5910,Export quantity,2024,2024,t,8834295.000000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,1992,1992,t,2622000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,1993,1993,t,2051000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,1994,1994,t,900000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,1995,1995,t,1000000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,1996,1996,t,984000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,1997,1997,t,950000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,1998,1998,t,831000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,1999,1999,t,959000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2000,2000,t,960000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2001,2001,t,1090500.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2002,2002,t,907000.000000,I,Data sourced from IFA
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2003,2003,t,846330.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2004,2004,t,838270.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2005,2005,t,863240.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2006,2006,t,914660.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2007,2007,t,1043750.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2008,2008,t,1209760.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2009,2009,t,1237290.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2010,2010,t,1192680.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2011,2011,t,1262820.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2012,2012,t,1179790.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2013,2013,t,1166600.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2014,2014,t,1194490.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2015,2015,t,1263420.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2016,2016,t,1445212.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2017,2017,t,1512795.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2018,2018,t,1542017.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2019,2019,t,1727454.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2020,2020,t,1916418.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2021,2021,t,2093381.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2022,2022,t,2176815.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2023,2023,t,2210573.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5157,Agricultural Use,2024,2024,t,2237460.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,1992,1992,kg/ha,19.610000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,1993,1993,kg/ha,15.620000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,1994,1994,kg/ha,6.900000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,1995,1995,kg/ha,7.730000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,1996,1996,kg/ha,7.690000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,1997,1997,kg/ha,7.340000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,1998,1998,kg/ha,6.490000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,1999,1999,kg/ha,7.560000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2000,2000,kg/ha,7.600000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2001,2001,kg/ha,8.670000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2002,2002,kg/ha,7.240000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2003,2003,kg/ha,6.800000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2004,2004,kg/ha,6.760000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2005,2005,kg/ha,6.990000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2006,2006,kg/ha,7.410000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2007,2007,kg/ha,8.460000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2008,2008,kg/ha,9.800000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2009,2009,kg/ha,10.020000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2010,2010,kg/ha,9.660000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2011,2011,kg/ha,10.230000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2012,2012,kg/ha,9.560000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2013,2013,kg/ha,9.450000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2014,2014,kg/ha,9.680000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2015,2015,kg/ha,10.230000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2016,2016,kg/ha,11.710000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2017,2017,kg/ha,12.260000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2018,2018,kg/ha,12.490000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2019,2019,kg/ha,13.990000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2020,2020,kg/ha,15.520000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2021,2021,kg/ha,16.940000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2022,2022,kg/ha,17.620000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2023,2023,kg/ha,17.880000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5159,Use per area of cropland,2024,2024,kg/ha,18.090000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,1992,1992,kg/cap,17.610000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,1993,1993,kg/cap,13.850000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,1994,1994,kg/cap,6.070000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,1995,1995,kg/cap,6.740000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,1996,1996,kg/cap,6.640000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,1997,1997,kg/cap,6.430000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,1998,1998,kg/cap,5.630000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,1999,1999,kg/cap,6.510000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2000,2000,kg/cap,6.540000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2001,2001,kg/cap,7.460000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2002,2002,kg/cap,6.210000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2003,2003,kg/cap,5.800000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2004,2004,kg/cap,5.770000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2005,2005,kg/cap,5.970000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2006,2006,kg/cap,6.350000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2007,2007,kg/cap,7.260000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2008,2008,kg/cap,8.410000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2009,2009,kg/cap,8.600000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2010,2010,kg/cap,8.290000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2011,2011,kg/cap,8.770000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2012,2012,kg/cap,8.180000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2013,2013,kg/cap,8.070000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2014,2014,kg/cap,8.240000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2015,2015,kg/cap,8.690000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2016,2016,kg/cap,9.910000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2017,2017,kg/cap,10.350000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2018,2018,kg/cap,10.530000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2019,2019,kg/cap,11.790000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2020,2020,kg/cap,13.090000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2021,2021,kg/cap,14.350000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2022,2022,kg/cap,14.950000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2023,2023,kg/cap,15.200000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5172,Use per capita,2024,2024,kg/cap,15.450000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,1992,1992,g/Int$,28.410000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,1993,1993,g/Int$,23.540000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,1994,1994,g/Int$,11.750000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,1995,1995,g/Int$,14.050000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,1996,1996,g/Int$,14.340000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,1997,1997,g/Int$,13.530000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,1998,1998,g/Int$,14.370000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,1999,1999,g/Int$,16.550000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2000,2000,g/Int$,15.610000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2001,2001,g/Int$,16.620000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2002,2002,g/Int$,13.480000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2003,2003,g/Int$,13.030000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2004,2004,g/Int$,12.490000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2005,2005,g/Int$,12.780000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2006,2006,g/Int$,13.350000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2007,2007,g/Int$,14.900000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2008,2008,g/Int$,15.480000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2009,2009,g/Int$,16.050000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2010,2010,g/Int$,18.130000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2011,2011,g/Int$,15.510000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2012,2012,g/Int$,15.620000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2013,2013,g/Int$,14.160000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2014,2014,g/Int$,13.750000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2015,2015,g/Int$,14.180000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2016,2016,g/Int$,15.840000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2017,2017,g/Int$,15.810000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2018,2018,g/Int$,16.540000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2019,2019,g/Int$,17.640000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2020,2020,g/Int$,19.220000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2021,2021,g/Int$,21.070000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2022,2022,g/Int$,19.350000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2023,2023,g/Int$,19.910000,E,
+185,'643,Russian Federation,3102,Nutrient nitrogen N (total),5173,Use per value of agricultural production,2024,2024,g/Int$,20.970000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,1992,1992,t,3000000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,1993,1993,t,2511800.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,1994,1994,t,1716000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,1995,1995,t,1933000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,1996,1996,t,1575000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,1997,1997,t,1853000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,1998,1998,t,1688000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,1999,1999,t,2017000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2000,2000,t,2319800.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2001,2001,t,2402200.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2002,2002,t,2513000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2003,2003,t,2593000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2004,2004,t,2802000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2005,2005,t,2766000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2006,2006,t,2766000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2007,2007,t,2807000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2008,2008,t,2571000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2009,2009,t,1111416.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2010,2010,t,2576658.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2011,2011,t,2343370.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2012,2012,t,2157688.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2013,2013,t,3053100.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2014,2014,t,3065800.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2015,2015,t,3319200.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2016,2016,t,3576000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2017,2017,t,3865500.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2018,2018,t,3992600.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2019,2019,t,4115200.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2020,2020,t,4246600.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2021,2021,t,4316200.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2022,2022,t,4345700.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2023,2023,t,4342300.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5510,Production,2024,2024,t,5083615.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,1992,1992,t,0.000000,I,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,1993,1993,t,0.000000,I,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,1994,1994,t,0.000000,I,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,1995,1995,t,0.000000,I,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,1996,1996,t,31140.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,1997,1997,t,6914.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,1998,1998,t,3582.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,1999,1999,t,2125.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2000,2000,t,1206.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2001,2001,t,2810.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2002,2002,t,5538.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2003,2003,t,1721.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2004,2004,t,3147.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2005,2005,t,3351.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2006,2006,t,2827.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2007,2007,t,3071.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2008,2008,t,3830.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2009,2009,t,2863.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2010,2010,t,8319.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2011,2011,t,11362.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2012,2012,t,9901.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2013,2013,t,8591.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2014,2014,t,10753.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2015,2015,t,11256.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2016,2016,t,10997.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2017,2017,t,15048.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2018,2018,t,13672.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2019,2019,t,16471.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2020,2020,t,19106.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2021,2021,t,19393.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2022,2022,t,16900.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2023,2023,t,17288.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5610,Import quantity,2024,2024,t,14339.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,1992,1992,t,1178200.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,1993,1993,t,1294000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,1994,1994,t,1273700.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,1995,1995,t,1327700.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,1996,1996,t,1130000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,1997,1997,t,1336000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,1998,1998,t,1479000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,1999,1999,t,1762800.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2000,2000,t,2076000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2001,2001,t,1829300.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2002,2002,t,2075780.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2003,2003,t,2226697.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2004,2004,t,2389251.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2005,2005,t,2160257.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2006,2006,t,2218230.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2007,2007,t,2257385.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2008,2008,t,1922583.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2009,2009,t,1855559.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2010,2010,t,2339785.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2011,2011,t,2443196.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2012,2012,t,2437275.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2013,2013,t,2505002.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2014,2014,t,2231044.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2015,2015,t,2461181.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2016,2016,t,2528936.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2017,2017,t,2777415.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2018,2018,t,3120758.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2019,2019,t,2952177.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2020,2020,t,3016339.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2021,2021,t,3131612.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2022,2022,t,3597919.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2023,2023,t,3796274.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5910,Export quantity,2024,2024,t,3767923.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,1992,1992,t,1540000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,1993,1993,t,900000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,1994,1994,t,260000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,1995,1995,t,350000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,1996,1996,t,376000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,1997,1997,t,320000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,1998,1998,t,280000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,1999,1999,t,220000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2000,2000,t,280000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2001,2001,t,312800.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2002,2002,t,313151.000000,I,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2003,2003,t,303430.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2004,2004,t,330530.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2005,2005,t,346840.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2006,2006,t,368260.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2007,2007,t,408890.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2008,2008,t,430850.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2009,2009,t,393790.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2010,2010,t,436980.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2011,2011,t,426760.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2012,2012,t,421940.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2013,2013,t,437950.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2014,2014,t,466000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2015,2015,t,467890.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2016,2016,t,510163.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2017,2017,t,589850.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2018,2018,t,600456.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2019,2019,t,601473.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2020,2020,t,686451.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2021,2021,t,755114.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2022,2022,t,729290.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2023,2023,t,747995.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5157,Agricultural Use,2024,2024,t,766097.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,1992,1992,kg/ha,11.520000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,1993,1993,kg/ha,6.850000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,1994,1994,kg/ha,1.990000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,1995,1995,kg/ha,2.700000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,1996,1996,kg/ha,2.940000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,1997,1997,kg/ha,2.470000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,1998,1998,kg/ha,2.190000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,1999,1999,kg/ha,1.730000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2000,2000,kg/ha,2.220000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2001,2001,kg/ha,2.490000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2002,2002,kg/ha,2.500000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2003,2003,kg/ha,2.440000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2004,2004,kg/ha,2.670000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2005,2005,kg/ha,2.810000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2006,2006,kg/ha,2.980000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2007,2007,kg/ha,3.310000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2008,2008,kg/ha,3.490000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2009,2009,kg/ha,3.190000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2010,2010,kg/ha,3.540000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2011,2011,kg/ha,3.460000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2012,2012,kg/ha,3.420000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2013,2013,kg/ha,3.550000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2014,2014,kg/ha,3.780000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2015,2015,kg/ha,3.790000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2016,2016,kg/ha,4.130000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2017,2017,kg/ha,4.780000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2018,2018,kg/ha,4.860000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2019,2019,kg/ha,4.870000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2020,2020,kg/ha,5.560000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2021,2021,kg/ha,6.110000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2022,2022,kg/ha,5.900000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2023,2023,kg/ha,6.050000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5159,Use per area of cropland,2024,2024,kg/ha,6.200000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,1992,1992,kg/cap,10.340000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,1993,1993,kg/cap,6.080000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,1994,1994,kg/cap,1.750000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,1995,1995,kg/cap,2.360000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,1996,1996,kg/cap,2.540000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,1997,1997,kg/cap,2.160000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,1998,1998,kg/cap,1.900000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,1999,1999,kg/cap,1.490000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2000,2000,kg/cap,1.910000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2001,2001,kg/cap,2.140000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2002,2002,kg/cap,2.150000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2003,2003,kg/cap,2.080000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2004,2004,kg/cap,2.280000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2005,2005,kg/cap,2.400000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2006,2006,kg/cap,2.560000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2007,2007,kg/cap,2.840000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2008,2008,kg/cap,3.000000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2009,2009,kg/cap,2.740000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2010,2010,kg/cap,3.040000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2011,2011,kg/cap,2.960000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2012,2012,kg/cap,2.920000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2013,2013,kg/cap,3.030000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2014,2014,kg/cap,3.220000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2015,2015,kg/cap,3.220000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2016,2016,kg/cap,3.500000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2017,2017,kg/cap,4.030000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2018,2018,kg/cap,4.100000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2019,2019,kg/cap,4.100000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2020,2020,kg/cap,4.690000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2021,2021,kg/cap,5.180000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2022,2022,kg/cap,5.010000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2023,2023,kg/cap,5.140000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5172,Use per capita,2024,2024,kg/cap,5.290000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,1992,1992,g/Int$,16.690000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,1993,1993,g/Int$,10.330000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,1994,1994,g/Int$,3.390000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,1995,1995,g/Int$,4.920000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,1996,1996,g/Int$,5.480000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,1997,1997,g/Int$,4.560000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,1998,1998,g/Int$,4.840000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,1999,1999,g/Int$,3.800000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2000,2000,g/Int$,4.550000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2001,2001,g/Int$,4.770000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2002,2002,g/Int$,4.650000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2003,2003,g/Int$,4.670000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2004,2004,g/Int$,4.930000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2005,2005,g/Int$,5.140000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2006,2006,g/Int$,5.370000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2007,2007,g/Int$,5.840000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2008,2008,g/Int$,5.510000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2009,2009,g/Int$,5.110000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2010,2010,g/Int$,6.640000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2011,2011,g/Int$,5.240000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2012,2012,g/Int$,5.590000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2013,2013,g/Int$,5.310000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2014,2014,g/Int$,5.370000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2015,2015,g/Int$,5.250000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2016,2016,g/Int$,5.590000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2017,2017,g/Int$,6.170000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2018,2018,g/Int$,6.440000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2019,2019,g/Int$,6.140000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2020,2020,g/Int$,6.880000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2021,2021,g/Int$,7.600000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2022,2022,g/Int$,6.480000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2023,2023,g/Int$,6.740000,E,
+185,'643,Russian Federation,3103,Nutrient phosphate P2O5 (total),5173,Use per value of agricultural production,2024,2024,g/Int$,7.180000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,1992,1992,t,3454200.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,1993,1993,t,2628000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,1994,1994,t,2498200.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,1995,1995,t,2814000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,1996,1996,t,2618000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,1997,1997,t,3403000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,1998,1998,t,3461000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,1999,1999,t,4050000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2000,2000,t,3716000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2001,2001,t,4257600.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2002,2002,t,5080000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2003,2003,t,5465000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2004,2004,t,6405000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2005,2005,t,7131000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2006,2006,t,6610000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2007,2007,t,7277000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2008,2008,t,6738000.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2009,2009,t,4145250.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2010,2010,t,6662640.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2011,2011,t,7088670.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2012,2012,t,6008250.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2013,2013,t,7150000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2014,2014,t,8441000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2015,2015,t,8093900.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2016,2016,t,7770000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2017,2017,t,8649400.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2018,2018,t,8547600.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2019,2019,t,8675000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2020,2020,t,9477000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2021,2021,t,10708000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2022,2022,t,7297200.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2023,2023,t,9106900.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5510,Production,2024,2024,t,11453579.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,1992,1992,t,261000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,1993,1993,t,200000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,1994,1994,t,100000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,1995,1995,t,100000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,1996,1996,t,2086.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,1997,1997,t,2093.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,1998,1998,t,2838.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,1999,1999,t,1175.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2000,2000,t,1294.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2001,2001,t,1502.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2002,2002,t,2032.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2003,2003,t,2292.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2004,2004,t,3394.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2005,2005,t,3019.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2006,2006,t,5570.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2007,2007,t,5860.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2008,2008,t,5481.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2009,2009,t,2787.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2010,2010,t,4870.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2011,2011,t,12005.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2012,2012,t,8757.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2013,2013,t,8335.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2014,2014,t,30765.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2015,2015,t,45130.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2016,2016,t,104011.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2017,2017,t,356499.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2018,2018,t,100306.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2019,2019,t,105883.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2020,2020,t,66138.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2021,2021,t,95806.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2022,2022,t,3840.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2023,2023,t,1939.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5610,Import quantity,2024,2024,t,1250.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,1992,1992,t,2184000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,1993,1993,t,1529000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,1994,1994,t,1974000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,1995,1995,t,2319000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,1996,1996,t,1946000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,1997,1997,t,2829000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,1998,1998,t,2893000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,1999,1999,t,3254000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2000,2000,t,3206900.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2001,2001,t,3584500.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2002,2002,t,3752556.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2003,2003,t,4351807.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2004,2004,t,5007639.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2005,2005,t,5720309.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2006,2006,t,5256200.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2007,2007,t,6205173.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2008,2008,t,6134297.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2009,2009,t,2635931.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2010,2010,t,6105542.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2011,2011,t,5036852.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2012,2012,t,6064278.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2013,2013,t,4500347.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2014,2014,t,6941345.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2015,2015,t,7384218.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2016,2016,t,12025503.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2017,2017,t,14089839.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2018,2018,t,6194826.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2019,2019,t,6467962.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2020,2020,t,6568932.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2021,2021,t,8024002.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2022,2022,t,5532748.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2023,2023,t,7678741.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5910,Export quantity,2024,2024,t,10632405.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,1992,1992,t,1348000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,1993,1993,t,900000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,1994,1994,t,350000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,1995,1995,t,400000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,1996,1996,t,220000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,1997,1997,t,280000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,1998,1998,t,153000.000000,X,Data sourced from another international organization
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,1999,1999,t,182000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2000,2000,t,180000.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2001,2001,t,199400.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2002,2002,t,198820.000000,I,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2003,2003,t,198820.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2004,2004,t,226080.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2005,2005,t,226040.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2006,2006,t,234410.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2007,2007,t,280170.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2008,2008,t,291510.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2009,2009,t,270910.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2010,2010,t,283210.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2011,2011,t,279580.000000,A,Official data collected from national publication
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2012,2012,t,275750.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2013,2013,t,256470.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2014,2014,t,273790.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2015,2015,t,295680.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2016,2016,t,317902.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2017,2017,t,370271.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2018,2018,t,389543.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2019,2019,t,419300.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2020,2020,t,478234.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2021,2021,t,497213.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2022,2022,t,525944.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2023,2023,t,536287.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5157,Agricultural Use,2024,2024,t,537329.000000,A,Official data from questionnaire
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,1992,1992,kg/ha,10.080000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,1993,1993,kg/ha,6.850000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,1994,1994,kg/ha,2.680000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,1995,1995,kg/ha,3.090000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,1996,1996,kg/ha,1.720000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,1997,1997,kg/ha,2.160000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,1998,1998,kg/ha,1.200000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,1999,1999,kg/ha,1.440000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2000,2000,kg/ha,1.430000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2001,2001,kg/ha,1.590000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2002,2002,kg/ha,1.590000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2003,2003,kg/ha,1.600000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2004,2004,kg/ha,1.820000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2005,2005,kg/ha,1.830000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2006,2006,kg/ha,1.900000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2007,2007,kg/ha,2.270000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2008,2008,kg/ha,2.360000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2009,2009,kg/ha,2.190000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2010,2010,kg/ha,2.290000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2011,2011,kg/ha,2.260000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2012,2012,kg/ha,2.230000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2013,2013,kg/ha,2.080000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2014,2014,kg/ha,2.220000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2015,2015,kg/ha,2.400000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2016,2016,kg/ha,2.580000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2017,2017,kg/ha,3.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2018,2018,kg/ha,3.160000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2019,2019,kg/ha,3.400000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2020,2020,kg/ha,3.870000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2021,2021,kg/ha,4.020000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2022,2022,kg/ha,4.260000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2023,2023,kg/ha,4.340000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5159,Use per area of cropland,2024,2024,kg/ha,4.350000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,1992,1992,kg/cap,9.050000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,1993,1993,kg/cap,6.080000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,1994,1994,kg/cap,2.360000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,1995,1995,kg/cap,2.700000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,1996,1996,kg/cap,1.490000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,1997,1997,kg/cap,1.890000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,1998,1998,kg/cap,1.040000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,1999,1999,kg/cap,1.240000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2000,2000,kg/cap,1.230000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2001,2001,kg/cap,1.360000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2002,2002,kg/cap,1.360000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2003,2003,kg/cap,1.360000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2004,2004,kg/cap,1.560000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2005,2005,kg/cap,1.560000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2006,2006,kg/cap,1.630000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2007,2007,kg/cap,1.950000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2008,2008,kg/cap,2.030000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2009,2009,kg/cap,1.880000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2010,2010,kg/cap,1.970000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2011,2011,kg/cap,1.940000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2012,2012,kg/cap,1.910000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2013,2013,kg/cap,1.770000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2014,2014,kg/cap,1.890000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2015,2015,kg/cap,2.030000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2016,2016,kg/cap,2.180000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2017,2017,kg/cap,2.530000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2018,2018,kg/cap,2.660000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2019,2019,kg/cap,2.860000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2020,2020,kg/cap,3.270000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2021,2021,kg/cap,3.410000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2022,2022,kg/cap,3.610000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2023,2023,kg/cap,3.690000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5172,Use per capita,2024,2024,kg/cap,3.710000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,1992,1992,g/Int$,14.610000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,1993,1993,g/Int$,10.330000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,1994,1994,g/Int$,4.570000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,1995,1995,g/Int$,5.620000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,1996,1996,g/Int$,3.210000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,1997,1997,g/Int$,3.990000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,1998,1998,g/Int$,2.650000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,1999,1999,g/Int$,3.140000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2000,2000,g/Int$,2.930000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2001,2001,g/Int$,3.040000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2002,2002,g/Int$,2.950000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2003,2003,g/Int$,3.060000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2004,2004,g/Int$,3.370000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2005,2005,g/Int$,3.350000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2006,2006,g/Int$,3.420000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2007,2007,g/Int$,4.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2008,2008,g/Int$,3.730000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2009,2009,g/Int$,3.520000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2010,2010,g/Int$,4.300000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2011,2011,g/Int$,3.430000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2012,2012,g/Int$,3.650000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2013,2013,g/Int$,3.110000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2014,2014,g/Int$,3.150000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2015,2015,g/Int$,3.320000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2016,2016,g/Int$,3.480000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2017,2017,g/Int$,3.870000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2018,2018,g/Int$,4.180000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2019,2019,g/Int$,4.280000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2020,2020,g/Int$,4.800000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2021,2021,g/Int$,5.000000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2022,2022,g/Int$,4.670000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2023,2023,g/Int$,4.830000,E,
+185,'643,Russian Federation,3104,Nutrient potash K2O (total),5173,Use per value of agricultural production,2024,2024,g/Int$,5.030000,E,
