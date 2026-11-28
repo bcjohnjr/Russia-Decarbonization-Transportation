@@ -1,0 +1,58 @@
+variable,value
+wind,0.0
+solar,165.3482999253815
+nuclear,100.33792136898896
+top,18.382352941176467
+steam,13.783455310959226
+dry,67.17447505565072
+electric_top,0.0
+electric_steam,0.0
+electric_dry,0.0
+pyro,7.352941176470588
+htl_biomethane,0.0
+soec,0.5602802253943562
+alk,0.0
+efuel_jet,46.48954691089338
+efuel_other,132.71629029805695
+import_jet,-0.0
+import_other,0.0
+uco,0.0
+curtail,0.0
+short_jet,0.0
+short_other,0.0
+short_e,0.0
+short_h,0.0
+htl:Wheat,9.6524725
+ft:Wheat,0.0
+htl:Barley,1.7708687500000002
+ft:Barley,0.0
+htl:Maize (corn),2.0756575
+ft:Maize (corn),0.0
+htl:Oats,0.31875
+ft:Oats,0.0
+htl:Rye,0.14025
+ft:Rye,0.0
+htl:Sunflower seed,3.655
+ft:Sunflower seed,0.0
+htl:Rape or colza seed,0.7347187500000001
+ft:Rape or colza seed,0.0
+htl:Soya beans,1.1156249999999999
+ft:Soya beans,0.0
+ft:mill residues,1.9640700000000004
+ft:logging residues,1.955350125
+ft:wildfire treatment biomass,-0.0
+ft:extra timber,-0.0
+ft:energy plantations,-0.0
+htl:offshore seaweed,-0.0
+ft:offshore seaweed,0.0
+htl:new hemp,-0.0
+ft:new hemp,0.0
+fertilizer_N,0.10320921849999999
+fertilizer_P,0.0110021388375
+fertilizer_K,0.085665458625
+stable_C,0.8765192031250002
+pyro_soil_C,0.0
+co2:biogenic,10.0
+co2:DAC,37.48954686037184
+surplus_jet,0.0
+surplus_other,0.0

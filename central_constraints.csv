@@ -1,0 +1,32 @@
+constraint,rhs,slack
+cap:Wheat,9.6524725,0.0
+cap:Barley,1.7708687500000002,0.0
+cap:Maize (corn),2.0756575,0.0
+cap:Oats,0.31875,0.0
+cap:Rye,0.14025,0.0
+cap:Sunflower seed,3.655,0.0
+cap:Rape or colza seed,0.7347187500000001,0.0
+cap:Soya beans,1.1156249999999999,0.0
+cap:mill residues,1.9640700000000004,0.0
+cap:logging residues,1.955350125,0.0
+cap:wildfire treatment biomass,0.0,0.0
+cap:extra timber,0.0,0.0
+cap:energy plantations,0.0,0.0
+cap:offshore seaweed,0.0,0.0
+cap:new hemp,0.0,0.0
+nutrient:N,0.0,0.0
+nutrient:P,0.0,5.963111948670274e-19
+nutrient:K,0.0,0.0
+pyrolysis carbon availability,0.0,22.5
+stable soil C,0.0,-2.0816681711721685e-17
+fossil methane supply,30.0,0.0
+biomethane used only in pyrolysis,0.0,30.0
+HTL aqueous methane recovery,0.0,0.433059370625
+heat tier:top,0.0,218.93689868075623
+heat tier:steam,0.0,45.54635759452395
+heat tier:dry,0.0,11.93194215166018
+total thermal withdrawals,0.0,691.7238887653226
+solar <=40% gross electricity,0.0,0.0
+firm annual energy proxy,-51.78595396329005,243.07556583784756
+e-fuel capacity,500.0,320.79416279104964
+import cap,0.0,0.0

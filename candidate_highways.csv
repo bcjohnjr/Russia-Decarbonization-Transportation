@@ -1,0 +1,13 @@
+ref,description,status
+M10,Moscow to Saint Petersburg (Tver),candidate only
+M11,Moscow to Saint Petersburg (Neva),candidate only
+M4,Moscow to Novorossiysk (Don),candidate only
+M5,Moscow to Chelyabinsk (Ural),candidate only
+M7,Moscow to Ufa (Volga),candidate only
+M12,Moscow to Kazan and eastward (Vostok),candidate only
+R254,Irtysh corridor,candidate only
+R255,Siberia corridor,candidate only
+R258,Baikal corridor,candidate only
+R297,Amur corridor,candidate only
+A370,Ussuri corridor,candidate only
+R22,Caspian corridor,candidate only

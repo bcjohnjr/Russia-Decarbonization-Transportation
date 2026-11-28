@@ -1,0 +1,11 @@
+{
+  "no_wire_core_cost_BUSD": 83.90201002346102,
+  "road_diesel_reference_TWh": 199.75184443246215,
+  "max_battery_diesel_equiv_TWh": 139.8262911027235,
+  "base_battery_direct_TWh": 67.11661972930727,
+  "base_marginal_electric_USD_MWh": 85.68082181603637,
+  "chronological_lp_solves": 6,
+  "years": "2021\u20132025",
+  "controls": "daily; constraints every hour",
+  "conditional_only": true
+}

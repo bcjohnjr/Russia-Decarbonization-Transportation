@@ -1,0 +1,20 @@
+{
+  "source_file": "russia-latest.osm.pbf",
+  "source_sha256": "aecb333c9c849ceb6b615b40ca6e46a9b2c53f84311eab4ab15577c7bb57fb31",
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "counts": {
+    "A370": 1163,
+    "M10": 2454,
+    "M11": 1598,
+    "M12": 1663,
+    "M4": 5548,
+    "M5": 2977,
+    "M7": 2377,
+    "R22": 1498,
+    "R254": 770,
+    "R255": 1176,
+    "R258": 747,
+    "R297": 895
+  },
+  "note": "Unreviewed candidate ways; not selected route length; divided carriageways not deduplicated; no freight data; review borders."
+}

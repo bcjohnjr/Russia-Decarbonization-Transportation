@@ -1,0 +1,76 @@
+{
+  "description": "Illustrative 2050 corridor choices, modeled pre-tax costs in 2025 USD. Only all-vehicle 2025 totals observed; freight and future uptake unverified.",
+  "observed_all_vehicle_km_2025": {
+    "M4": 12000000000,
+    "M11": 3200000000,
+    "M12": 3200000000
+  },
+  "observed_vkt_precision": {
+    "M4": "approximately",
+    "M11": "reported rounded",
+    "M12": "reported exceeds; modeled at lower rounded value"
+  },
+  "traffic_source": "https://www.russianhighways.ru/press/news/139252/",
+  "common": {
+    "traffic_growth_2025_to_2050": 1.15,
+    "truck_share": 0.25,
+    "equipped_uptake": 0.7,
+    "unknown_all_vehicle_AADT": 0,
+    "diesel_equivalent_kWh_km": 3.3,
+    "battery_saved_kWh": 300,
+    "battery_USD_kWh": 120,
+    "pantograph_USD": 15000,
+    "truck_life_y": 8,
+    "truck_km_y": 120000,
+    "extra_station_cost_USD_MWh": 30,
+    "wire_capex_multiplier": 1.0,
+    "length_basis": "published_where_available",
+    "max_wire_km": 15000
+  },
+  "scenarios": {
+    "evidence_central": {},
+    "evidence_high_uptake": {
+      "truck_share": 0.45,
+      "equipped_uptake": 0.95,
+      "traffic_growth_2025_to_2050": 1.4
+    },
+    "evidence_low_wire_cost": {
+      "wire_capex_multiplier": 0.5
+    },
+    "evidence_favorable": {
+      "battery_saved_kWh": 500,
+      "battery_USD_kWh": 180,
+      "pantograph_USD": 12000,
+      "extra_station_cost_USD_MWh": 70,
+      "wire_capex_multiplier": 0.5
+    },
+    "expanded_assumed_traffic": {
+      "unknown_all_vehicle_AADT": 8000
+    },
+    "expanded_favorable": {
+      "unknown_all_vehicle_AADT": 8000,
+      "battery_saved_kWh": 500,
+      "battery_USD_kWh": 180,
+      "pantograph_USD": 12000,
+      "extra_station_cost_USD_MWh": 70,
+      "wire_capex_multiplier": 0.5
+    },
+    "expanded_favorable_raw_way_cost": {
+      "unknown_all_vehicle_AADT": 8000,
+      "battery_saved_kWh": 500,
+      "battery_USD_kWh": 180,
+      "pantograph_USD": 12000,
+      "extra_station_cost_USD_MWh": 70,
+      "wire_capex_multiplier": 0.5,
+      "length_basis": "raw_way"
+    },
+    "evidence_favorable_small_budget": {
+      "battery_saved_kWh": 500,
+      "battery_USD_kWh": 180,
+      "pantograph_USD": 12000,
+      "extra_station_cost_USD_MWh": 70,
+      "wire_capex_multiplier": 0.5,
+      "max_wire_km": 2000
+    }
+  }
+}

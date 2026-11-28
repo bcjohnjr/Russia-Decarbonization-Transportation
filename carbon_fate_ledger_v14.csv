@@ -1,0 +1,85 @@
+mode,case,route,allocated_Mt_C,retained_Mt_C,oxidized_Mt_C,potential_oxidation_CO2_Mt,horizon_y
+baseline_resources,unqualified_oxidation,soil replacement,0.0,0.0,0.0,0.0,100
+baseline_resources,unqualified_oxidation,unallocated fossil carbon (conservative oxidation),9.804640579449762,0.0,9.804640579449762,35.9503487913158,100
+baseline_resources,qualified_soil,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+baseline_resources,qualified_soil,unallocated fossil carbon (conservative oxidation),8.804640579449762,0.0,8.804640579449762,32.283682124649125,100
+baseline_resources,qualified_products,soil replacement,0.0,0.0,0.0,0.0,100
+baseline_resources,qualified_products,battery_material,0.35,0.22749999999999998,0.12249999999999998,0.44916666666666666,100
+baseline_resources,qualified_products,durable_material,2.0,1.7,0.30000000000000004,1.1000000000000003,100
+baseline_resources,qualified_products,unallocated fossil carbon (conservative oxidation),7.454640579449762,0.0,7.454640579449762,27.33368212464913,100
+baseline_resources,qualified_products_soil,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+baseline_resources,qualified_products_soil,battery_material,0.35,0.22749999999999998,0.12249999999999998,0.44916666666666666,100
+baseline_resources,qualified_products_soil,durable_material,2.0,1.7,0.30000000000000004,1.1000000000000003,100
+baseline_resources,qualified_products_soil,unallocated fossil carbon (conservative oxidation),6.454640579449762,0.0,6.454640579449762,23.667015457982462,100
+baseline_resources,qualified_products_soil_no_sales,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+baseline_resources,qualified_products_soil_no_sales,battery_material,0.0,0.0,0.0,0.0,100
+baseline_resources,qualified_products_soil_no_sales,durable_material,0.0,0.0,0.0,0.0,100
+baseline_resources,qualified_products_soil_no_sales,unallocated fossil carbon (conservative oxidation),8.804640579449762,0.0,8.804640579449762,32.283682124649125,100
+baseline_resources,required_qualified_outlets,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+baseline_resources,required_qualified_outlets,battery_material,0.35,0.22749999999999998,0.12249999999999998,0.44916666666666666,100
+baseline_resources,required_qualified_outlets,durable_material,2.0,1.7,0.30000000000000004,1.1000000000000003,100
+baseline_resources,required_qualified_outlets,managed_storage,5.0,4.95,0.050000000000000044,0.1833333333333335,100
+baseline_resources,required_qualified_outlets,unallocated fossil carbon (conservative oxidation),0.0,0.0,0.0,0.0,100
+combined_no_thinning,unqualified_oxidation,soil replacement,0.0,0.0,0.0,0.0,100
+combined_no_thinning,unqualified_oxidation,unallocated fossil carbon (conservative oxidation),9.804640579449762,0.0,9.804640579449762,35.9503487913158,100
+combined_no_thinning,qualified_soil,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+combined_no_thinning,qualified_soil,unallocated fossil carbon (conservative oxidation),8.804640579449762,0.0,8.804640579449762,32.283682124649125,100
+combined_no_thinning,qualified_products,soil replacement,0.0,0.0,0.0,0.0,100
+combined_no_thinning,qualified_products,battery_material,0.35,0.22749999999999998,0.12249999999999998,0.44916666666666666,100
+combined_no_thinning,qualified_products,durable_material,2.0,1.7,0.30000000000000004,1.1000000000000003,100
+combined_no_thinning,qualified_products,unallocated fossil carbon (conservative oxidation),7.454640579449762,0.0,7.454640579449762,27.33368212464913,100
+combined_no_thinning,qualified_products_soil,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+combined_no_thinning,qualified_products_soil,battery_material,0.35,0.22749999999999998,0.12249999999999998,0.44916666666666666,100
+combined_no_thinning,qualified_products_soil,durable_material,2.0,1.7,0.30000000000000004,1.1000000000000003,100
+combined_no_thinning,qualified_products_soil,unallocated fossil carbon (conservative oxidation),6.454640579449762,0.0,6.454640579449762,23.667015457982462,100
+combined_no_thinning,qualified_products_soil_no_sales,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+combined_no_thinning,qualified_products_soil_no_sales,battery_material,0.0,0.0,0.0,0.0,100
+combined_no_thinning,qualified_products_soil_no_sales,durable_material,0.0,0.0,0.0,0.0,100
+combined_no_thinning,qualified_products_soil_no_sales,unallocated fossil carbon (conservative oxidation),8.804640579449762,0.0,8.804640579449762,32.283682124649125,100
+combined_no_thinning,required_qualified_outlets,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+combined_no_thinning,required_qualified_outlets,battery_material,0.35,0.22749999999999998,0.12249999999999998,0.44916666666666666,100
+combined_no_thinning,required_qualified_outlets,durable_material,2.0,1.7,0.30000000000000004,1.1000000000000003,100
+combined_no_thinning,required_qualified_outlets,managed_storage,5.0,4.95,0.050000000000000044,0.1833333333333335,100
+combined_no_thinning,required_qualified_outlets,unallocated fossil carbon (conservative oxidation),0.0,0.0,0.0,0.0,100
+combined_thinning,unqualified_oxidation,soil replacement,0.0,0.0,0.0,0.0,100
+combined_thinning,unqualified_oxidation,unallocated fossil carbon (conservative oxidation),5.447222567969087,0.0,5.447222567969087,19.973149415886652,100
+combined_thinning,qualified_soil,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+combined_thinning,qualified_soil,unallocated fossil carbon (conservative oxidation),4.397158122988599,0.0,4.397158122988599,16.122913117624865,100
+combined_thinning,qualified_products,soil replacement,0.0,0.0,0.0,0.0,100
+combined_thinning,qualified_products,battery_material,0.35,0.22749999999999998,0.12249999999999998,0.44916666666666666,100
+combined_thinning,qualified_products,durable_material,2.0,1.7,0.30000000000000004,1.1000000000000003,100
+combined_thinning,qualified_products,unallocated fossil carbon (conservative oxidation),3.097222567969086,0.0,3.097222567969086,11.35648274921998,100
+combined_thinning,qualified_products_soil,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+combined_thinning,qualified_products_soil,battery_material,0.35,0.22749999999999998,0.12249999999999998,0.44916666666666666,100
+combined_thinning,qualified_products_soil,durable_material,2.0,1.7,0.30000000000000004,1.1000000000000003,100
+combined_thinning,qualified_products_soil,unallocated fossil carbon (conservative oxidation),2.047158122988599,0.0,2.047158122988599,7.506246450958195,100
+combined_thinning,qualified_products_soil_no_sales,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+combined_thinning,qualified_products_soil_no_sales,battery_material,0.0,0.0,0.0,0.0,100
+combined_thinning,qualified_products_soil_no_sales,durable_material,0.0,0.0,0.0,0.0,100
+combined_thinning,qualified_products_soil_no_sales,unallocated fossil carbon (conservative oxidation),4.397158122988599,0.0,4.397158122988599,16.122913117624865,100
+combined_thinning,required_qualified_outlets,soil replacement,1.0,0.8,0.19999999999999996,0.7333333333333331,100
+combined_thinning,required_qualified_outlets,battery_material,0.35,0.22749999999999998,0.12249999999999998,0.44916666666666666,100
+combined_thinning,required_qualified_outlets,durable_material,2.0,1.7,0.30000000000000004,1.1000000000000003,100
+combined_thinning,required_qualified_outlets,managed_storage,1.9982874197241354,1.978304545526894,0.01998287419724137,0.07327053872321836,100
+combined_thinning,required_qualified_outlets,unallocated fossil carbon (conservative oxidation),8.881784197001252e-16,0.0,8.881784197001252e-16,3.2566542055671257e-15,100
+combined_no_fossil,unqualified_oxidation,soil replacement,0.0,0.0,0.0,0.0,100
+combined_no_fossil,unqualified_oxidation,unallocated fossil carbon (conservative oxidation),0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_soil,soil replacement,-0.0,-0.0,-0.0,-0.0,100
+combined_no_fossil,qualified_soil,unallocated fossil carbon (conservative oxidation),0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_products,soil replacement,0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_products,battery_material,0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_products,durable_material,-0.0,-0.0,-0.0,-0.0,100
+combined_no_fossil,qualified_products,unallocated fossil carbon (conservative oxidation),0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_products_soil,soil replacement,0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_products_soil,battery_material,0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_products_soil,durable_material,-0.0,-0.0,-0.0,-0.0,100
+combined_no_fossil,qualified_products_soil,unallocated fossil carbon (conservative oxidation),0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_products_soil_no_sales,soil replacement,-0.0,-0.0,-0.0,-0.0,100
+combined_no_fossil,qualified_products_soil_no_sales,battery_material,0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_products_soil_no_sales,durable_material,0.0,0.0,0.0,0.0,100
+combined_no_fossil,qualified_products_soil_no_sales,unallocated fossil carbon (conservative oxidation),0.0,0.0,0.0,0.0,100
+combined_no_fossil,required_qualified_outlets,soil replacement,0.0,0.0,0.0,0.0,100
+combined_no_fossil,required_qualified_outlets,battery_material,0.0,0.0,0.0,0.0,100
+combined_no_fossil,required_qualified_outlets,durable_material,-0.0,-0.0,-0.0,-0.0,100
+combined_no_fossil,required_qualified_outlets,managed_storage,0.0,0.0,0.0,0.0,100
+combined_no_fossil,required_qualified_outlets,unallocated fossil carbon (conservative oxidation),0.0,0.0,0.0,0.0,100

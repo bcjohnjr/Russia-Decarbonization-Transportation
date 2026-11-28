@@ -1,0 +1,16 @@
+{
+  "source_zip_sha256": "9b7ee55298d48f70910b72edad4e3d4e1e0fdba7216d494549189015119d0c70",
+  "reported_pbf_sha256": "aecb333c9c849ceb6b615b40ca6e46a9b2c53f84311eab4ab15577c7bb57fb31",
+  "pbf_hash_independently_verified": false,
+  "geojson_sha256": "2999f6b1986296609f01581f546bab7cca3979eb55ac75bf8a7e9c6a160bd882",
+  "ways": 22866,
+  "refs": 12,
+  "multi_ref_ways": 0,
+  "zero_length_segments": 0,
+  "unique_mainline_way_segment_km": 24974.059308210286,
+  "summed_per_ref_unique_km": 24974.059308210315,
+  "coordinate_components_all_refs": 114,
+  "largest_component_km": 3403.596165871379,
+  "annual_wire_cost_USD_per_assumed_km": 153092.58314449782,
+  "note": "Exact segment deduplication does not merge separate carriageways. Shared coordinates imply geometric contact only, not legal routing; disconnected components can be tag gaps. No node IDs, directions, lane counts or route relations in source. No independently checked jurisdiction mask."
+}
