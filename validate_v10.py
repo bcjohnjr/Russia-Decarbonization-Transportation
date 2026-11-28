@@ -36,7 +36,7 @@ class Tests(unittest.TestCase):
  def test_figure_files(self):
   for p in ROOT.glob('Fig*.tiff'):
    with Image.open(p) as im:self.assertAlmostEqual(im.info['dpi'][0],600,0);self.assertGreater(im.width,4000)
-  self.assertEqual(len(list(ROOT.glob('Fig*.tiff'))),17)
+  self.assertEqual(len(list(ROOT.glob('Fig*.tiff'))),18)
  def test_nutrient_partition(self):
   a=self.a
   for route,streams in a['nutrient_routes'].items():

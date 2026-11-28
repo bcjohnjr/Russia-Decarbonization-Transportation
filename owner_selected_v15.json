@@ -1,0 +1,872 @@
+{
+  "baseline_year": 2023,
+  "target_year": 2050,
+  "demand_growth": 1.15,
+  "hhv_to_lhv": {
+    "MOTOR_GASOLINE": 0.94,
+    "DISTILLATE": 0.94,
+    "JET_FUEL": 0.94,
+    "RESIDUAL": 0.95,
+    "LPG": 0.92,
+    "NATURAL_GAS": 0.9,
+    "ELECTRICITY": 1.0
+  },
+  "fuel_price_USD_MWh_LHV": {
+    "MOTOR_GASOLINE": 55.263988362772835,
+    "DISTILLATE": 64.73752466827561,
+    "JET_FUEL": 66.41230752883125,
+    "RESIDUAL": 55,
+    "LPG": 65,
+    "NATURAL_GAS": 10,
+    "ELECTRICITY": 50
+  },
+  "fuel_kgCO2_GJ_LHV": {
+    "MOTOR_GASOLINE": 69.3,
+    "DISTILLATE": 74.1,
+    "JET_FUEL": 71.5,
+    "RESIDUAL": 77.4,
+    "LPG": 63.1,
+    "NATURAL_GAS": 56.1
+  },
+  "offroad_petroleum_share": {
+    "AGRICULTURE": 0.8,
+    "CONSTRUCTION": 0.55,
+    "MINING_FUELS": 0.25,
+    "MINING_OTHER": 0.5,
+    "MINING_QUARRYING": 0.5
+  },
+  "road_gasoline_mix": [
+    1,
+    0,
+    0
+  ],
+  "road_distillate_mix": [
+    0.9,
+    0.1,
+    0
+  ],
+  "other_road_mix": [
+    0.7,
+    0.1,
+    0.2
+  ],
+  "rail_mix": [
+    0.85,
+    0.05,
+    0.1
+  ],
+  "marine_mix": [
+    0.2,
+    0.8,
+    0
+  ],
+  "offroad_mix": [
+    0.75,
+    0.15,
+    0.1
+  ],
+  "other_mix": [
+    0.4,
+    0.1,
+    0.5
+  ],
+  "battery_ratio": 0.4,
+  "cold_multiplier": 1.2,
+  "hydrogen_ratio": 0.65,
+  "pipeline_gas_electric_ratio": 0.4,
+  "catenary_fraction_of_road_distillate": 0,
+  "catenary_wire_fraction": 0.8,
+  "catenary_ratio": 0.44,
+  "assumed_catenary_km": 0,
+  "catenary_capex_USD_km": 1800000,
+  "catenary_life_y": 30,
+  "catenary_om_fraction": 0.02,
+  "charging_grid_USD_MWh": 12,
+  "hydrogen_delivery_USD_kg": 0.5,
+  "owner_cost_delta_BUSD": 0,
+  "owner_cost_verified": false,
+  "discount_rate": 0.05,
+  "wind_cf": 0.22266564216182916,
+  "solar_cf": 0.13571348424333698,
+  "nuclear_cf": 0.9,
+  "wind_capex_USD_kW": 1500,
+  "solar_capex_USD_kW": 800,
+  "nuclear_capex_USD_kWth": 2000,
+  "nuclear_fixed_om_USD_kWth_y": 30,
+  "nuclear_fuel_USD_MWhth": 9,
+  "nuclear_efficiency": 0.4,
+  "heat_top_fraction": 0.3,
+  "heat_steam_fraction": 0.075,
+  "heat_dry_fraction": 0.1,
+  "heat_low_recovery": 0.35,
+  "wind_cap_GW": 400,
+  "solar_cap_GW": 300,
+  "nuclear_cap_GWth": 500,
+  "gas_price_USD_MWh_LHV": 10,
+  "gas_max_Mt_CH4": 30,
+  "upstream_methane_leak": 0.015,
+  "gas_other_kgCO2e_MWh": 15,
+  "pyrolysis_CH4_t_per_tH2": 4.08,
+  "pyrolysis_heat_TWh_MtH2": 8.3,
+  "pyrolysis_top_TWh_MtH2": 2.5244999999999997,
+  "pyrolysis_nonenergy_USD_kgH2": 0.8,
+  "steam_electric_TWh_MtH2": 37.48,
+  "steam_heat_TWh_MtH2": 6.87,
+  "steam_nonenergy_USD_kgH2": 1.0,
+  "alkaline_electric_TWh_MtH2": 52,
+  "alkaline_nonenergy_USD_kgH2": 0.7,
+  "crop_residue": {
+    "Wheat": [
+      1.1,
+      0.85,
+      0.25,
+      0.5
+    ],
+    "Barley": [
+      1.0,
+      0.85,
+      0.25,
+      0.5
+    ],
+    "Maize (corn)": [
+      1.0,
+      0.85,
+      0.35,
+      0.5
+    ],
+    "Oats": [
+      1.0,
+      0.85,
+      0.25,
+      0.5
+    ],
+    "Rye": [
+      1.1,
+      0.85,
+      0.25,
+      0.5
+    ],
+    "Sunflower seed": [
+      2.0,
+      0.85,
+      0.25,
+      0.5
+    ],
+    "Rape or colza seed": [
+      1.5,
+      0.85,
+      0.25,
+      0.5
+    ],
+    "Soya beans": [
+      1.5,
+      0.85,
+      0.25,
+      0.5
+    ]
+  },
+  "crop_delivered_USD_t": 65,
+  "wood_density_dry_t_m3": 0.45,
+  "wood_additional_fraction": 0.2,
+  "logging_residue_to_industrial_roundwood": 0.15,
+  "logging_ecological_fraction": 0.3,
+  "logging_additional_fraction": 0.5,
+  "forest_mill_USD_t": 60,
+  "forest_logging_USD_t": 95,
+  "forest_extra_harvest_Mt_dry": 0,
+  "forest_plantation_Mt_dry": 0,
+  "wood_forest_debt_kgCO2e_t": 400,
+  "seaweed_farm_ha": 0,
+  "seaweed_yield_dry_t_ha": 8,
+  "seaweed_delivered_USD_t": 220,
+  "nearshore_farm_ha": 0,
+  "nearshore_yield_dry_t_ha": 5,
+  "hemp_new_ha": 0,
+  "hemp_stalk_dry_t_ha": 5,
+  "uco_Mt": 0,
+  "crop_npk_t_per_t": [
+    0.007,
+    0.0015,
+    0.012
+  ],
+  "crop_stable_C_t_t": 0.07,
+  "wood_npk_t_per_t": [
+    0.002,
+    0.0004,
+    0.002
+  ],
+  "wood_stable_C_t_t": 0.025,
+  "seaweed_npk_t_per_t": [
+    0.03,
+    0.0042,
+    0.025
+  ],
+  "nutrient_return_fraction": [
+    0.3,
+    0.65,
+    0.65
+  ],
+  "fertilizer_USD_t_element": [
+    1100,
+    2200,
+    800
+  ],
+  "stable_C_USD_t": 180,
+  "external_stable_C_cap_Mt": 2,
+  "nutrient_recovery_stable_C_t_t": 0.03,
+  "htl_liquid_TWh_Mt": 2.25,
+  "htl_jet_fraction": 0.45,
+  "htl_electric_TWh_Mt": 0.3,
+  "htl_steam_TWh_Mt": 0.45,
+  "htl_H2_Mt_Mt": 0.025,
+  "htl_nonenergy_USD_t": 90,
+  "ft_liquid_TWh_Mt": 2.1,
+  "ft_jet_fraction": 0.65,
+  "ft_electric_TWh_Mt": 0.35,
+  "ft_steam_TWh_Mt": 0.3,
+  "ft_drying_TWh_Mt": 0.4,
+  "ft_H2_Mt_Mt": 0.015,
+  "ft_nonenergy_USD_t": 120,
+  "uco_liquid_TWh_Mt": 9.5,
+  "uco_H2_Mt_Mt": 0.04,
+  "uco_cost_USD_t": 850,
+  "uco_jet_fraction": 0.4,
+  "efuel_H2_Mt_TWh": 0.036,
+  "efuel_electric_TWh_TWh": 0.35,
+  "efuel_CO2_Mt_TWh": 0.265,
+  "efuel_cost_USD_MWh": 90,
+  "efuel_cap_TWh": 500,
+  "import_cap_TWh": 0,
+  "import_USD_MWh": 200,
+  "wind_kgCO2e_MWh": 12,
+  "solar_kgCO2e_MWh": 40,
+  "nuclear_kgCO2e_MWh_e_equiv": 12,
+  "bio_supply_kgCO2e_t": 80,
+  "fertilizer_kgCO2e_t_element": [
+    5000,
+    1000,
+    500
+  ],
+  "stable_C_supply_kgCO2e_t": 100,
+  "efuel_nonpower_kgCO2e_MWh": 20,
+  "import_kgCO2e_MWh": 150,
+  "carbon_oxidation_fraction": 1.0,
+  "petroleum_upstream_kgCO2e_MWh": 45,
+  "grid_existing_kgCO2e_MWh": 350,
+  "manure_collect_fraction": 0.2,
+  "manure_existing_use_reserve": 0.5,
+  "manure_CH4_yield_t_t_dry": 0.16,
+  "manure_dry_t_head_y": {
+    "Cattle": 1.5,
+    "Swine / pigs": 0.35,
+    "Chickens": 0.015
+  },
+  "manure_leak": 0.01,
+  "manure_flare": 0.03,
+  "manure_own_use": 0.1,
+  "manure_avoided_fraction_of_inventory": 0.05,
+  "manure_nonmethane_kgCO2e_t_dry": 50,
+  "manure_USD_t_dry": 65,
+  "enteric_eligible_fraction": 0.25,
+  "enteric_reduction": 0.5,
+  "seaweed_dose_dry_kg_head_day": 0.05,
+  "asparagopsis_USD_t_dry": 3000,
+  "asparagopsis_kgCO2e_t_dry": 500,
+  "asparagopsis_heat_MWh_t": 25,
+  "asparagopsis_supply_verified": false,
+  "food_heat_MWh_t": {
+    "greenhouse_vegetables": 5,
+    "RAS_fish": 8,
+    "RAS_shrimp": 15,
+    "grain_dried": 0.35,
+    "seaweed_dried": 2
+  },
+  "food_market_cap_Mt": {
+    "greenhouse_vegetables": 2,
+    "RAS_fish": 0.5,
+    "RAS_shrimp": 0.05,
+    "grain_dried": 20,
+    "seaweed_dried": 0.1
+  },
+  "food_low_heat_shares": {
+    "greenhouse_vegetables": 0.65,
+    "RAS_fish": 0.25,
+    "RAS_shrimp": 0.1
+  },
+  "food_dry_heat_shares": {
+    "grain_dried": 0.95,
+    "seaweed_dried": 0.05
+  },
+  "food_electric_MWh_t": {
+    "greenhouse_vegetables": 2,
+    "RAS_fish": 5,
+    "RAS_shrimp": 8,
+    "grain_dried": 0.05,
+    "seaweed_dried": 0.3
+  },
+  "grid_harvester_dry_t_unit_year": 500,
+  "grid_harvester_electric_MWh_t": 0.1,
+  "grid_harvester_capex_USD": 500000,
+  "grid_harvester_life_y": 10,
+  "grid_harvester_om_fraction": 0.05,
+  "thinning_treated_Mha_y": 0,
+  "thinning_recovered_dry_t_ha": 8,
+  "thinning_total_removed_per_recovered": 1.15,
+  "thinning_cost_USD_t": 90,
+  "thinning_effective_years": 20,
+  "fire_annual_probability": 0.015,
+  "fire_probability_reduction": 0.2,
+  "fire_severity_emission_reduction": 0.3,
+  "fire_CO2e_t_ha_event": 70,
+  "fire_postfire_recovery_fraction": 0.5,
+  "wood_carbon_fraction": 0.5,
+  "thinning_soil_disturbance_CO2e_t_ha": 1,
+  "thinning_foregone_growth_CO2e_t_ha": 3,
+  "thinning_extra_regrowth_CO2e_t_ha": 0,
+  "thinning_small_tree_dry_t_ha": 5,
+  "thinning_surface_fuel_dry_t_ha": 3,
+  "nutrient_routes": {
+    "htl": {
+      "aqueous_digestate": [
+        0.25,
+        0.1,
+        0.55
+      ],
+      "hydrochar": [
+        0.04,
+        0.35,
+        0.05
+      ],
+      "upgraded_biochar": [
+        0.01,
+        0.2,
+        0.05
+      ]
+    },
+    "ft": {
+      "ft_ash": [
+        0,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "htl_stable_C_streams_t_per_t": {
+    "aqueous_digestate": 0.005,
+    "hydrochar": 0.01,
+    "upgraded_biochar": 0.015
+  },
+  "pyro_soil_cap_Mt_C": 0,
+  "pyro_soil_stable_fraction": 0.8,
+  "pyro_soil_USD_t_C": 100,
+  "pyro_soil_kgCO2e_t_C": 80,
+  "htl_methane_recovery_enabled": false,
+  "htl_aqueous_CH4_t_per_t_dry_crop": 0.025,
+  "htl_CH4_leak_fraction": 0.01,
+  "htl_CH4_own_use_fraction": 0.1,
+  "htl_CH4_recovery_USD_MWh": 35,
+  "htl_CH4_nonleak_kgCO2e_MWh": 15,
+  "price_year": 2025,
+  "price_basis": "Modeled 2025 USD resource costs, excluding modeled excise and VAT on road fuels and VAT on jet fuel; not observed net social costs or export netbacks",
+  "exclude_pipeline": true,
+  "matched_existing_grid": true,
+  "consistent_gas_emissions": true,
+  "co2_pools": {
+    "biogenic": {
+      "cap_Mt": 10,
+      "USD_t": 100,
+      "kgCO2e_t": 50,
+      "electric_MWh_t": 0.1,
+      "heat_MWh_t": 0.0
+    },
+    "DAC": {
+      "cap_Mt": 80,
+      "USD_t": 200,
+      "kgCO2e_t": 50,
+      "electric_MWh_t": 0.25,
+      "heat_MWh_t": 1.75
+    }
+  },
+  "road_fuel_price_inputs": {
+    "fx_RUB_USD": 83.6525,
+    "VAT": 0.2,
+    "MOTOR_GASOLINE": {
+      "retail_RUB_L": 64.65,
+      "density_kg_L": 0.745,
+      "excise_RUB_t": 17088,
+      "LHV_kWh_L": 8.9
+    },
+    "DISTILLATE": {
+      "retail_RUB_L": 75.83,
+      "density_kg_L": 0.835,
+      "excise_RUB_t": 12120,
+      "LHV_kWh_L": 9.8
+    }
+  },
+  "jet_fuel_price_inputs": {
+    "exchange_RUB_t": 80000,
+    "VAT": 0.2,
+    "LHV_MWh_t": 12.0
+  },
+  "include_marbunk": false,
+  "export_screen": {
+    "anchors": {
+      "sep2025": [
+        82.27,
+        80.21,
+        1,
+        10
+      ],
+      "jul2026": [
+        98.01,
+        100.05,
+        1.03,
+        20
+      ],
+      "may2026_shock": [
+        121.38,
+        135.58,
+        1.03,
+        30
+      ]
+    },
+    "anchor_fields": [
+      "gasoline_FOB",
+      "diesel_FOB",
+      "illustrative_deflator",
+      "conditional_gas_USD_MWh_LHV"
+    ],
+    "gas_netbacks": [
+      10,
+      20,
+      30
+    ],
+    "logistics": [
+      5,
+      15
+    ],
+    "market_caps": [
+      0,
+      0.25,
+      0.5,
+      1,
+      "full"
+    ],
+    "oil_demand": {
+      "base2025": 102,
+      "CPS": 114,
+      "STEPS": 96,
+      "ARC": 85
+    },
+    "crude_price": {
+      "base2025": 68,
+      "CPS": 106,
+      "STEPS": 70,
+      "ARC": 62
+    },
+    "china_gas_HHV_USD_MMBtu": {
+      "CPS": 11.2,
+      "STEPS": 9.5,
+      "ARC": 6.3
+    },
+    "gas_HHV_LHV_ratio": 1.11,
+    "gas_delivery_deduction": 10,
+    "leakage": [
+      0,
+      0.2,
+      0.5,
+      0.6,
+      1
+    ],
+    "sources": "IEA OMR 14 Oct 2025 and 12 Aug 2026 table 18b; WEO 2026 table 2.2. 2026 deflator and gas deductions illustrative. WEO product prices scaled by crude benchmark ratio, not forecasts."
+  },
+  "grid_harvester_cost_in_delivered_feedstock": false,
+  "grid_harvester_cycle_ha": 1.44,
+  "grid_harvester_cycles_per_year": 2,
+  "grid_harvester_cycle_MJ": {
+    "conventional": 90.9,
+    "bare_10": 55.6,
+    "faired_10": 33.9,
+    "faired_20": 23.8,
+    "faired_30": 20.3
+  },
+  "grid_harvester_reference_design": "faired_20",
+  "grid_harvester_aux_electric_MWh_t": 0.098852237654321,
+  "reactor_fuel_resource_screen": {
+    "uranium_tU_130": 471686,
+    "uranium_tU_260_2023": 652535,
+    "thorium_in_situ_tTh": 155000,
+    "existing_U_demand_t_y": 6251,
+    "domestic_mine_output_tU_2024": 2738,
+    "once_through_tU_GWe_y": 160,
+    "fast_utilization_multipliers": [
+      20,
+      40,
+      60
+    ],
+    "thorium_thermal_TWh_t_full": 22.8,
+    "thorium_effective_utilization": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "resource_allocation_fractions": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "existing_U_demand_source": "World Nuclear Association, World Nuclear Power Reactors & Uranium Requirements (2025 reference requirements; includes civilian fleet; not future forecast)"
+  },
+  "reactor_designs": [
+    {
+      "name": "VVER / LWR",
+      "outlet_C": 329,
+      "delivered_C": 279,
+      "efficiency": 0.33,
+      "capex_USD_kWth": 1800,
+      "top_fraction": 0,
+      "steam_fraction": 0.05,
+      "fuel_cycle": "once-through",
+      "maturity": "Commercial VVER family"
+    },
+    {
+      "name": "Light-water SMR",
+      "outlet_C": 320,
+      "delivered_C": 270,
+      "efficiency": 0.32,
+      "capex_USD_kWth": 2300,
+      "top_fraction": 0,
+      "steam_fraction": 0.05,
+      "fuel_cycle": "once-through",
+      "maturity": "Small water-cooled design proxy"
+    },
+    {
+      "name": "HTGR 850 C",
+      "outlet_C": 850,
+      "delivered_C": 750,
+      "efficiency": 0.4,
+      "capex_USD_kWth": 2000,
+      "top_fraction": 0.3,
+      "steam_fraction": 0.075,
+      "fuel_cycle": "once-through",
+      "maturity": "Russian 200 MWth HTGR concept; not commercial"
+    },
+    {
+      "name": "BN sodium fast",
+      "outlet_C": 544,
+      "delivered_C": 494,
+      "efficiency": 0.39,
+      "capex_USD_kWth": 2600,
+      "top_fraction": 0.1,
+      "steam_fraction": 0.075,
+      "fuel_cycle": "closed uranium conditional",
+      "maturity": "BN-600/800 operating; full closed cycle conditional"
+    },
+    {
+      "name": "BREST lead fast",
+      "outlet_C": 540,
+      "delivered_C": 490,
+      "efficiency": 0.37,
+      "capex_USD_kWth": 2700,
+      "top_fraction": 0.1,
+      "steam_fraction": 0.075,
+      "fuel_cycle": "closed uranium conditional",
+      "maturity": "BREST demonstration under construction"
+    },
+    {
+      "name": "Thorium MSR",
+      "outlet_C": 700,
+      "delivered_C": 650,
+      "efficiency": 0.43,
+      "capex_USD_kWth": 2400,
+      "top_fraction": 0.2,
+      "steam_fraction": 0.1,
+      "fuel_cycle": "closed thorium conditional",
+      "maturity": "Prospective design; no commercial Russian fleet"
+    },
+    {
+      "name": "VHTR 950 C",
+      "outlet_C": 950,
+      "delivered_C": 850,
+      "efficiency": 0.44,
+      "capex_USD_kWth": 2800,
+      "top_fraction": 0.35,
+      "steam_fraction": 0.075,
+      "fuel_cycle": "once-through",
+      "maturity": "Prospective design"
+    }
+  ],
+  "mode_cost_screen_v14": {
+    "menus": {
+      "road_gasoline_mix": [
+        [
+          0.9,
+          0.02,
+          0.08
+        ],
+        [
+          0.96,
+          0.02,
+          0.02
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "road_distillate_mix": [
+        [
+          0.7,
+          0.1,
+          0.2
+        ],
+        [
+          0.85,
+          0.1,
+          0.05
+        ],
+        [
+          0.9,
+          0.1,
+          0
+        ]
+      ],
+      "offroad_mix": [
+        [
+          0.3,
+          0.1,
+          0.6
+        ],
+        [
+          0.55,
+          0.15,
+          0.3
+        ],
+        [
+          0.75,
+          0.15,
+          0.1
+        ]
+      ],
+      "marine_mix": [
+        [
+          0.1,
+          0.1,
+          0.8
+        ],
+        [
+          0.2,
+          0.5,
+          0.3
+        ],
+        [
+          0.2,
+          0.8,
+          0
+        ]
+      ]
+    },
+    "marine_ammonia_fraction_of_hydrogen_path": [
+      0,
+      1
+    ],
+    "ammonia_fuel_ratio": 1.15,
+    "ammonia_LHV_MWh_t": 5.17,
+    "ammonia_H2_t_t": 0.17647,
+    "ammonia_electric_MWh_t": 0.7,
+    "ammonia_nonenergy_USD_t": 100,
+    "ammonia_nonpower_kgCO2e_t": 50,
+    "owner_delta_USD_car_y": [
+      -500,
+      0,
+      500,
+      1000
+    ],
+    "affected_cars": 42750000,
+    "source_note": "Expanded shares, biomass area, CO2 caps and ammonia performance are conditional scenario assumptions, not observed fleet readiness or leases. Ammonia conversion is a mass/energy sensitivity; engine N2O, pilot fuel, toxicity controls and ship capital are not fully assessed."
+  },
+  "carbon_fate_screen_v14": {
+    "horizon_years": 100,
+    "markets": {
+      "battery_material": {
+        "cap_Mt_C": 0.35,
+        "processing_USD_t": 450,
+        "sale_USD_t": 650,
+        "electric_MWh_t": 3.0,
+        "retained_fraction": 0.65,
+        "nonenergy_kgCO2e_t": 100
+      },
+      "durable_material": {
+        "cap_Mt_C": 2.0,
+        "processing_USD_t": 120,
+        "sale_USD_t": 220,
+        "electric_MWh_t": 0.4,
+        "retained_fraction": 0.85,
+        "nonenergy_kgCO2e_t": 40
+      },
+      "managed_storage": {
+        "cap_Mt_C": 5.0,
+        "processing_USD_t": 65,
+        "sale_USD_t": 0,
+        "electric_MWh_t": 0.1,
+        "retained_fraction": 0.99,
+        "nonenergy_kgCO2e_t": 15
+      }
+    },
+    "soil_cap_Mt_C": 1.0,
+    "soil_retained_fraction": 0.8,
+    "crop_gross_C_fraction": 0.45,
+    "wood_gross_C_fraction": 0.5,
+    "seaweed_gross_C_fraction": 0.3,
+    "note": "Illustrative qualified offtake, not verified Russian market capacity, prices, quality, persistence or disposal contracts. Carbon masses are accepted elemental C; no displacement credit."
+  },
+  "owner_screen_v15": {
+    "menus": {
+      "road_gasoline_mix": [
+        [
+          0.9,
+          0.02,
+          0.08
+        ],
+        [
+          0.96,
+          0.02,
+          0.02
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0,
+          0.5
+        ]
+      ],
+      "road_distillate_mix": [
+        [
+          0.7,
+          0.1,
+          0.2
+        ],
+        [
+          0.85,
+          0.1,
+          0.05
+        ],
+        [
+          0.9,
+          0.1,
+          0
+        ],
+        [
+          0.4,
+          0.05,
+          0.55
+        ]
+      ],
+      "offroad_mix": [
+        [
+          0.3,
+          0.1,
+          0.6
+        ],
+        [
+          0.55,
+          0.15,
+          0.3
+        ],
+        [
+          0.75,
+          0.15,
+          0.1
+        ],
+        [
+          0.1,
+          0.05,
+          0.85
+        ]
+      ],
+      "marine_mix": [
+        [
+          0.1,
+          0.1,
+          0.8
+        ],
+        [
+          0.2,
+          0.5,
+          0.3
+        ],
+        [
+          0.2,
+          0.8,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "extra_H2_delivery_USD_kg": 1.5,
+    "ammonia_delivery_USD_t": 50,
+    "classes": {
+      "car": {
+        "mix": "road_gasoline_mix",
+        "MWh_service_per_unit_y": 1,
+        "electric_USD_y": 150,
+        "hydrogen_USD_y": 1200,
+        "extra_charging_USD_MWh": 20,
+        "fleet": 47500000
+      },
+      "truck": {
+        "mix": "road_distillate_mix",
+        "MWh_service_per_unit_y": 400,
+        "electric_USD_y": 6000,
+        "hydrogen_USD_y": 15000,
+        "extra_charging_USD_MWh": 30
+      },
+      "other_road": {
+        "mix": "other_road_mix",
+        "MWh_service_per_unit_y": 100,
+        "electric_USD_y": 1500,
+        "hydrogen_USD_y": 5000,
+        "extra_charging_USD_MWh": 25
+      },
+      "offroad": {
+        "mix": "offroad_mix",
+        "MWh_service_per_unit_y": 100,
+        "electric_USD_y": 2500,
+        "hydrogen_USD_y": 6000,
+        "extra_charging_USD_MWh": 25
+      },
+      "marine": {
+        "mix": "marine_mix",
+        "MWh_service_per_unit_y": 1000,
+        "electric_USD_y": 30000,
+        "hydrogen_USD_y": 50000,
+        "extra_charging_USD_MWh": 30,
+        "ammonia_USD_y": 25000
+      },
+      "rail": {
+        "mix": "rail_mix",
+        "MWh_service_per_unit_y": 1500,
+        "electric_USD_y": 15000,
+        "hydrogen_USD_y": 35000,
+        "extra_charging_USD_MWh": 15
+      },
+      "other": {
+        "mix": "other_mix",
+        "MWh_service_per_unit_y": 100,
+        "electric_USD_y": 2000,
+        "hydrogen_USD_y": 5000,
+        "extra_charging_USD_MWh": 20
+      }
+    }
+  },
+  "marine_ammonia_fraction": 0
+}

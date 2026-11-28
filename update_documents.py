@@ -63,4 +63,4 @@ def build(src,dst):
  footer=sec.footer.paragraphs[0];footer.alignment=WD_ALIGN_PARAGRAPH.CENTER;footer.add_run('Russia transportation decarbonization').font.size=Pt(9)
  d.save(dst)
 if __name__=='__main__':
- build(ROOT/'manuscript.md',ROOT/'Manuscript_Russia_V14.docx');build(ROOT/'supplementary_methods.md',ROOT/'Supplementary_Methods_Russia_V14.docx')
+ build(ROOT/'manuscript.md',ROOT/'Manuscript_Russia_V16.docx');build(ROOT/'supplementary_methods.md',ROOT/'Supplementary_Methods_Russia_V16.docx')

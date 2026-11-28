@@ -74,11 +74,11 @@ def figure(out):
  from PIL import Image
  q=out.query('logistics_USD_bbl==5 and additional_foreign_consumption_fraction==0 and paired_gas_case');fig,ax=plt.subplots(1,2,figsize=(11,5.4));colors=['#253f63','#437e92','#bb7639','#43835c'];labels={'sep2025':'Sep\n2025','jul2026':'Jul\n2026','may2026_shock':'May 2026\nshock','CPS':'CPS\n2050','STEPS':'STEPS\n2050','ARC':'ARC\n2050'}
  for i,market in enumerate(['closed_market','partial_access','expanded_access','full_absorption']):
-  z=q[q.market.eq(market)];ax[0].plot([labels[k] for k in z.price_case],z.remaining_cost_premium_BUSD,marker='o',label=market.replace('_',' '),color=colors[i]);
- ax[0].axhline(0,color='#666666',lw=.8);ax[0].set(ylabel='Remaining cost premium ($B/year)',title='A | Matched fuel opportunity values');ax[0].tick_params(axis='x',rotation=0,labelsize=9);ax[0].legend(fontsize=8,loc='lower center',bbox_to_anchor=(.5,-.34),ncol=2,frameon=False)
+  z=q[q.market.eq(market)];ax[0].scatter([list(labels).index(k)+(i-1.5)*.12 for k in z.price_case],z.remaining_cost_premium_BUSD,s=30,label=market.replace('_',' '),color=colors[i]);
+ ax[0].set_xticks(range(len(labels)),list(labels.values()));ax[0].axhline(0,color='#666666',lw=.8,zorder=0);ax[0].set(ylabel='Remaining cost premium ($B/year)',title='A | Matched fuel opportunity values');ax[0].tick_params(axis='x',rotation=0,labelsize=9);ax[0].legend(fontsize=8,loc='lower center',bbox_to_anchor=(.5,-.34),ncol=2,frameon=False)
  b=pd.read_csv(R/'export_break_even_v12.csv').iloc[0];leak=np.array(json.loads((R/'assumptions.json').read_text())['export_screen']['leakage']);avoid=float(out.territorial_partial_avoidance_Mt.iloc[0]);ax[1].plot(leak*100,avoid-leak*b.full_additional_export_partial_emissions_Mt,marker='o',color=colors[1]);ax[1].axhline(0,color='#666666',lw=.8);ax[1].set(xlabel='Additional foreign consumption (%)',ylabel='Conditional global avoidance (Mt CO₂e/year)',title='B | Full absorption: leakage stress');
  for a in ax:a.spines[['top','right']].set_visible(False);a.grid(axis='y',alpha=.15)
- fig.subplots_adjust(left=.085,right=.98,bottom=.32,top=.81,wspace=.31);fig.suptitle('Fig. S9 | Export opportunity and emissions displacement',fontweight='bold',y=.96);fig.savefig(R/'FigS9_Export_Opportunity.png',dpi=600);plt.close(fig)
+ fig.subplots_adjust(left=.085,right=.98,bottom=.32,top=.81,wspace=.31);fig.suptitle('Fig. S9 | Export opportunity and emissions displacement',fontweight='bold',y=.96);fig.savefig(R/'FigS9_Export_Opportunity.png',dpi=600);fig.savefig(R/'FigS9_Export_Opportunity.tiff',dpi=600,pil_kwargs={'compression':'tiff_lzw'});plt.close(fig)
  with Image.open(R/'FigS9_Export_Opportunity.png') as im:im.convert('RGB').save(R/'FigS9_Export_Opportunity.tiff',dpi=(600,600),compression='tiff_lzw')
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--figure',action='store_true');args=p.parse_args();f,o=run();

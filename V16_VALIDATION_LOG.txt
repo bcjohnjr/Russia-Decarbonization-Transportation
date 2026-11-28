@@ -1,0 +1,4 @@
+PASS: 640 uplift-adjusted rows, matched comparators, quantiles, parity counts and central chronology identity
+PASS: 512 distinct owner-inclusive cases; 406 feasible; selected annual minimum 77.10906987 BUSD
+PASS: 128 draws, 128 feasible; 16 below reference; quantiles [55.99338516197249, 83.63611278518512, 107.90997976463842]
+PASS: both chronological solves; owner, delivery, conditional repricing, export identities and regional ammonia field

@@ -720,5 +720,152 @@
     "wood_gross_C_fraction": 0.5,
     "seaweed_gross_C_fraction": 0.3,
     "note": "Illustrative qualified offtake, not verified Russian market capacity, prices, quality, persistence or disposal contracts. Carbon masses are accepted elemental C; no displacement credit."
+  },
+  "owner_screen_v15": {
+    "menus": {
+      "road_gasoline_mix": [
+        [
+          0.9,
+          0.02,
+          0.08
+        ],
+        [
+          0.96,
+          0.02,
+          0.02
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0.5,
+          0,
+          0.5
+        ]
+      ],
+      "road_distillate_mix": [
+        [
+          0.7,
+          0.1,
+          0.2
+        ],
+        [
+          0.85,
+          0.1,
+          0.05
+        ],
+        [
+          0.9,
+          0.1,
+          0
+        ],
+        [
+          0.4,
+          0.05,
+          0.55
+        ]
+      ],
+      "offroad_mix": [
+        [
+          0.3,
+          0.1,
+          0.6
+        ],
+        [
+          0.55,
+          0.15,
+          0.3
+        ],
+        [
+          0.75,
+          0.15,
+          0.1
+        ],
+        [
+          0.1,
+          0.05,
+          0.85
+        ]
+      ],
+      "marine_mix": [
+        [
+          0.1,
+          0.1,
+          0.8
+        ],
+        [
+          0.2,
+          0.5,
+          0.3
+        ],
+        [
+          0.2,
+          0.8,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "extra_H2_delivery_USD_kg": 1.5,
+    "ammonia_delivery_USD_t": 50,
+    "classes": {
+      "car": {
+        "mix": "road_gasoline_mix",
+        "MWh_service_per_unit_y": 1,
+        "electric_USD_y": 150,
+        "hydrogen_USD_y": 1200,
+        "extra_charging_USD_MWh": 20,
+        "fleet": 47500000
+      },
+      "truck": {
+        "mix": "road_distillate_mix",
+        "MWh_service_per_unit_y": 400,
+        "electric_USD_y": 6000,
+        "hydrogen_USD_y": 15000,
+        "extra_charging_USD_MWh": 30
+      },
+      "other_road": {
+        "mix": "other_road_mix",
+        "MWh_service_per_unit_y": 100,
+        "electric_USD_y": 1500,
+        "hydrogen_USD_y": 5000,
+        "extra_charging_USD_MWh": 25
+      },
+      "offroad": {
+        "mix": "offroad_mix",
+        "MWh_service_per_unit_y": 100,
+        "electric_USD_y": 2500,
+        "hydrogen_USD_y": 6000,
+        "extra_charging_USD_MWh": 25
+      },
+      "marine": {
+        "mix": "marine_mix",
+        "MWh_service_per_unit_y": 1000,
+        "electric_USD_y": 30000,
+        "hydrogen_USD_y": 50000,
+        "extra_charging_USD_MWh": 30,
+        "ammonia_USD_y": 25000
+      },
+      "rail": {
+        "mix": "rail_mix",
+        "MWh_service_per_unit_y": 1500,
+        "electric_USD_y": 15000,
+        "hydrogen_USD_y": 35000,
+        "extra_charging_USD_MWh": 15
+      },
+      "other": {
+        "mix": "other_mix",
+        "MWh_service_per_unit_y": 100,
+        "electric_USD_y": 2000,
+        "hydrogen_USD_y": 5000,
+        "extra_charging_USD_MWh": 20
+      }
+    }
   }
 }
